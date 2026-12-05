@@ -1,0 +1,5 @@
+:HL["/_next/static/chunks/3jg8j-7y7-ks-.css","style"]
+:HL["/_next/static/media/inter_normal_400_700_bec94a-s.p.2bn3s6zvc0dyp.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/jetbrains_mono_normal_100_800_ed8771.p.3t6q91iet4nsy.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/sora_normal_400_700_a3354b-s.p.1hey5yyym6mz_.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+0:{"tree":{"name":"","param":null,"prefetchHints":4112,"slots":{"children":{"name":"blog","param":null,"prefetchHints":4160,"slots":{"children":{"name":"slug","param":{"type":"d","key":"per-vognsen-sobre-o-efeito-do-avx-512-na-analise-lexica-e-sintatica","siblings":["arquivo.json","rss.xml"]},"prefetchHints":4192,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":4256,"slots":null}}}}}}},"staleTime":300,"buildId":"RcB8rMIfHO9npoWTG6Doe"}

@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rafael Dourado · Notícias de tecnologia</title>
+    <link>https://rafaeldourado.tech/blog</link>
+    <description>Notícias de engenharia de software traduzidas e resumidas em português, com link para a fonte original.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Sat, 05 Dec 2026 17:43:07 GMT</lastBuildDate>
+    <atom:link href="https://rafaeldourado.tech/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dívida intelectual após a IA generativa</title>
+      <link>https://rafaeldourado.tech/blog/divida-intelectual-apos-a-ia-generativa</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/divida-intelectual-apos-a-ia-generativa</guid>
+      <pubDate>Sat, 05 Dec 2026 17:43:07 GMT</pubDate>
+      <description>Artigo da Noema Magazine discute como o uso de IA generativa cria dependência de respostas prontas sem compreensão profunda.</description>
+      <source url="https://www.noemamag.com/intellectual-debt-after-generative-ai/">Hacker News</source>
+      <category>IA generativa</category>
+      <category>dívida técnica</category>
+      <category>produtividade</category>
+    </item>
+    <item>
+      <title>OpenSSH muda tipo de chave padrão gerada para ECDSA NISTP384</title>
+      <link>https://rafaeldourado.tech/blog/openssh-muda-tipo-de-chave-padrao-gerada-para-ecdsa-nistp384</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/openssh-muda-tipo-de-chave-padrao-gerada-para-ecdsa-nistp384</guid>
+      <pubDate>Sat, 05 Dec 2026 17:42:43 GMT</pubDate>
+      <description>Commit no OpenSSH altera o tipo de chave padrão do ssh-keygen para ECDSA NISTP384, substituindo o algoritmo usado até então.</description>
+      <source url="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8">Hacker News</source>
+      <category>OpenSSH</category>
+      <category>criptografia</category>
+      <category>chaves SSH</category>
+    </item>
+    <item>
+      <title>Google libera código do ABFS para acelerar desenvolvimento em grandes repositórios Git</title>
+      <link>https://rafaeldourado.tech/blog/google-libera-codigo-do-abfs-para-acelerar-desenvolvimento-em-grandes-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/google-libera-codigo-do-abfs-para-acelerar-desenvolvimento-em-grandes-</guid>
+      <pubDate>Sat, 05 Dec 2026 17:41:53 GMT</pubDate>
+      <description>Google abriu o código do ABFS, serviço que reduz tempo de checkout e build em repositórios Git grandes, inicialmente criado para Android e agora estendido a Bazel e Chromium.</description>
+      <source url="https://www.infoq.com/news/2026/12/google-abfs-large-git-repos/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>ferramentas de build</category>
+      <category>repositórios grandes</category>
+      <category>código aberto</category>
+    </item>
+    <item>
+      <title>Califórnia vai exigir que empresas ofereçam atendimento humano aos clientes</title>
+      <link>https://rafaeldourado.tech/blog/california-vai-exigir-que-empresas-oferecam-atendimento-humano-aos-cli</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/california-vai-exigir-que-empresas-oferecam-atendimento-humano-aos-cli</guid>
+      <pubDate>Sat, 05 Dec 2026 17:41:22 GMT</pubDate>
+      <description>Projeto de lei na Califórnia obriga negócios a disponibilizar suporte com pessoa real, não apenas automatizado.</description>
+      <source url="https://calmatters.digitaldemocracy.org/bills/b-29278">Hacker News</source>
+      <category>regulamentação</category>
+      <category>atendimento ao cliente</category>
+      <category>Califórnia</category>
+    </item>
+    <item>
+      <title>Tutorial ensina a instalar RustFS com Docker e Caddy em VPS</title>
+      <link>https://rafaeldourado.tech/blog/tutorial-ensina-a-instalar-rustfs-com-docker-e-caddy-em-vps</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/tutorial-ensina-a-instalar-rustfs-com-docker-e-caddy-em-vps</guid>
+      <pubDate>Sat, 05 Dec 2026 17:40:37 GMT</pubDate>
+      <description>Artigo no TabNews detalha passo a passo para subir servidor S3 compatível escrito em Rust usando containers e proxy reverso.</description>
+      <source url="https://www.tabnews.com.br/fernandochagas/como-instalar-o-rustfs-s3-com-docker-e-caddy-numa-vps">TabNews</source>
+      <category>RustFS</category>
+      <category>S3</category>
+      <category>Docker</category>
+    </item>
+    <item>
+      <title>Laravel ganha versões oficiais em Rust e Go ainda em beta</title>
+      <link>https://rafaeldourado.tech/blog/laravel-ganha-versoes-oficiais-em-rust-e-go-ainda-em-beta</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/laravel-ganha-versoes-oficiais-em-rust-e-go-ainda-em-beta</guid>
+      <pubDate>Sat, 05 Dec 2026 17:40:10 GMT</pubDate>
+      <description>O framework Laravel lançou versões beta oficiais para Rust e Go, com benchmarks iniciais mostrando ganhos de desempenho sobre a versão PHP.</description>
+      <source url="https://www.tabnews.com.br/beerandcode/testei-laravel-em-php-rust-e-go">TabNews</source>
+      <category>laravel</category>
+      <category>rust</category>
+      <category>go</category>
+    </item>
+    <item>
+      <title>Make Me a Million-Bench: benchmark onde IAs constroem empresas no mundo real</title>
+      <link>https://rafaeldourado.tech/blog/make-me-a-million-bench-benchmark-onde-ias-constroem-empresas-no-mundo</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/make-me-a-million-bench-benchmark-onde-ias-constroem-empresas-no-mundo</guid>
+      <pubDate>Sat, 05 Dec 2026 17:39:34 GMT</pubDate>
+      <description>Andon Labs lança benchmark que avalia agentes de IA capazes de criar e operar negócios reais, não apenas resolver tarefas isoladas.</description>
+      <source url="https://andonlabs.com/evals/mmm-bench">Hacker News</source>
+      <category>agentes de IA</category>
+      <category>benchmarks</category>
+      <category>automação de negócios</category>
+    </item>
+    <item>
+      <title>Google Play Integrity bloqueia sistemas operacionais alternativos</title>
+      <link>https://rafaeldourado.tech/blog/google-play-integrity-bloqueia-sistemas-operacionais-alternativos</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/google-play-integrity-bloqueia-sistemas-operacionais-alternativos</guid>
+      <pubDate>Sat, 05 Dec 2026 17:39:19 GMT</pubDate>
+      <description>A API Play Integrity do Google impede que ROMs personalizadas e sistemas como GrapheneOS passem na verificação de integridade, limitando o uso de apps bancários e de streaming.</description>
+      <source url="https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems">Hacker News</source>
+      <category>Android</category>
+      <category>Play Integrity</category>
+      <category>ROMs personalizadas</category>
+    </item>
+    <item>
+      <title>Meu Dot da OpenAI fez uma descoberta sem que eu pedisse</title>
+      <link>https://rafaeldourado.tech/blog/meu-dot-da-openai-fez-uma-descoberta-sem-que-eu-pedisse</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/meu-dot-da-openai-fez-uma-descoberta-sem-que-eu-pedisse</guid>
+      <pubDate>Sat, 05 Dec 2026 17:39:02 GMT</pubDate>
+      <description>Usuário relata que agente de IA chamado Dot realizou uma descoberta autônoma sem solicitação prévia.</description>
+      <source url="https://echo.ls/dots-cwc/">Hacker News</source>
+      <category>agentes de IA</category>
+      <category>autonomia</category>
+      <category>OpenAI</category>
+    </item>
+    <item>
+      <title>Sua Atenção Custa US$ 100 mil</title>
+      <link>https://rafaeldourado.tech/blog/sua-atencao-custa-us-100-mil</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/sua-atencao-custa-us-100-mil</guid>
+      <pubDate>Sat, 05 Dec 2026 17:38:42 GMT</pubDate>
+      <description>Artigo no blog Tornikeo debate o valor econômico da atenção do usuário e repercute no Hacker News com 788 pontos e 364 comentários.</description>
+      <source url="https://tornikeo.com/your-attention-costs-100k/">Hacker News</source>
+      <category>economia da atenção</category>
+      <category>hacker news</category>
+      <category>métricas de produto</category>
+    </item>
+    <item>
+      <title>Radarnite: histórico da loja do Fortnite com previsão de retorno de itens</title>
+      <link>https://rafaeldourado.tech/blog/radarnite-historico-da-loja-do-fortnite-com-previsao-de-retorno-de-ite</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/radarnite-historico-da-loja-do-fortnite-com-previsao-de-retorno-de-ite</guid>
+      <pubDate>Fri, 04 Dec 2026 17:40:45 GMT</pubDate>
+      <description>Desenvolvedor lança site gratuito que rastreia a loja do Fortnite e estima quando itens voltarão a ficar disponíveis.</description>
+      <source url="https://www.tabnews.com.br/radarnite/pitch-radarnite-historico-da-loja-do-fortnite-com-uma-estimativa-de-volta-dos-itens">TabNews</source>
+      <category>fortnite</category>
+      <category>projeto pessoal</category>
+      <category>rastreamento de loja</category>
+    </item>
+    <item>
+      <title>Azure HorizonDB chega à disponibilidade geral com busca vetorial e IA no PostgreSQL</title>
+      <link>https://rafaeldourado.tech/blog/azure-horizondb-chega-a-disponibilidade-geral-com-busca-vetorial-e-ia-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/azure-horizondb-chega-a-disponibilidade-geral-com-busca-vetorial-e-ia-</guid>
+      <pubDate>Fri, 04 Dec 2026 17:40:19 GMT</pubDate>
+      <description>Microsoft libera Azure HorizonDB em 13 regiões com busca vetorial e funções de IA integradas ao PostgreSQL.</description>
+      <source url="https://www.infoq.com/news/2026/12/azure-horizondb-postgresql-ga/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Azure</category>
+      <category>PostgreSQL</category>
+      <category>banco de dados</category>
+    </item>
+    <item>
+      <title>Um SO sem threads: o Modelo de Atores</title>
+      <link>https://rafaeldourado.tech/blog/um-so-sem-threads-o-modelo-de-atores</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/um-so-sem-threads-o-modelo-de-atores</guid>
+      <pubDate>Fri, 04 Dec 2026 17:39:31 GMT</pubDate>
+      <description>Artigo técnico apresenta dbgOS, sistema operacional experimental que substitui threads por atores para gerenciar concorrência.</description>
+      <source url="https://www.timdbg.com/posts/dbgos-actor-model/">Hacker News</source>
+      <category>sistema operacional</category>
+      <category>concorrência</category>
+      <category>modelo de atores</category>
+    </item>
+    <item>
+      <title>Rex agora está disponível para todos</title>
+      <link>https://rafaeldourado.tech/blog/rex-agora-esta-disponivel-para-todos</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/rex-agora-esta-disponivel-para-todos</guid>
+      <pubDate>Fri, 04 Dec 2026 17:38:59 GMT</pubDate>
+      <description>Superlogical libera o Rex para todos os usuários.</description>
+      <source url="https://www.superlogical.com/updates/rex-available-to-everyone">Hacker News</source>
+      <category>Superlogical</category>
+      <category>Rex</category>
+      <category>lançamento</category>
+    </item>
+    <item>
+      <title>Qwen4-35B-A3B: novo modelo da Alibaba chega ao Hugging Face</title>
+      <link>https://rafaeldourado.tech/blog/qwen4-35b-a3b-novo-modelo-da-alibaba-chega-ao-hugging-face</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/qwen4-35b-a3b-novo-modelo-da-alibaba-chega-ao-hugging-face</guid>
+      <pubDate>Fri, 04 Dec 2026 17:38:38 GMT</pubDate>
+      <description>A Alibaba lançou o Qwen4-35B-A3B, modelo de linguagem com arquitetura de especialistas que ativa 3 bilhões de parâmetros de um total de 35 bilhões.</description>
+      <source url="https://huggingface.co/Qwen/Qwen4-35B-A3B">Hacker News</source>
+      <category>modelo aberto</category>
+      <category>Alibaba</category>
+      <category>MoE</category>
+    </item>
+    <item>
+      <title>MiniMax-M4: modelo multimodal nativo de pesos abertos e mistura de especialistas</title>
+      <link>https://rafaeldourado.tech/blog/minimax-m4-modelo-multimodal-nativo-de-pesos-abertos-e-mistura-de-espe</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/minimax-m4-modelo-multimodal-nativo-de-pesos-abertos-e-mistura-de-espe</guid>
+      <pubDate>Fri, 04 Dec 2026 17:38:23 GMT</pubDate>
+      <description>A chinesa MiniMax lançou no GitHub o MiniMax-M4, modelo de arquitetura Mixture-of-Experts nativamente multimodal com pesos abertos.</description>
+      <source url="https://github.com/MiniMax-AI/MiniMax-M4">Hacker News</source>
+      <category>modelo aberto</category>
+      <category>multimodal</category>
+      <category>mixture-of-experts</category>
+    </item>
+    <item>
+      <title>Bancos dos EUA compartilham números de Seguro Social com gigantes de publicidade Reddit e X</title>
+      <link>https://rafaeldourado.tech/blog/bancos-dos-eua-compartilham-numeros-de-seguro-social-com-gigantes-de-p</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/bancos-dos-eua-compartilham-numeros-de-seguro-social-com-gigantes-de-p</guid>
+      <pubDate>Fri, 04 Dec 2026 17:37:38 GMT</pubDate>
+      <description>Pesquisa revela que instituições financeiras americanas enviam dados sensíveis de clientes para plataformas de anúncios sem consentimento explícito.</description>
+      <source url="https://www.melurna.com/research/psa-online-forms-can-collect-your-data-even-if-you-never-hit-submit/">Hacker News</source>
+      <category>privacidade</category>
+      <category>vazamento de dados</category>
+      <category>rastreamento online</category>
+    </item>
+    <item>
+      <title>Quão atrasados estão os modelos de pesos abertos?</title>
+      <link>https://rafaeldourado.tech/blog/quao-atrasados-estao-os-modelos-de-pesos-abertos</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/quao-atrasados-estao-os-modelos-de-pesos-abertos</guid>
+      <pubDate>Fri, 04 Dec 2026 17:37:19 GMT</pubDate>
+      <description>Artigo de Sebastian Raschka analisa a diferença de desempenho entre modelos de pesos abertos e proprietários atuais.</description>
+      <source url="https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html">Hacker News</source>
+      <category>modelos abertos</category>
+      <category>IA generativa</category>
+      <category>pesquisa</category>
+    </item>
+    <item>
+      <title>Cloudflare será totalmente pós-quântica em 2027</title>
+      <link>https://rafaeldourado.tech/blog/cloudflare-sera-totalmente-pos-quantica-em-2027</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/cloudflare-sera-totalmente-pos-quantica-em-2027</guid>
+      <pubDate>Fri, 04 Dec 2026 17:36:58 GMT</pubDate>
+      <description>A Cloudflare anunciou que tornará toda a sua infraestrutura resistente a computadores quânticos até 2027.</description>
+      <source url="https://blog.cloudflare.com/project-quantum-leap/">Hacker News</source>
+      <category>criptografia pós-quântica</category>
+      <category>cloudflare</category>
+      <category>computação quântica</category>
+    </item>
+    <item>
+      <title>Deixei a big tech para construir com IA</title>
+      <link>https://rafaeldourado.tech/blog/deixei-a-big-tech-para-construir-com-ia</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/deixei-a-big-tech-para-construir-com-ia</guid>
+      <pubDate>Fri, 04 Dec 2026 17:36:16 GMT</pubDate>
+      <description>Engenheiro de hardware com 23 anos de experiência deixou grande empresa de tecnologia para criar sozinho um motor de física de engenharia usando agentes de codificação baseados em LLMs.</description>
+      <source url="https://drawsolve.com/blog/building-with-ai">Hacker News</source>
+      <category>IA generativa</category>
+      <category>desenvolvimento solo</category>
+      <category>engenharia assistida por IA</category>
+    </item>
+    <item>
+      <title>Cloudflare libera código do Kitesurf, motor de navegador para agentes de IA</title>
+      <link>https://rafaeldourado.tech/blog/cloudflare-libera-codigo-do-kitesurf-motor-de-navegador-para-agentes-d</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/cloudflare-libera-codigo-do-kitesurf-motor-de-navegador-para-agentes-d</guid>
+      <pubDate>Thu, 03 Dec 2026 10:57:19 GMT</pubDate>
+      <description>Cloudflare publicou o Kitesurf, motor de navegador em Rust e WebAssembly para agentes de IA, sob licença Apache 2.0 no GitHub.</description>
+      <source url="https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>navegador</category>
+      <category>agentes de IA</category>
+      <category>código aberto</category>
+    </item>
+    <item>
+      <title>Declaração conjunta sobre transição para criptografia pós-quântica</title>
+      <link>https://rafaeldourado.tech/blog/declaracao-conjunta-sobre-transicao-para-criptografia-pos-quantica</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/declaracao-conjunta-sobre-transicao-para-criptografia-pos-quantica</guid>
+      <pubDate>Thu, 03 Dec 2026 10:56:59 GMT</pubDate>
+      <description>OpenAI publica declaração conjunta defendendo migração para algoritmos resistentes a computadores quânticos.</description>
+      <source url="https://openai.com/index/joint-statement-post-quantum-cryptography/">Hacker News</source>
+      <category>criptografia</category>
+      <category>pós-quântico</category>
+      <category>openai</category>
+    </item>
+    <item>
+      <title>Kodus testa 13 LLMs em pull requests reais para medir qualidade de code review</title>
+      <link>https://rafaeldourado.tech/blog/kodus-testa-13-llms-em-pull-requests-reais-para-medir-qualidade-de-cod</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/kodus-testa-13-llms-em-pull-requests-reais-para-medir-qualidade-de-cod</guid>
+      <pubDate>Thu, 03 Dec 2026 10:56:21 GMT</pubDate>
+      <description>Ferramenta brasileira open source avalia quantos bugs cada modelo de IA detecta em revisões de código reais.</description>
+      <source url="https://www.tabnews.com.br/edfreitas/testamos-13-llms-em-prs-reais-para-avaliar-a-qualidade-do-code-review">TabNews</source>
+      <category>code review</category>
+      <category>benchmark</category>
+      <category>LLM</category>
+    </item>
+    <item>
+      <title>O fim do desenvolvimento web freelance</title>
+      <link>https://rafaeldourado.tech/blog/o-fim-do-desenvolvimento-web-freelance</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/o-fim-do-desenvolvimento-web-freelance</guid>
+      <pubDate>Thu, 03 Dec 2026 10:56:05 GMT</pubDate>
+      <description>Artigo pessoal argumenta que ferramentas de IA estão tornando obsoleto o trabalho freelance de criação de sites.</description>
+      <source url="https://marcarea.com/weblog/2026/11/04/ai-and-me">Hacker News</source>
+      <category>freelance</category>
+      <category>ia generativa</category>
+      <category>mercado de trabalho</category>
+    </item>
+    <item>
+      <title>Laravel Go</title>
+      <link>https://rafaeldourado.tech/blog/laravel-go</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/laravel-go</guid>
+      <pubDate>Thu, 03 Dec 2026 10:55:51 GMT</pubDate>
+      <description>Repositório oficial do Laravel no GitHub chamado &quot;Laravel Go&quot; ganha destaque no Hacker News.</description>
+      <source url="https://github.com/laravel/go">Hacker News</source>
+      <category>laravel</category>
+      <category>github</category>
+      <category>framework</category>
+    </item>
+    <item>
+      <title>Theseus: experimento em estrutura de SO e gerenciamento de estado (2020)</title>
+      <link>https://rafaeldourado.tech/blog/theseus-experimento-em-estrutura-de-so-e-gerenciamento-de-estado-2020</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/theseus-experimento-em-estrutura-de-so-e-gerenciamento-de-estado-2020</guid>
+      <pubDate>Thu, 03 Dec 2026 10:55:43 GMT</pubDate>
+      <description>Pesquisadores apresentam Theseus, sistema operacional escrito em Rust que reduz estado entre componentes e usa o compilador para impor invariantes de segurança.</description>
+      <source url="https://files.usenix.org/s3fs-public/cdn/osdi20-boos.pdf">Lobsters</source>
+      <category>sistema operacional</category>
+      <category>Rust</category>
+      <category>arquitetura de software</category>
+    </item>
+    <item>
+      <title>WireGuard pós-quântico, v2 e descobertas em IA na lista do projeto</title>
+      <link>https://rafaeldourado.tech/blog/wireguard-pos-quantico-v2-e-descobertas-em-ia-na-lista-do-projeto</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/wireguard-pos-quantico-v2-e-descobertas-em-ia-na-lista-do-projeto</guid>
+      <pubDate>Thu, 03 Dec 2026 10:55:19 GMT</pubDate>
+      <description>Lista de discussão do WireGuard aborda versão 2 do protocolo, suporte a criptografia pós-quântica e tópicos relacionados a inteligência artificial.</description>
+      <source url="https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html">Hacker News</source>
+      <category>wireguard</category>
+      <category>criptografia pós-quântica</category>
+      <category>vpn</category>
+    </item>
+    <item>
+      <title>Como interpretar o alerta da NSA</title>
+      <link>https://rafaeldourado.tech/blog/como-interpretar-o-alerta-da-nsa</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/como-interpretar-o-alerta-da-nsa</guid>
+      <pubDate>Thu, 03 Dec 2026 10:54:19 GMT</pubDate>
+      <description>Artigo no blog de Filippo Valsorda analisa as implicações de um novo alerta da NSA.</description>
+      <source url="https://words.filippo.io/nsa-advisory/">Hacker News</source>
+      <category>segurança</category>
+      <category>NSA</category>
+      <category>criptografia</category>
+    </item>
+    <item>
+      <title>Anthropic e OpenAI deveriam liberar seus modelos internos secretos</title>
+      <link>https://rafaeldourado.tech/blog/anthropic-e-openai-deveriam-liberar-seus-modelos-internos-secretos</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/anthropic-e-openai-deveriam-liberar-seus-modelos-internos-secretos</guid>
+      <pubDate>Thu, 03 Dec 2026 10:53:28 GMT</pubDate>
+      <description>Artigo argumenta que Anthropic e OpenAI devem tornar públicos os modelos de IA que usam internamente, em vez de manter versões mais avançadas restritas.</description>
+      <source url="https://www.dwarkesh.com/p/no-internal-external-gap">Hacker News</source>
+      <category>inteligência artificial</category>
+      <category>transparência</category>
+      <category>modelos abertos</category>
+    </item>
+    <item>
+      <title>NSA aconselha transição imediata para criptografia pós-quântica</title>
+      <link>https://rafaeldourado.tech/blog/nsa-aconselha-transicao-imediata-para-criptografia-pos-quantica</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/nsa-aconselha-transicao-imediata-para-criptografia-pos-quantica</guid>
+      <pubDate>Thu, 03 Dec 2026 10:53:09 GMT</pubDate>
+      <description>A agência de segurança dos EUA recomenda que organizações comecem já a migrar para algoritmos resistentes a computadores quânticos.</description>
+      <source url="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/">Hacker News</source>
+      <category>criptografia</category>
+      <category>computação quântica</category>
+      <category>NSA</category>
+    </item>
+    <item>
+      <title>EC2, Fargate ou Lambda: três perguntas para decidir e evitar retrabalho</title>
+      <link>https://rafaeldourado.tech/blog/ec2-fargate-ou-lambda-tres-perguntas-para-decidir-e-evitar-retrabalho</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/ec2-fargate-ou-lambda-tres-perguntas-para-decidir-e-evitar-retrabalho</guid>
+      <pubDate>Wed, 02 Dec 2026 06:31:43 GMT</pubDate>
+      <description>Artigo propõe um roteiro com três perguntas para escolher entre EC2, Fargate e Lambda na AWS e sugere documentar a decisão para evitar discussões futuras.</description>
+      <source url="https://www.tabnews.com.br/andromao/ec2-fargate-ou-lambda-tres-perguntas-antes-de-escolher-e-o-registro-que-evita-a-discussao-daqui-a-seis-meses">TabNews</source>
+      <category>AWS</category>
+      <category>arquitetura</category>
+      <category>serverless</category>
+    </item>
+    <item>
+      <title>Roteador de LLM envia questão jurídica para modelo barato: como evitar o erro</title>
+      <link>https://rafaeldourado.tech/blog/roteador-de-llm-envia-questao-juridica-para-modelo-barato-como-evitar-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/roteador-de-llm-envia-questao-juridica-para-modelo-barato-como-evitar-</guid>
+      <pubDate>Wed, 02 Dec 2026 06:31:16 GMT</pubDate>
+      <description>Artigo explica como roteadores de LLM podem classificar mal perguntas curtas e encaminhar consultas jurídicas para modelos mais baratos e menos capazes.</description>
+      <source url="https://www.tabnews.com.br/nodeandneural/seu-roteador-de-llm-mandou-uma-pergunta-juridica-para-o-modelo-barato-como-rotear-sem-errar">TabNews</source>
+      <category>LLM</category>
+      <category>roteamento</category>
+      <category>arquitetura</category>
+    </item>
+    <item>
+      <title>Uma fábrica de software de uma pessoa só</title>
+      <link>https://rafaeldourado.tech/blog/uma-fabrica-de-software-de-uma-pessoa-so</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/uma-fabrica-de-software-de-uma-pessoa-so</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:50 GMT</pubDate>
+      <description>Desenvolvedor solo descreve como usa múltiplas IAs, três máquinas e regras rígidas para tocar projetos paralelos sem escrever código diretamente.</description>
+      <source url="https://www.tabnews.com.br/reggiespace/uma-fabrica-de-software-de-uma-pessoa-so">TabNews</source>
+      <category>IA no desenvolvimento</category>
+      <category>produtividade solo</category>
+      <category>agentes de código</category>
+    </item>
+    <item>
+      <title>63 usuários IAM, 41 chaves ativas e 9 de ex-funcionários: menor privilégio em escala na AWS</title>
+      <link>https://rafaeldourado.tech/blog/63-usuarios-iam-41-chaves-ativas-e-9-de-ex-funcionarios-menor-privileg</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/63-usuarios-iam-41-chaves-ativas-e-9-de-ex-funcionarios-menor-privileg</guid>
+      <pubDate>Wed, 02 Dec 2026 06:30:13 GMT</pubDate>
+      <description>Levantamento em 14 contas AWS revela 63 usuários IAM, 41 chaves de acesso ativas — 17 ociosas há mais de 90 dias e 9 vinculadas a ex-funcionários.</description>
+      <source url="https://www.tabnews.com.br/andromao/63-usuarios-iam-41-chaves-ativas-e-9-de-ex-funcionarios-menor-privilegio-em-escala-na-aws">TabNews</source>
+      <category>AWS</category>
+      <category>IAM</category>
+      <category>governança</category>
+    </item>
+    <item>
+      <title>Hare 0.26.3 lançado</title>
+      <link>https://rafaeldourado.tech/blog/hare-0-26-3-lancado</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/hare-0-26-3-lancado</guid>
+      <pubDate>Wed, 02 Dec 2026 06:29:54 GMT</pubDate>
+      <description>Nova versão da linguagem de programação Hare chega com correções e melhorias de manutenção.</description>
+      <source url="https://harelang.org/blog/2026-12-01-hare-0.26.3-released/">Lobsters</source>
+      <category>linguagem de programação</category>
+      <category>hare</category>
+      <category>atualização</category>
+    </item>
+    <item>
+      <title>Lançado DDD 3.5.0, interface gráfica para depuradores</title>
+      <link>https://rafaeldourado.tech/blog/lancado-ddd-3-5-0-interface-grafica-para-depuradores</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/lancado-ddd-3-5-0-interface-grafica-para-depuradores</guid>
+      <pubDate>Wed, 02 Dec 2026 06:29:13 GMT</pubDate>
+      <description>Nova versão do Data Display Debugger, frontend visual para GDB e outros depuradores, chega à versão 3.5.0.</description>
+      <source url="https://sourceware.org/pipermail/gdb/2026-December/052392.html">Lobsters</source>
+      <category>depurador</category>
+      <category>interface gráfica</category>
+      <category>ferramentas gnu</category>
+    </item>
+    <item>
+      <title>azdiffs propõe interface melhorada para revisão de pull requests no Azure DevOps</title>
+      <link>https://rafaeldourado.tech/blog/azdiffs-propoe-interface-melhorada-para-revisao-de-pull-requests-no-az</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/azdiffs-propoe-interface-melhorada-para-revisao-de-pull-requests-no-az</guid>
+      <pubDate>Wed, 02 Dec 2026 06:28:44 GMT</pubDate>
+      <description>Desenvolvedor lança azdiffs, ferramenta que melhora a experiência de revisão de pull requests no Azure DevOps.</description>
+      <source url="https://www.tabnews.com.br/LittleGoat/pitch-azdiffs-interface-melhorada-para-revisao-de-pull-requests-do-azure-devops">TabNews</source>
+      <category>azure devops</category>
+      <category>code review</category>
+      <category>ferramentas</category>
+    </item>
+    <item>
+      <title>Hugging Face lança adaptadores Harness para especializar modelos abertos em runtimes de agentes</title>
+      <link>https://rafaeldourado.tech/blog/hugging-face-lanca-adaptadores-harness-para-especializar-modelos-abert</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/hugging-face-lanca-adaptadores-harness-para-especializar-modelos-abert</guid>
+      <pubDate>Wed, 02 Dec 2026 06:28:20 GMT</pubDate>
+      <description>Hugging Face libera receita reproduzível e adaptadores LoRA abertos que treinam modelo base congelado com aprendizado por reforço dentro do agente de código onde será executado.</description>
+      <source url="https://www.infoq.com/news/2026/12/huggingface-harness-adapters/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Hugging Face</category>
+      <category>LoRA</category>
+      <category>agentes de IA</category>
+    </item>
+    <item>
+      <title>Shokado: infraestrutura de compilador para GPU</title>
+      <link>https://rafaeldourado.tech/blog/shokado-infraestrutura-de-compilador-para-gpu</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/shokado-infraestrutura-de-compilador-para-gpu</guid>
+      <pubDate>Wed, 02 Dec 2026 06:27:54 GMT</pubDate>
+      <description>Projeto open source Shokado propõe nova infraestrutura de compilação voltada para processadores gráficos.</description>
+      <source url="https://shokado.org/">Lobsters</source>
+      <category>compilador</category>
+      <category>gpu</category>
+      <category>open source</category>
+    </item>
+    <item>
+      <title>Equipe Strands da AWS libera agentes Factory para engenharia autônoma</title>
+      <link>https://rafaeldourado.tech/blog/equipe-strands-da-aws-libera-agentes-factory-para-engenharia-autonoma</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/equipe-strands-da-aws-libera-agentes-factory-para-engenharia-autonoma</guid>
+      <pubDate>Wed, 02 Dec 2026 06:26:28 GMT</pubDate>
+      <description>AWS Strands libera Strands Factory, arquitetura de fábrica de software com agentes autônomos para triagem, correção de bugs, revisão de PRs e higiene de código.</description>
+      <source url="https://www.infoq.com/news/2026/12/aws-strands-rust-preview/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>AWS</category>
+      <category>agentes autônomos</category>
+      <category>fábrica de software</category>
+    </item>
+    <item>
+      <title>A regra oculta do Sudoku</title>
+      <link>https://rafaeldourado.tech/blog/a-regra-oculta-do-sudoku</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-regra-oculta-do-sudoku</guid>
+      <pubDate>Mon, 30 Nov 2026 21:55:47 GMT</pubDate>
+      <description>Artigo explora como a premissa de solução única pode ser usada como técnica de resolução.</description>
+      <source url="https://cyrusjavan.com/posts/solving-with-uniqueness/">Hacker News</source>
+      <category>sudoku</category>
+      <category>lógica</category>
+      <category>algoritmos</category>
+    </item>
+    <item>
+      <title>Musaeum: leitor e biblioteca read-only em Rust para Windows com sandbox e OCR</title>
+      <link>https://rafaeldourado.tech/blog/musaeum-leitor-e-biblioteca-read-only-em-rust-para-windows-com-sandbox</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/musaeum-leitor-e-biblioteca-read-only-em-rust-para-windows-com-sandbox</guid>
+      <pubDate>Mon, 30 Nov 2026 21:55:33 GMT</pubDate>
+      <description>Desenvolvedor apresenta Musaeum, gerenciador de biblioteca e leitor offline, gratuito e open-source para Windows, com sandbox e OCR.</description>
+      <source url="https://www.tabnews.com.br/MarkSkog/pitch-musaeum-leitor-e-biblioteca-read-only-em-rust-para-windows-sandbox-e-ocr">TabNews</source>
+      <category>leitor de documentos</category>
+      <category>rust</category>
+      <category>windows</category>
+    </item>
+    <item>
+      <title>Next.js 16.4 torna Cache Components o padrão recomendado, com ensureStatic e APIs de navegação</title>
+      <link>https://rafaeldourado.tech/blog/next-js-16-4-torna-cache-components-o-padrao-recomendado-com-ensuresta</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/next-js-16-4-torna-cache-components-o-padrao-recomendado-com-ensuresta</guid>
+      <pubDate>Mon, 30 Nov 2026 21:54:33 GMT</pubDate>
+      <description>Next.js 16.4 define Cache Components como padrão para novos projetos e adiciona ensureStatic, APIs de navegação e suporte a React 19.3.</description>
+      <source url="https://www.infoq.com/news/2026/11/nextjs-16-4-cache-components/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>nextjs</category>
+      <category>react</category>
+      <category>cache</category>
+    </item>
+    <item>
+      <title>Roc versão 0.1.0 chega após oito anos de desenvolvimento</title>
+      <link>https://rafaeldourado.tech/blog/roc-versao-0-1-0-chega-apos-oito-anos-de-desenvolvimento</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/roc-versao-0-1-0-chega-apos-oito-anos-de-desenvolvimento</guid>
+      <pubDate>Mon, 30 Nov 2026 21:54:09 GMT</pubDate>
+      <description>Linguagem funcional Roc lança primeira versão estável depois de longo ciclo de amadurecimento.</description>
+      <source url="https://rtfeldman.com/roc-0.1.0">Hacker News</source>
+      <category>linguagem de programação</category>
+      <category>roc</category>
+      <category>lançamento</category>
+    </item>
+    <item>
+      <title>Resultado criptoanalítico da Anthropic: título de artigo vazado</title>
+      <link>https://rafaeldourado.tech/blog/resultado-criptoanalitico-da-anthropic-titulo-de-artigo-vazado</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/resultado-criptoanalitico-da-anthropic-titulo-de-artigo-vazado</guid>
+      <pubDate>Mon, 30 Nov 2026 21:53:29 GMT</pubDate>
+      <description>Título de artigo científico da Anthropic sobre resultado criptoanalítico foi vazado, gerando discussão na comunidade técnica.</description>
+      <source url="https://twitter.com/justalexoki/status/2127397764250456277">Hacker News</source>
+      <category>criptografia</category>
+      <category>anthropic</category>
+      <category>vazamento</category>
+    </item>
+    <item>
+      <title>Relatórios privados de vulnerabilidade remodelam segurança de código aberto no GitHub</title>
+      <link>https://rafaeldourado.tech/blog/relatorios-privados-de-vulnerabilidade-remodelam-seguranca-de-codigo-a</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/relatorios-privados-de-vulnerabilidade-remodelam-seguranca-de-codigo-a</guid>
+      <pubDate>Mon, 30 Nov 2026 21:53:18 GMT</pubDate>
+      <description>GitHub revela adoção recorde de canal privado para relatar falhas, com mais repositórios abertos a pesquisadores e tempos de resposta em queda.</description>
+      <source url="https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/">GitHub Blog</source>
+      <category>segurança</category>
+      <category>código aberto</category>
+      <category>vulnerabilidades</category>
+    </item>
+    <item>
+      <title>Java: Quarkus 4.0, Hibernate Reactive 5, Apache Juneau 10, Vector API e Lottie4J</title>
+      <link>https://rafaeldourado.tech/blog/java-quarkus-4-0-hibernate-reactive-5-apache-juneau-10-vector-api-e-lo</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/java-quarkus-4-0-hibernate-reactive-5-apache-juneau-10-vector-api-e-lo</guid>
+      <pubDate>Mon, 30 Nov 2026 21:52:54 GMT</pubDate>
+      <description>Lançamentos estáveis de Quarkus 4.0, Hibernate Reactive 5.0 e Apache Juneau 10.0, além de Vector API proposta para JDK 28 e novidades no Lottie4J.</description>
+      <source url="https://www.infoq.com/news/2026/11/java-news-roundup-nov23-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>java</category>
+      <category>frameworks</category>
+      <category>jdk</category>
+    </item>
+    <item>
+      <title>Descobrindo throttling oculto de TCP no kernel do Linux</title>
+      <link>https://rafaeldourado.tech/blog/descobrindo-throttling-oculto-de-tcp-no-kernel-do-linux</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/descobrindo-throttling-oculto-de-tcp-no-kernel-do-linux</guid>
+      <pubDate>Mon, 30 Nov 2026 21:52:30 GMT</pubDate>
+      <description>Equipe da CDN77 identificou limitação oculta no controle de congestionamento TCP do kernel Linux durante depuração do Nginx e enviou correção ao projeto oficial.</description>
+      <source url="https://www.cdn77.com/blog/debugging-nginx-linux-contribution">Hacker News</source>
+      <category>kernel linux</category>
+      <category>tcp</category>
+      <category>nginx</category>
+    </item>
+    <item>
+      <title>LLM criado com pesos iniciais escritos como código pelo Gemini 4</title>
+      <link>https://rafaeldourado.tech/blog/llm-criado-com-pesos-iniciais-escritos-como-codigo-pelo-gemini-4</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/llm-criado-com-pesos-iniciais-escritos-como-codigo-pelo-gemini-4</guid>
+      <pubDate>Mon, 30 Nov 2026 21:51:51 GMT</pubDate>
+      <description>Desenvolvedor publica projeto em que os pesos iniciais de um modelo de linguagem foram gerados via código escrito por IA.</description>
+      <source url="https://weights-as-code.pages.dev/">Hacker News</source>
+      <category>llm</category>
+      <category>pesquisa</category>
+      <category>inicializacao</category>
+    </item>
+    <item>
+      <title>Nvdriver: driver de kernel Linux em Rust open-source para GPUs Nvidia</title>
+      <link>https://rafaeldourado.tech/blog/nvdriver-driver-de-kernel-linux-em-rust-open-source-para-gpus-nvidia</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/nvdriver-driver-de-kernel-linux-em-rust-open-source-para-gpus-nvidia</guid>
+      <pubDate>Mon, 30 Nov 2026 21:51:19 GMT</pubDate>
+      <description>Projeto clean-room em Rust cria driver de kernel Linux aberto para GPUs Nvidia, sem código proprietário da empresa.</description>
+      <source url="https://github.com/QuixiAI/nvdriver">Hacker News</source>
+      <category>driver</category>
+      <category>rust</category>
+      <category>nvidia</category>
+    </item>
+  </channel>
+</rss>

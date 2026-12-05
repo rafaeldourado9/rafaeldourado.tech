@@ -1,0 +1,36 @@
+1:"$Sreact.fragment"
+2:I[68805,["/_next/static/chunks/3edeq64_7qljd.js","/_next/static/chunks/1ayq115f4k-pa.js","/_next/static/chunks/1qabk_pdwm0q5.js"],"PhoneFrame"]
+3:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+9:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+7:X
+15:X
+15:C
+0:{"buildId":"RcB8rMIfHO9npoWTG6Doe","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"slug":"clinica-vitalis","brand":"Clínica Vitalis","sector":"Clínica médica","accent":"#2f78d0","domain":"clinicavitalis.med.br","initial":"site"}],[["$","script","script-0",{"src":"/_next/static/chunks/1qabk_pdwm0q5.js","async":true}]],["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Clínica Vitalis no celular · Rafael Dourado"}],["$","meta","1",{"name":"description","content":"Sistemas, APIs, SaaS e aplicativos sob medida para empresas que precisam transformar processo em software. Mato Grosso do Sul e todo o Brasil, orçamento em 1 dia útil."}],["$","meta","2",{"name":"application-name","content":"Rafael Dourado"}],["$","link","3",{"rel":"author","href":"https://rafaeldourado.tech"}],["$","meta","4",{"name":"author","content":"Rafael Dourado"}],["$","meta","5",{"name":"keywords","content":"contratar programador,programador freelancer,programador em Campo Grande,programador em Dourados,desenvolvedor de software em Mato Grosso do Sul,criar aplicativo para empresa,quanto custa fazer um aplicativo,sistema sob medida para empresa,sistema para pequena empresa,desenvolvimento de software sob medida,desenvolvedor de aplicativo MS,programador para criar sistema,empresa de desenvolvimento de software,consultoria em arquitetura de software,SaaS multiempresa,integração com WhatsApp,DevOps AWS,Python,Go,Next.js,visão computacional,LLM,RAG,Campo Grande,Dourados,Três Lagoas,Mato Grosso do Sul,Curitiba,Paraná,Rafael Dourado Crispim,EasySun,Civix,NextZap,RD Systems,FastAPI,Clean Architecture,machine learning,YOLO,CRM de WhatsApp,CRM para energia solar,sistema para prefeitura,videomonitoramento com IA"}],["$","meta","6",{"name":"creator","content":"Rafael Dourado"}],["$","meta","7",{"name":"publisher","content":"Rafael Dourado"}],["$","meta","8",{"name":"robots","content":"noindex, follow"}],["$","meta","9",{"name":"category","content":"technology"}],["$","meta","10",{"name":"format-detection","content":"telephone=no"}],["$","meta","11",{"property":"og:title","content":"Desenvolvimento de software sob medida em MS · Rafael Dourado"}],["$","meta","12",{"property":"og:description","content":"Sistemas, APIs, SaaS e aplicativos sob medida para empresas que precisam transformar processo em software. Mato Grosso do Sul e todo o Brasil, orçamento em 1 dia útil."}],["$","meta","13",{"property":"og:url","content":"https://rafaeldourado.tech"}],["$","meta","14",{"property":"og:site_name","content":"Rafael Dourado"}],["$","meta","15",{"property":"og:locale","content":"pt_BR"}],["$","meta","16",{"property":"og:image","content":"https://rafaeldourado.tech/opengraph-image?8333edd9bbbb5e83"}],["$","meta","17",{"property":"og:image:type","content":"image/png"}],["$","meta","18",{"property":"og:image:width","content":"1200"}],["$","meta","19",{"property":"og:image:height","content":"630"}],["$","meta","20",{"property":"og:image:alt","content":"Rafael Dourado: software sob medida, da arquitetura ao deploy"}],["$","meta","21",{"property":"og:type","content":"website"}],["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","23",{"name":"twitter:title","content":"Desenvolvimento de software sob medida em MS · Rafael Dourado"}],["$","meta","24",{"name":"twitter:description","content":"Sistemas, APIs, SaaS e aplicativos sob medida para empresas que precisam transformar processo em software. Mato Grosso do Sul e todo o Brasil, orçamento em 1 dia útil."}],"$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10"]}]}]}],"$L11"]}],"isPartial":"$@12","staleTime":"$7","varyParams":null},{"rsc":"$L13","isPartial":"$@14","staleTime":"$7","varyParams":"$15"},{"rsc":"$L16","isPartial":"$@17","staleTime":"$7","varyParams":"$15"},{"rsc":"$L18","isPartial":"$@19","staleTime":"$7","varyParams":"$15"},{"rsc":"$L1a","isPartial":"$@1b","staleTime":"$7","varyParams":"$15"}],"isUpgradeableISRFallback":false,"a":"$@1c","rootVaryParams":null,"needsRuntimeRequest":"$@1d"}
+1e:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+1f:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+20:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+5:null
+a:["$","meta","25",{"name":"twitter:image","content":"https://rafaeldourado.tech/opengraph-image?8333edd9bbbb5e83"}]
+b:["$","meta","26",{"name":"twitter:image:alt","content":"Rafael Dourado: software sob medida, da arquitetura ao deploy"}]
+c:["$","meta","27",{"name":"twitter:image:type","content":"image/png"}]
+d:["$","meta","28",{"name":"twitter:image:width","content":"1200"}]
+e:["$","meta","29",{"name":"twitter:image:height","content":"630"}]
+f:["$","link","30",{"rel":"icon","href":"/icon.svg?icon.16890kzx9em1g.svg","sizes":"any","type":"image/svg+xml"}]
+10:["$","$L1e","31",{}]
+11:["$","meta",null,{"name":"next-size-adjust","content":""}]
+13:["$","$1","c",{"children":[null,["$","$L1f",null,{"parallelRouterKey":"children","template":["$","$L20",null,{}]}]]}]
+16:["$","$1","c",{"children":[null,["$","$L1f",null,{"parallelRouterKey":"children","template":["$","$L20",null,{}]}]]}]
+18:["$","$1","c",{"children":[null,["$","$L1f",null,{"parallelRouterKey":"children","template":["$","$L20",null,{}]}]]}]
+1a:["$","$1","c",{"children":[null,["$","$L1f",null,{"parallelRouterKey":"children","template":["$","$L20",null,{}]}]]}]
+1d:true
+7:300
+7:C
+1c:0
+14:"$undefined"
+17:"$undefined"
+19:"$undefined"
+1b:"$undefined"
+6:"$undefined"
+12:"$undefined"
