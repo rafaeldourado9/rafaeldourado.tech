@@ -1,0 +1,42 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/3edeq64_7qljd.js","/_next/static/chunks/1ayq115f4k-pa.js"],""]
+3:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+4:"$Sreact.suspense"
+8:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+9:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+7:X
+21:X
+21:C
+0:{"buildId":"yxcLveNXUrBqRfArRkImt","data":[{"rsc":["$","$1","c",{"children":[["$","div",null,{"className":"mx-auto w-full max-w-[1240px] px-6 sm:px-10 flex min-h-[60vh] flex-col items-center justify-center py-20 text-center","children":[["$","p",null,{"className":"font-mono text-sm text-accent-text","children":"404"}],["$","h1",null,{"className":"mt-4 text-3xl font-medium tracking-tight","children":"Essa página não existe"}],["$","p",null,{"className":"mt-3 max-w-md text-sm text-text-secondary","children":"O link pode estar quebrado ou a página foi movida."}],["$","div",null,{"className":"mt-8 flex gap-3","children":[["$","$L2",null,{"className":"inline-flex h-9 items-center justify-center gap-1.5 rounded-lg px-4 text-[13px] font-semibold transition-all duration-150 disabled:cursor-not-allowed disabled:opacity-50 btn-solid","href":"/","children":"Voltar ao início"}],["$","$L2",null,{"className":"inline-flex h-9 items-center justify-center gap-1.5 rounded-lg px-4 text-[13px] font-semibold transition-all duration-150 disabled:cursor-not-allowed disabled:opacity-50 bg-surface text-text border border-border-strong hover:border-text","href":"/vitrine","children":"Ver vitrine"}]]}]]}],null,["$","$L3",null,{"children":["$","$4",null,{"name":"Next.MetadataOutlet","children":"$@5"}]}]]}],"isPartial":"$@6","staleTime":"$7","varyParams":null},{"rsc":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L8",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","div",null,{"hidden":true,"children":["$","$L9",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Desenvolvimento de software sob medida em MS · Rafael Dourado"}],["$","meta","1",{"name":"description","content":"Sistemas, APIs, SaaS e aplicativos sob medida para empresas que precisam transformar processo em software. Mato Grosso do Sul e todo o Brasil, orçamento em 1 dia útil."}],["$","meta","2",{"name":"application-name","content":"Rafael Dourado"}],["$","link","3",{"rel":"author","href":"https://rafaeldourado.tech"}],["$","meta","4",{"name":"author","content":"Rafael Dourado"}],["$","meta","5",{"name":"keywords","content":"contratar programador,programador freelancer,programador em Campo Grande,programador em Dourados,desenvolvedor de software em Mato Grosso do Sul,criar aplicativo para empresa,quanto custa fazer um aplicativo,sistema sob medida para empresa,sistema para pequena empresa,desenvolvimento de software sob medida,desenvolvedor de aplicativo MS,programador para criar sistema,empresa de desenvolvimento de software,consultoria em arquitetura de software,SaaS multiempresa,integração com WhatsApp,DevOps AWS,Python,Go,Next.js,visão computacional,LLM,RAG,Campo Grande,Dourados,Três Lagoas,Mato Grosso do Sul,Curitiba,Paraná,Rafael Dourado Crispim,EasySun,Civix,NextZap,RD Systems,FastAPI,Clean Architecture,machine learning,YOLO,CRM de WhatsApp,CRM para energia solar,sistema para prefeitura,videomonitoramento com IA"}],["$","meta","6",{"name":"creator","content":"Rafael Dourado"}],["$","meta","7",{"name":"publisher","content":"Rafael Dourado"}],["$","meta","8",{"name":"robots","content":"index, follow"}],["$","meta","9",{"name":"googlebot","content":"index, follow, max-image-preview:large, max-snippet:-1"}],["$","meta","10",{"name":"category","content":"technology"}],["$","meta","11",{"name":"format-detection","content":"telephone=no"}],["$","meta","12",{"property":"og:title","content":"Desenvolvimento de software sob medida em MS · Rafael Dourado"}],["$","meta","13",{"property":"og:description","content":"Sistemas, APIs, SaaS e aplicativos sob medida para empresas que precisam transformar processo em software. Mato Grosso do Sul e todo o Brasil, orçamento em 1 dia útil."}],"$La","$Lb","$Lc","$Ld","$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c"]}]}]}],"$L1d"]}],"isPartial":"$@1e","staleTime":"$7","varyParams":null},{"rsc":"$L1f","isPartial":"$@20","staleTime":"$7","varyParams":"$21"}],"isUpgradeableISRFallback":false,"a":"$@22","rootVaryParams":null,"needsRuntimeRequest":"$@23"}
+24:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+25:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+26:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+5:null
+a:["$","meta","14",{"property":"og:url","content":"https://rafaeldourado.tech"}]
+b:["$","meta","15",{"property":"og:site_name","content":"Rafael Dourado"}]
+c:["$","meta","16",{"property":"og:locale","content":"pt_BR"}]
+d:["$","meta","17",{"property":"og:image","content":"https://rafaeldourado.tech/opengraph-image?8333edd9bbbb5e83"}]
+e:["$","meta","18",{"property":"og:image:type","content":"image/png"}]
+f:["$","meta","19",{"property":"og:image:width","content":"1200"}]
+10:["$","meta","20",{"property":"og:image:height","content":"630"}]
+11:["$","meta","21",{"property":"og:image:alt","content":"Rafael Dourado: software sob medida, da arquitetura ao deploy"}]
+12:["$","meta","22",{"property":"og:type","content":"website"}]
+13:["$","meta","23",{"name":"twitter:card","content":"summary_large_image"}]
+14:["$","meta","24",{"name":"twitter:title","content":"Desenvolvimento de software sob medida em MS · Rafael Dourado"}]
+15:["$","meta","25",{"name":"twitter:description","content":"Sistemas, APIs, SaaS e aplicativos sob medida para empresas que precisam transformar processo em software. Mato Grosso do Sul e todo o Brasil, orçamento em 1 dia útil."}]
+16:["$","meta","26",{"name":"twitter:image","content":"https://rafaeldourado.tech/opengraph-image?8333edd9bbbb5e83"}]
+17:["$","meta","27",{"name":"twitter:image:alt","content":"Rafael Dourado: software sob medida, da arquitetura ao deploy"}]
+18:["$","meta","28",{"name":"twitter:image:type","content":"image/png"}]
+19:["$","meta","29",{"name":"twitter:image:width","content":"1200"}]
+1a:["$","meta","30",{"name":"twitter:image:height","content":"630"}]
+1b:["$","link","31",{"rel":"icon","href":"/icon.svg?icon.16890kzx9em1g.svg","sizes":"any","type":"image/svg+xml"}]
+1c:["$","$L24","32",{}]
+1d:["$","meta",null,{"name":"next-size-adjust","content":""}]
+1f:["$","$1","c",{"children":[null,["$","$L25",null,{"parallelRouterKey":"children","template":["$","$L26",null,{}]}]]}]
+23:true
+7:300
+7:C
+22:0
+20:"$undefined"
+6:"$undefined"
+1e:"$undefined"

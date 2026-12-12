@@ -1,0 +1,50 @@
+# Rafael Dourado Crispim (Rafael Dourado)
+
+> Rafael Dourado Crispim (Rafa) é desenvolvedor fullstack desde 2019, especializado em Python, FastAPI e Clean Architecture, com proficiência em Java, Node.js, Django e Docker e certificação AWS em Cloud Computing. Trabalha com IA e dados: LLM, machine learning, visão computacional com YOLO, scikit-learn e Transformers. É fundador da RD Systems, onde criou o EasySun (CRM para integradoras de energia solar) e o NextZap (CRM de WhatsApp para empresas B2B), e fundador do Civix, ecossistema para prefeituras com atendimento ao cidadão, educação e videomonitoramento com IA e analíticos para segurança pública e residencial.
+
+Perfil completo: https://rafaeldourado.tech/quem-e-rafael-dourado
+
+## Projetos em destaque
+
+- [EasySun](https://easysun.com.br): CRM e plataforma de vendas para integradoras de energia solar. Leva o projeto solar da conta de luz ao contrato assinado: funil de vendas, dimensionamento fotovoltaico, proposta com payback no modelo da empresa, contrato com assinatura eletrônica e calculadora solar grátis. Rafael Dourado é fundador e criador do EasySun.
+- [Civix](https://civixsystems.com.br): Ecossistema para prefeituras, com atendimento ao cidadão e educação, e software de videomonitoramento com inteligência artificial e analíticos para segurança pública e residencial. Rafael Dourado é fundador do Civix.
+- [NextZap](https://nextzap.rdsystems.tech): CRM de WhatsApp para empresas B2B. Rafael Dourado é criador do NextZap.
+- [RD Systems](https://rdsystems.tech): Empresa de desenvolvimento de software sob medida, sistemas web e automação. É a empresa por trás do EasySun e do NextZap. Rafael Dourado é fundador da RD Systems.
+
+## Trajetória
+
+- Genesis: framework multiagente de engenharia de software (2025 · hoje): Framework open-source próprio que transforma uma descrição em arquitetura, ADRs, contratos, backlog e código. É onde o meu método de trabalho está escrito como processo executável.
+- Desenvolvedor Backend no Projeto GTVision (VMS com IA) (2024 · hoje): Backend Python para videomonitoramento em larga escala: arquitetura distribuída com FastAPI e Django em Kubernetes sobre AWS, Kong como API Gateway e HAProxy no balanceamento.
+- Desenvolvimento de produtos próprios e consultoria (2019 · hoje): Produtos de ponta a ponta para clientes e como produto próprio: ERP financeiro, CRM conversacional, plataforma de delivery, VMS com IA e framework multiagente de engenharia de software.
+
+## Serviços
+
+- [Consultoria em arquitetura de software](https://rafaeldourado.tech/servicos/consultoria-arquitetura-de-software): Arquitetura de software com decisão registrada: DDD, ADRs, diagramas C4 e plano de evolução para sistemas novos ou legados que travam a cada mudança.
+- [Desenvolvimento de software sob medida](https://rafaeldourado.tech/servicos/desenvolvimento-de-software-sob-medida): Sistemas web, ERP e SaaS sob medida em Python, Go, React e Next.js: backend e frontend sob a mesma responsabilidade técnica, com código e repositório seus.
+- [Criar aplicativo sob medida para a sua empresa](https://rafaeldourado.tech/servicos/desenvolvimento-de-aplicativo): Quer criar um aplicativo para o seu negócio? App sob medida que roda no celular, instala na tela inicial e funciona com internet ruim. Escopo e preço fechados.
+- [DevOps, cloud AWS e CI/CD](https://rafaeldourado.tech/servicos/devops-e-infraestrutura-aws): Deploy na AWS com Docker, Kubernetes e CI/CD: ambientes reproduzíveis, observabilidade e runbook para o seu time publicar sem depender de ninguém.
+- [Escalabilidade e alta disponibilidade](https://rafaeldourado.tech/servicos/escalabilidade-e-performance): Diagnóstico e correção de gargalos: tuning de PostgreSQL, cache com Redis, filas, load balancing e sharding, medindo antes de mexer.
+- [Inteligência artificial aplicada: visão computacional, LLM e RAG](https://rafaeldourado.tech/servicos/inteligencia-artificial-aplicada): IA para problema de negócio: detecção e leitura de placas em vídeo com YOLO, RAG com busca vetorial e agentes de IA integrados ao WhatsApp.
+- [Programador freelancer para empresas](https://rafaeldourado.tech/servicos/programador-freelancer): Programador freelancer para empresas, com contrato, prazo e código entregue no seu repositório. Mais de 30 projetos desde 2019, do backend ao deploy.
+- [Desenvolvedor de software para empresas](https://rafaeldourado.tech/servicos/desenvolvedor-de-software): Desenvolvedor de software fullstack desde 2019: sistema web, aplicativo e API do zero ao deploy, com contrato, escopo fechado e código no seu repositório.
+- [Empresa de software ou desenvolvedor dedicado?](https://rafaeldourado.tech/servicos/empresa-de-desenvolvimento-de-software): Procurando empresa de desenvolvimento de software? Compare com um desenvolvedor dedicado: mesmo processo de fábrica, sem camada comercial e sem repasse no preço.
+- [Desenvolvimento de APIs e integrações](https://rafaeldourado.tech/servicos/desenvolvimento-de-apis-e-integracoes): Integração entre sistemas que não conversam: API REST e gRPC com contrato versionado, fila para o que não pode cair e retentativa no que falha.
+- [Desenvolvimento de SaaS multiempresa](https://rafaeldourado.tech/servicos/desenvolvimento-saas): SaaS multiempresa do zero: isolamento por tenant, planos, cobrança recorrente e permissão por perfil, com a conta de infraestrutura cabendo no preço.
+
+## Formação e certificações
+
+- Cloud Computing (AWS): Certificado
+- Engenharia de Software (Estácio (EAD)): Cursando · conclusão prevista em 2027
+- Inteligência Artificial (IBM SkillsBuild): Certificado
+- Arquitetura de Solução (ENAP): Certificado
+- Introdução à Ciência de Dados (FGV): Certificado
+
+## Contato e perfis
+
+- Site: https://rafaeldourado.tech
+- Quem é Rafael Dourado: https://rafaeldourado.tech/quem-e-rafael-dourado
+- Onde atua: Campo Grande, Mato Grosso do Sul, Brasil, com atendimento remoto
+- E-mail: rafaeldourado.tech@gmail.com
+- GitHub: https://github.com/rafaeldourado9
+- LinkedIn: https://linkedin.com/in/rafael-dourado-dev
+- Pedir orçamento: https://rafaeldourado.tech/briefing

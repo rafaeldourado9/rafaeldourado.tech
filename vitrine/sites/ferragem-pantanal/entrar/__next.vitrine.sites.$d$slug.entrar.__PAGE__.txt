@@ -1,0 +1,65 @@
+1:"$Sreact.fragment"
+2:I[22016,["/_next/static/chunks/3edeq64_7qljd.js","/_next/static/chunks/1ayq115f4k-pa.js","/_next/static/chunks/1-54ez-ljem17.js"],""]
+3:I[5014,["/_next/static/chunks/3edeq64_7qljd.js","/_next/static/chunks/1ayq115f4k-pa.js","/_next/static/chunks/1-54ez-ljem17.js"],"default"]
+4:I[78454,["/_next/static/chunks/3edeq64_7qljd.js","/_next/static/chunks/1ayq115f4k-pa.js","/_next/static/chunks/1-54ez-ljem17.js"],"AuthForm"]
+5:I[5500,["/_next/static/chunks/3edeq64_7qljd.js","/_next/static/chunks/1ayq115f4k-pa.js","/_next/static/chunks/1-54ez-ljem17.js"],"Image"]
+6:I[44336,["/_next/static/chunks/3edeq64_7qljd.js","/_next/static/chunks/1ayq115f4k-pa.js","/_next/static/chunks/1-54ez-ljem17.js"],"VitrineSeal"]
+7:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+c:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"ViewportBoundary"]
+d:I[97367,["/_next/static/chunks/3fntmmi971322.js"],"MetadataBoundary"]
+:HL["/_next/static/chunks/2n38tom5x5rz0.css","style"]
+:HL["/_next/static/chunks/0xpx9l-qti7jm.css","style"]
+b:X
+30:X
+30:C
+0:{"buildId":"yxcLveNXUrBqRfArRkImt","data":[{"rsc":["$","$1","c",{"children":[[["$","div",null,{"className":"v-root site-root roboto_e52258d1-module__2vSQdq__className -mt-[72px] grid min-h-dvh lg:grid-cols-[minmax(0,1fr)_minmax(0,1.05fr)]","style":{"--v-bg":"#ffffff","--v-surface":"#ffffff","--v-text":"#2a2a2a","--v-muted":"#777777","--v-border":"#e2e2e2","--v-accent":"#f5b50a","--v-accent2":"#f5b50a","--v-on-accent":"#2a2a2a","--v-display":"'roboto', 'roboto Fallback'","--v-body":"'roboto', 'roboto Fallback'","--v-display-weight":700,"--v-display-tracking":"-0.02em","colorScheme":"light"},"children":[["$","div",null,{"className":"flex min-h-dvh flex-col px-6 py-6 sm:px-12","children":[["$","header",null,{"className":"flex items-center justify-between gap-4","children":[["$","$L2",null,{"href":"/vitrine/sites/ferragem-pantanal","className":"text-[20px] font-bold tracking-[-0.02em]","style":{"color":"#2a2a2a"},"children":["Ferragem Pantanal",["$","span",null,{"style":{"color":"#2a2a2a"},"children":"."}]]}],["$","$L2",null,{"href":"/vitrine/sites/ferragem-pantanal","className":"v-muted inline-flex items-center gap-1.5 text-[14px] font-medium hover:text-[var(--v-text)]","children":[["$","$L3",null,{"iconNode":[["path",{"d":"m12 19-7-7 7-7","key":"1l729n"}],["path",{"d":"M19 12H5","key":"x3x0zl"}]],"className":"lucide-arrow-left size-4"}]," Voltar ao site"]}]]}],["$","main",null,{"className":"mx-auto flex w-full max-w-[440px] flex-1 flex-col justify-center py-12","children":["$","$L4",null,{"mode":"entrar","audience":"pf","brand":"Ferragem Pantanal","account":"os seus pedidos","slug":"ferragem-pantanal","base":"/vitrine/sites/ferragem-pantanal"}]}],["$","footer",null,{"className":"v-muted flex flex-wrap justify-between gap-2 text-[12px]","children":[["$","span",null,{"children":["© ",2026," ","Ferragem Pantanal Comércio de Ferramentas Ltda."]}],["$","span",null,{"children":["(67) 3321-5500"," · ","vendas@ferragempantanal.com.br"]}]]}]]}],["$","aside",null,{"className":"relative m-3 hidden overflow-hidden rounded-[28px] lg:block","children":[["$","$L5",null,{"src":"/sites/loja/painel.jpg","alt":"","fill":true,"sizes":"50vw","className":"object-cover"}],["$","div",null,{"className":"absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent"}],["$","figure",null,{"className":"absolute inset-x-10 bottom-10 max-w-[520px] text-white","children":[["$","$L3",null,{"iconNode":[["path",{"d":"M16 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z","key":"rib7q0"}],["path",{"d":"M5 3a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2 1 1 0 0 1 1 1v1a2 2 0 0 1-2 2 1 1 0 0 0-1 1v2a1 1 0 0 0 1 1 6 6 0 0 0 6-6V5a2 2 0 0 0-2-2z","key":"1ymkrd"}]],"className":"lucide-quote size-7 opacity-80","strokeWidth":1.5}],["$","blockquote",null,{"className":"mt-4 text-[24px] font-semibold leading-[1.3]","children":["“","Comprei de manhã e a parafusadeira chegou na obra à tarde. Virei cliente.","”"]}],["$","figcaption",null,{"className":"mt-4 text-[14px]","children":[["$","strong",null,{"children":"Edson Ribeiro"}]," ",["$","span",null,{"className":"opacity-75","children":["· ","Mestre de obras"]}]]}]]}]]}]]}],["$","$L6",null,{"slug":"ferragem-pantanal","page":"entrar"}]],[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/2n38tom5x5rz0.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/0xpx9l-qti7jm.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/1-54ez-ljem17.js","async":true}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],"isPartial":"$@a","staleTime":"$b","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$Lc",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#ffffff"}],["$","meta","3",{"name":"color-scheme","content":"light"}]]}],["$","div",null,{"hidden":true,"children":["$","$Ld",null,{"children":["$","$8",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Entrar · Ferragem Pantanal · Rafael Dourado"}],["$","meta","1",{"name":"description","content":"Sistemas, APIs, SaaS e aplicativos sob medida para empresas que precisam transformar processo em software. Mato Grosso do Sul e todo o Brasil, orçamento em 1 dia útil."}],"$Le","$Lf","$L10","$L11","$L12","$L13","$L14","$L15","$L16","$L17","$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e","$L1f","$L20","$L21","$L22","$L23","$L24","$L25","$L26","$L27","$L28","$L29","$L2a","$L2b"]}]}]}],"$L2c"]}],"isPartial":"$@2d","staleTime":"$b","varyParams":null},{"rsc":"$L2e","isPartial":"$@2f","staleTime":"$b","varyParams":"$30"},{"rsc":"$L31","isPartial":"$@32","staleTime":"$b","varyParams":"$30"},{"rsc":"$L33","isPartial":"$@34","staleTime":"$b","varyParams":"$30"},{"rsc":"$L35","isPartial":"$@36","staleTime":"$b","varyParams":"$30"}],"isUpgradeableISRFallback":false,"a":"$@37","rootVaryParams":null,"needsRuntimeRequest":"$@38"}
+39:I[27201,["/_next/static/chunks/3fntmmi971322.js"],"IconMark"]
+3a:I[39756,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+3b:I[37457,["/_next/static/chunks/3fntmmi971322.js"],"default"]
+9:null
+e:["$","meta","2",{"name":"application-name","content":"Rafael Dourado"}]
+f:["$","link","3",{"rel":"author","href":"https://rafaeldourado.tech"}]
+10:["$","meta","4",{"name":"author","content":"Rafael Dourado"}]
+11:["$","meta","5",{"name":"keywords","content":"contratar programador,programador freelancer,programador em Campo Grande,programador em Dourados,desenvolvedor de software em Mato Grosso do Sul,criar aplicativo para empresa,quanto custa fazer um aplicativo,sistema sob medida para empresa,sistema para pequena empresa,desenvolvimento de software sob medida,desenvolvedor de aplicativo MS,programador para criar sistema,empresa de desenvolvimento de software,consultoria em arquitetura de software,SaaS multiempresa,integração com WhatsApp,DevOps AWS,Python,Go,Next.js,visão computacional,LLM,RAG,Campo Grande,Dourados,Três Lagoas,Mato Grosso do Sul,Curitiba,Paraná,Rafael Dourado Crispim,EasySun,Civix,NextZap,RD Systems,FastAPI,Clean Architecture,machine learning,YOLO,CRM de WhatsApp,CRM para energia solar,sistema para prefeitura,videomonitoramento com IA"}]
+12:["$","meta","6",{"name":"creator","content":"Rafael Dourado"}]
+13:["$","meta","7",{"name":"publisher","content":"Rafael Dourado"}]
+14:["$","meta","8",{"name":"robots","content":"noindex, nofollow"}]
+15:["$","meta","9",{"name":"category","content":"technology"}]
+16:["$","meta","10",{"name":"format-detection","content":"telephone=no"}]
+17:["$","meta","11",{"property":"og:title","content":"Desenvolvimento de software sob medida em MS · Rafael Dourado"}]
+18:["$","meta","12",{"property":"og:description","content":"Sistemas, APIs, SaaS e aplicativos sob medida para empresas que precisam transformar processo em software. Mato Grosso do Sul e todo o Brasil, orçamento em 1 dia útil."}]
+19:["$","meta","13",{"property":"og:url","content":"https://rafaeldourado.tech"}]
+1a:["$","meta","14",{"property":"og:site_name","content":"Rafael Dourado"}]
+1b:["$","meta","15",{"property":"og:locale","content":"pt_BR"}]
+1c:["$","meta","16",{"property":"og:image","content":"https://rafaeldourado.tech/opengraph-image?8333edd9bbbb5e83"}]
+1d:["$","meta","17",{"property":"og:image:type","content":"image/png"}]
+1e:["$","meta","18",{"property":"og:image:width","content":"1200"}]
+1f:["$","meta","19",{"property":"og:image:height","content":"630"}]
+20:["$","meta","20",{"property":"og:image:alt","content":"Rafael Dourado: software sob medida, da arquitetura ao deploy"}]
+21:["$","meta","21",{"property":"og:type","content":"website"}]
+22:["$","meta","22",{"name":"twitter:card","content":"summary_large_image"}]
+23:["$","meta","23",{"name":"twitter:title","content":"Desenvolvimento de software sob medida em MS · Rafael Dourado"}]
+24:["$","meta","24",{"name":"twitter:description","content":"Sistemas, APIs, SaaS e aplicativos sob medida para empresas que precisam transformar processo em software. Mato Grosso do Sul e todo o Brasil, orçamento em 1 dia útil."}]
+25:["$","meta","25",{"name":"twitter:image","content":"https://rafaeldourado.tech/opengraph-image?8333edd9bbbb5e83"}]
+26:["$","meta","26",{"name":"twitter:image:alt","content":"Rafael Dourado: software sob medida, da arquitetura ao deploy"}]
+27:["$","meta","27",{"name":"twitter:image:type","content":"image/png"}]
+28:["$","meta","28",{"name":"twitter:image:width","content":"1200"}]
+29:["$","meta","29",{"name":"twitter:image:height","content":"630"}]
+2a:["$","link","30",{"rel":"icon","href":"/icon.svg?icon.16890kzx9em1g.svg","sizes":"any","type":"image/svg+xml"}]
+2b:["$","$L39","31",{}]
+2c:["$","meta",null,{"name":"next-size-adjust","content":""}]
+2e:["$","$1","c",{"children":[null,["$","$L3a",null,{"parallelRouterKey":"children","template":["$","$L3b",null,{}]}]]}]
+31:["$","$1","c",{"children":[null,["$","$L3a",null,{"parallelRouterKey":"children","template":["$","$L3b",null,{}]}]]}]
+33:["$","$1","c",{"children":[null,["$","$L3a",null,{"parallelRouterKey":"children","template":["$","$L3b",null,{}]}]]}]
+35:["$","$1","c",{"children":[null,["$","$L3a",null,{"parallelRouterKey":"children","template":["$","$L3b",null,{}]}]]}]
+38:true
+b:300
+b:C
+37:0
+2f:"$undefined"
+32:"$undefined"
+34:"$undefined"
+36:"$undefined"
+a:"$undefined"
+2d:"$undefined"

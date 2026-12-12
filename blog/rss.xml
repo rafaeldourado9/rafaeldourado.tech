@@ -1,0 +1,562 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rafael Dourado · Notícias de tecnologia</title>
+    <link>https://rafaeldourado.tech/blog</link>
+    <description>Notícias de engenharia de software traduzidas e resumidas em português, com link para a fonte original.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Sat, 12 Dec 2026 02:04:22 GMT</lastBuildDate>
+    <atom:link href="https://rafaeldourado.tech/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Linguagem Jank passa a se chamar ClojureNative</title>
+      <link>https://rafaeldourado.tech/blog/linguagem-jank-passa-a-se-chamar-clojurenative</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/linguagem-jank-passa-a-se-chamar-clojurenative</guid>
+      <pubDate>Sat, 12 Dec 2026 02:04:22 GMT</pubDate>
+      <description>Projeto de linguagem compatível com Clojure e voltada a compilação nativa anuncia mudança de nome.</description>
+      <source url="https://jank-lang.org/blog/2026-12-11-clojurenative/">Hacker News</source>
+      <category>clojure</category>
+      <category>compilador</category>
+      <category>linguagem</category>
+    </item>
+    <item>
+      <title>Claude suspeitou de remoção de DRM em e-books Kindle e encerrou a sessão</title>
+      <link>https://rafaeldourado.tech/blog/claude-suspeitou-de-remocao-de-drm-em-e-books-kindle-e-encerrou-a-sess</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/claude-suspeitou-de-remocao-de-drm-em-e-books-kindle-e-encerrou-a-sess</guid>
+      <pubDate>Sat, 12 Dec 2026 02:04:10 GMT</pubDate>
+      <description>Usuário relata que a IA da Anthropic bloqueou a interação ao detectar tentativa de burlar proteção de livros digitais próprios.</description>
+      <source url="https://twitter.com/jcenters/status/2131159012800626885">Hacker News</source>
+      <category>Claude</category>
+      <category>DRM</category>
+      <category>direitos autorais</category>
+    </item>
+    <item>
+      <title>IBM proíbe comunicações sobre incidente com HashiCorp</title>
+      <link>https://rafaeldourado.tech/blog/ibm-proibe-comunicacoes-sobre-incidente-com-hashicorp</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/ibm-proibe-comunicacoes-sobre-incidente-com-hashicorp</guid>
+      <pubDate>Sat, 12 Dec 2026 02:03:54 GMT</pubDate>
+      <description>IBM teria ordenado que funcionários não comentem publicamente sobre um incidente envolvendo a HashiCorp.</description>
+      <source url="https://twitter.com/GergelyOrosz/status/2131474363119800642">Hacker News</source>
+      <category>IBM</category>
+      <category>HashiCorp</category>
+      <category>aquisição</category>
+    </item>
+    <item>
+      <title>Comprometendo sistemas globais de passaporte, visto e imigração</title>
+      <link>https://rafaeldourado.tech/blog/comprometendo-sistemas-globais-de-passaporte-visto-e-imigracao</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/comprometendo-sistemas-globais-de-passaporte-visto-e-imigracao</guid>
+      <pubDate>Sat, 12 Dec 2026 02:03:35 GMT</pubDate>
+      <description>Artigo técnico detalha falhas de segurança em sistemas de fronteira usados por múltiplos países.</description>
+      <source url="https://eaton-works.com/2026/12/10/god-mode-at-the-border/">Hacker News</source>
+      <category>segurança</category>
+      <category>imigração</category>
+      <category>vulnerabilidades</category>
+    </item>
+    <item>
+      <title>FortiGate IKEv2 no Linux: contorno com Docker e WireGuard</title>
+      <link>https://rafaeldourado.tech/blog/fortigate-ikev2-no-linux-contorno-com-docker-e-wireguard</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/fortigate-ikev2-no-linux-contorno-com-docker-e-wireguard</guid>
+      <pubDate>Sat, 12 Dec 2026 02:03:15 GMT</pubDate>
+      <description>Autor descreve como contornou a ausência de cliente oficial FortiGate IKEv2 no Linux usando container Docker com WireGuard.</description>
+      <source url="https://www.tabnews.com.br/JeielMiranda/fortigate-ikev2-no-linux-como-contornei-a-falta-de-um-cliente-oficial-usando-docker-e-wireguard">TabNews</source>
+      <category>vpn</category>
+      <category>linux</category>
+      <category>docker</category>
+    </item>
+    <item>
+      <title>minicdc: CDC leve em Go lê binlog do MySQL e publica no RabbitMQ</title>
+      <link>https://rafaeldourado.tech/blog/minicdc-cdc-leve-em-go-le-binlog-do-mysql-e-publica-no-rabbitmq</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/minicdc-cdc-leve-em-go-le-binlog-do-mysql-e-publica-no-rabbitmq</guid>
+      <pubDate>Sat, 12 Dec 2026 02:02:55 GMT</pubDate>
+      <description>Autor apresenta minicdc, ferramenta em Go que captura mudanças no MySQL via binlog e envia para RabbitMQ sem depender de Debezium nem Kafka.</description>
+      <source url="https://www.tabnews.com.br/damtaipu/minicdc-cdc-leve-em-go-mysql-binlog-rabbitmq-sem-debezium-e-sem-kafka">TabNews</source>
+      <category>CDC</category>
+      <category>MySQL</category>
+      <category>RabbitMQ</category>
+    </item>
+    <item>
+      <title>Pesquisador MSNightmare, que divulgou 14 falhas zero-day no Windows, morre</title>
+      <link>https://rafaeldourado.tech/blog/pesquisador-msnightmare-que-divulgou-14-falhas-zero-day-no-windows-mor</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pesquisador-msnightmare-que-divulgou-14-falhas-zero-day-no-windows-mor</guid>
+      <pubDate>Sat, 12 Dec 2026 02:02:36 GMT</pubDate>
+      <description>Comunidade de segurança confirma morte do pesquisador conhecido como MSNightmare, autor de 14 vulnerabilidades zero-day no Windows.</description>
+      <source url="https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/">Hacker News</source>
+      <category>pesquisador</category>
+      <category>zero-day</category>
+      <category>windows</category>
+    </item>
+    <item>
+      <title>OpenAI apresenta GPT-6.3 Astra</title>
+      <link>https://rafaeldourado.tech/blog/openai-apresenta-gpt-6-3-astra</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/openai-apresenta-gpt-6-3-astra</guid>
+      <pubDate>Sat, 12 Dec 2026 02:02:20 GMT</pubDate>
+      <description>OpenAI anuncia o lançamento do modelo GPT-6.3 Astra com grande repercussão na comunidade técnica.</description>
+      <source url="https://openai.com/index/introducing-gpt-6-3-astra/">Hacker News</source>
+      <category>openai</category>
+      <category>llm</category>
+      <category>lancamento</category>
+    </item>
+    <item>
+      <title>OpenFace – Arquivo permanente para modelos de IA de código aberto</title>
+      <link>https://rafaeldourado.tech/blog/openface-arquivo-permanente-para-modelos-de-ia-de-codigo-aberto</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/openface-arquivo-permanente-para-modelos-de-ia-de-codigo-aberto</guid>
+      <pubDate>Sat, 12 Dec 2026 02:01:32 GMT</pubDate>
+      <description>OpenFace surge como um repositório duradouro para preservar modelos de inteligência artificial de código aberto.</description>
+      <source url="https://openface.co/">Hacker News</source>
+      <category>arquivo</category>
+      <category>modelos abertos</category>
+      <category>preservação</category>
+    </item>
+    <item>
+      <title>Dario Amodei quer destruir LLMs abertos via TRACE Act?</title>
+      <link>https://rafaeldourado.tech/blog/dario-amodei-quer-destruir-llms-abertos-via-trace-act</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/dario-amodei-quer-destruir-llms-abertos-via-trace-act</guid>
+      <pubDate>Sat, 12 Dec 2026 02:01:12 GMT</pubDate>
+      <description>Discussão no Hacker News questiona se CEO da Anthropic apoia legislação que prejudicaria modelos de IA de pesos abertos.</description>
+      <source url="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants">Hacker News</source>
+      <category>IA aberta</category>
+      <category>regulação</category>
+      <category>Anthropic</category>
+    </item>
+    <item>
+      <title>Anthropic pede que desenvolvedores removam estrutura ultrapassada de harnesses de agentes</title>
+      <link>https://rafaeldourado.tech/blog/anthropic-pede-que-desenvolvedores-removam-estrutura-ultrapassada-de-h</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/anthropic-pede-que-desenvolvedores-removam-estrutura-ultrapassada-de-h</guid>
+      <pubDate>Fri, 11 Dec 2026 02:18:01 GMT</pubDate>
+      <description>Anthropic publica guia recomendando a remoção de estruturas legadas em harnesses de agentes, pois modelos atuais já verificam o próprio trabalho e lidam com tarefas longas.</description>
+      <source url="https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>agentes de IA</category>
+      <category>Anthropic</category>
+      <category>Claude Code</category>
+    </item>
+    <item>
+      <title>A atenção realmente é tudo o que você precisa</title>
+      <link>https://rafaeldourado.tech/blog/a-atencao-realmente-e-tudo-o-que-voce-precisa</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-atencao-realmente-e-tudo-o-que-voce-precisa</guid>
+      <pubDate>Fri, 11 Dec 2026 02:17:29 GMT</pubDate>
+      <description>Postagem no blog de Nick Alexander discute o princípio &quot;Attention is all you need&quot; popularizado pela arquitetura Transformer.</description>
+      <source url="https://nickalexander.org/attention-really-is-all-you-need.html">Hacker News</source>
+      <category>inteligência artificial</category>
+      <category>transformers</category>
+      <category>arquitetura de modelos</category>
+    </item>
+    <item>
+      <title>Gemini Transcribe 1</title>
+      <link>https://rafaeldourado.tech/blog/gemini-transcribe-1</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/gemini-transcribe-1</guid>
+      <pubDate>Fri, 11 Dec 2026 02:17:10 GMT</pubDate>
+      <description>Google anuncia o Gemini Transcribe 1, novo modelo de inteligência artificial focado em transcrição de áudio com alta precisão.</description>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/">Hacker News</source>
+      <category>google</category>
+      <category>gemini</category>
+      <category>transcrição</category>
+    </item>
+    <item>
+      <title>Capital privado está piorando o atendimento veterinário, dizem profissionais e tutores</title>
+      <link>https://rafaeldourado.tech/blog/capital-privado-esta-piorando-o-atendimento-veterinario-dizem-profissi</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/capital-privado-esta-piorando-o-atendimento-veterinario-dizem-profissi</guid>
+      <pubDate>Fri, 11 Dec 2026 02:16:11 GMT</pubDate>
+      <description>Reportagem do Berkeleyside relata que a compra de clínicas por fundos de investimento eleva custos e reduz a autonomia de veterinários.</description>
+      <source url="https://www.berkeleyside.org/2026/12/07/private-equity-veterinarian-pet-care">Hacker News</source>
+      <category>private equity</category>
+      <category>veterinária</category>
+      <category>saúde animal</category>
+    </item>
+    <item>
+      <title>Qwen-SVG: novo repositório da equipe Qwen chama atenção no Hacker News</title>
+      <link>https://rafaeldourado.tech/blog/qwen-svg-novo-repositorio-da-equipe-qwen-chama-atencao-no-hacker-news</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/qwen-svg-novo-repositorio-da-equipe-qwen-chama-atencao-no-hacker-news</guid>
+      <pubDate>Fri, 11 Dec 2026 02:15:47 GMT</pubDate>
+      <description>Repositório Qwen-SVG da Alibaba atinge 658 pontos e 91 comentários no Hacker News.</description>
+      <source url="https://github.com/QwenLM/Qwen-SVG">Hacker News</source>
+      <category>Qwen</category>
+      <category>Alibaba</category>
+      <category>SVG</category>
+    </item>
+    <item>
+      <title>Pior aluguel de carro de todos os tempos</title>
+      <link>https://rafaeldourado.tech/blog/pior-aluguel-de-carro-de-todos-os-tempos</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pior-aluguel-de-carro-de-todos-os-tempos</guid>
+      <pubDate>Fri, 11 Dec 2026 02:15:28 GMT</pubDate>
+      <description>Postagem no blog pessoal de Ron Garret relata experiência desastrosa com locadora de veículos e repercute no Hacker News com 565 pontos e 330 comentários.</description>
+      <source url="http://blog.rongarret.info/2026/12/worst-car-rental-ever.html">Hacker News</source>
+      <category>atendimento ao cliente</category>
+      <category>experiência do usuário</category>
+      <category>viral</category>
+    </item>
+    <item>
+      <title>A enxurrada de vulnerabilidades vem de 40 anos de dívida técnica</title>
+      <link>https://rafaeldourado.tech/blog/a-enxurrada-de-vulnerabilidades-vem-de-40-anos-de-divida-tecnica</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-enxurrada-de-vulnerabilidades-vem-de-40-anos-de-divida-tecnica</guid>
+      <pubDate>Fri, 11 Dec 2026 02:15:13 GMT</pubDate>
+      <description>Artigo de Eugene Spafford argumenta que a onda atual de falhas de segurança é consequência direta de décadas de decisões de projeto adiadas.</description>
+      <source url="https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf">Hacker News</source>
+      <category>dívida técnica</category>
+      <category>vulnerabilidades</category>
+      <category>sistemas legados</category>
+    </item>
+    <item>
+      <title>GitLab implanta injeção de prompt em todas as instâncias</title>
+      <link>https://rafaeldourado.tech/blog/gitlab-implanta-injecao-de-prompt-em-todas-as-instancias</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/gitlab-implanta-injecao-de-prompt-em-todas-as-instancias</guid>
+      <pubDate>Fri, 11 Dec 2026 02:14:55 GMT</pubDate>
+      <description>Relato técnico aponta que GitLab teria ativado recurso de injeção de prompt em toda a base de instâncias da plataforma.</description>
+      <source url="https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/">Hacker News</source>
+      <category>GitLab</category>
+      <category>inteligência artificial</category>
+      <category>segurança</category>
+    </item>
+    <item>
+      <title>Cloudflare retira 1.1.1.1 da Bélgica após retirada forçada</title>
+      <link>https://rafaeldourado.tech/blog/cloudflare-retira-1-1-1-1-da-belgica-apos-retirada-forcada</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/cloudflare-retira-1-1-1-1-da-belgica-apos-retirada-forcada</guid>
+      <pubDate>Fri, 11 Dec 2026 02:14:37 GMT</pubDate>
+      <description>Cloudflare removeu seu resolvedor DNS público 1.1.1.1 da Bélgica por determinação legal.</description>
+      <source url="https://blog.cloudflare.com/1111-withdrawal-from-belgium/">Hacker News</source>
+      <category>dns</category>
+      <category>cloudflare</category>
+      <category>bélgica</category>
+    </item>
+    <item>
+      <title>GitHub Sponsors cobrou taxa de US$ 1 mil em doação de US$ 1 mil</title>
+      <link>https://rafaeldourado.tech/blog/github-sponsors-cobrou-taxa-de-us-1-mil-em-doacao-de-us-1-mil</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/github-sponsors-cobrou-taxa-de-us-1-mil-em-doacao-de-us-1-mil</guid>
+      <pubDate>Fri, 11 Dec 2026 02:13:28 GMT</pubDate>
+      <description>Bug no GitHub Sponsors fez plataforma cobrar taxa igual ao valor da doação, zerando repasse ao desenvolvedor.</description>
+      <source url="https://hyperknot.com/blog/github-sponsors-fee-bug/">Hacker News</source>
+      <category>github</category>
+      <category>patrocínio</category>
+      <category>bug</category>
+    </item>
+    <item>
+      <title>Kimi K3.1 Pro equipara-se a Claude Mythos 5 em novos testes de cibersegurança</title>
+      <link>https://rafaeldourado.tech/blog/kimi-k3-1-pro-equipara-se-a-claude-mythos-5-em-novos-testes-de-ciberse</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/kimi-k3-1-pro-equipara-se-a-claude-mythos-5-em-novos-testes-de-ciberse</guid>
+      <pubDate>Wed, 09 Dec 2026 23:53:16 GMT</pubDate>
+      <description>Instituto de Segurança de IA do Reino Unido avalia modelo chinês Kimi K3.1 Pro e constata desempenho semelhante ao Claude Mythos 5 em cenários de ataque e defesa cibernética.</description>
+      <source url="https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges">Hacker News</source>
+      <category>avaliação de modelos</category>
+      <category>cibersegurança</category>
+      <category>riscos de IA</category>
+    </item>
+    <item>
+      <title>Pergunte ao HN: Quais são os melhores recursos e exemplos para escrever bem?</title>
+      <link>https://rafaeldourado.tech/blog/pergunte-ao-hn-quais-sao-os-melhores-recursos-e-exemplos-para-escrever</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pergunte-ao-hn-quais-sao-os-melhores-recursos-e-exemplos-para-escrever</guid>
+      <pubDate>Wed, 09 Dec 2026 23:53:00 GMT</pubDate>
+      <description>Usuário pede recomendações de livros, cursos e sites para melhorar a escrita técnica sem depender de conteúdo gerado por IA.</description>
+      <source url="https://news.ycombinator.com/item?id=50820868">Hacker News</source>
+      <category>escrita técnica</category>
+      <category>comunicação</category>
+      <category>recursos de aprendizagem</category>
+    </item>
+    <item>
+      <title>Gateway MCP do PayPal processa 3,6 milhões de chamadas em quase 200 servidores</title>
+      <link>https://rafaeldourado.tech/blog/gateway-mcp-do-paypal-processa-3-6-milhoes-de-chamadas-em-quase-200-se</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/gateway-mcp-do-paypal-processa-3-6-milhoes-de-chamadas-em-quase-200-se</guid>
+      <pubDate>Wed, 09 Dec 2026 23:52:41 GMT</pubDate>
+      <description>PayPal criou gateway empresarial MCP que conecta quase 200 servidores e 3.318 ferramentas centralizando conectividade, identidade e autorização.</description>
+      <source url="https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>MCP</category>
+      <category>PayPal</category>
+      <category>gateway de IA</category>
+    </item>
+    <item>
+      <title>Downloads e doações ao LibreOffice disparam enquanto Europa desconfia de tecnologia dos EUA</title>
+      <link>https://rafaeldourado.tech/blog/downloads-e-doacoes-ao-libreoffice-disparam-enquanto-europa-desconfia-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/downloads-e-doacoes-ao-libreoffice-disparam-enquanto-europa-desconfia-</guid>
+      <pubDate>Wed, 09 Dec 2026 23:52:25 GMT</pubDate>
+      <description>Europa aumenta adoção do LibreOffice por cautela com dependência de tecnologia americana.</description>
+      <source url="https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394">Hacker News</source>
+      <category>LibreOffice</category>
+      <category>Europa</category>
+      <category>software livre</category>
+    </item>
+    <item>
+      <title>HashiCorp identifica acesso não autorizado ao HCP Terraform</title>
+      <link>https://rafaeldourado.tech/blog/hashicorp-identifica-acesso-nao-autorizado-ao-hcp-terraform</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/hashicorp-identifica-acesso-nao-autorizado-ao-hcp-terraform</guid>
+      <pubDate>Wed, 09 Dec 2026 23:52:13 GMT</pubDate>
+      <description>HashiCorp divulgou atualização de segurança sobre acesso não autorizado aos sistemas de CI que afetam o HCP Terraform.</description>
+      <source url="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844">Hacker News</source>
+      <category>HashiCorp</category>
+      <category>Terraform</category>
+      <category>vazamento</category>
+    </item>
+    <item>
+      <title>Laravel para Rust em beta público com runtime assíncrono e checagem em compilação</title>
+      <link>https://rafaeldourado.tech/blog/laravel-para-rust-em-beta-publico-com-runtime-assincrono-e-checagem-em</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/laravel-para-rust-em-beta-publico-com-runtime-assincrono-e-checagem-em</guid>
+      <pubDate>Wed, 09 Dec 2026 23:51:50 GMT</pubDate>
+      <description>Laravel lança versão em Rust construída sobre Axum e Tokio, com rotas verificadas em compilação e WebSockets próprio, prometendo 18x mais throughput que o PHP.</description>
+      <source url="https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Laravel</category>
+      <category>Rust</category>
+      <category>framework</category>
+    </item>
+    <item>
+      <title>A internet precisa de novas fechaduras. Não deixe a NSA escolhê-las</title>
+      <link>https://rafaeldourado.tech/blog/a-internet-precisa-de-novas-fechaduras-nao-deixe-a-nsa-escolhe-las</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-internet-precisa-de-novas-fechaduras-nao-deixe-a-nsa-escolhe-las</guid>
+      <pubDate>Wed, 09 Dec 2026 23:51:20 GMT</pubDate>
+      <description>Artigo defende novos padrões de criptografia para a internet livres de influência da agência de segurança dos EUA.</description>
+      <source url="https://soghoian.net/blog/internet-needs-new-locks/">Hacker News</source>
+      <category>criptografia</category>
+      <category>vigilância</category>
+      <category>padronização</category>
+    </item>
+    <item>
+      <title>Dario Amodei teria autorizado download de 5 milhões de livros do LibGen, dizem processos</title>
+      <link>https://rafaeldourado.tech/blog/dario-amodei-teria-autorizado-download-de-5-milhoes-de-livros-do-libge</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/dario-amodei-teria-autorizado-download-de-5-milhoes-de-livros-do-libge</guid>
+      <pubDate>Wed, 09 Dec 2026 23:50:38 GMT</pubDate>
+      <description>Documentos judiciais indicam que o CEO da Anthropic aprovou uso de acervo pirata para treinar modelos de IA.</description>
+      <source url="https://twitter.com/i/trending/2130681329087906197">Hacker News</source>
+      <category>Dario Amodei</category>
+      <category>Anthropic</category>
+      <category>direitos autorais</category>
+    </item>
+    <item>
+      <title>Theta: Um modelo base treinado diretamente em pesos de redes neurais</title>
+      <link>https://rafaeldourado.tech/blog/theta-um-modelo-base-treinado-diretamente-em-pesos-de-redes-neurais</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/theta-um-modelo-base-treinado-diretamente-em-pesos-de-redes-neurais</guid>
+      <pubDate>Wed, 09 Dec 2026 23:49:52 GMT</pubDate>
+      <description>Weightspace Labs anuncia Theta, modelo base treinado diretamente sobre pesos de redes neurais.</description>
+      <source url="https://weightspacelabs.ai/theta/">Hacker News</source>
+      <category>modelo base</category>
+      <category>espaço de pesos</category>
+      <category>weightspace labs</category>
+    </item>
+    <item>
+      <title>Anneal – Verificação formal para programas Rust no Lean 4</title>
+      <link>https://rafaeldourado.tech/blog/anneal-verificacao-formal-para-programas-rust-no-lean-4</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/anneal-verificacao-formal-para-programas-rust-no-lean-4</guid>
+      <pubDate>Wed, 09 Dec 2026 23:49:01 GMT</pubDate>
+      <description>Google lança Anneal, ferramenta que permite verificação formal de código Rust usando a linguagem Lean 4.</description>
+      <source url="https://github.com/google/anneal">Hacker News</source>
+      <category>Rust</category>
+      <category>Verificação formal</category>
+      <category>Lean 4</category>
+    </item>
+    <item>
+      <title>Bruxelas classifica AWS e Azure como gatekeepers de nuvem</title>
+      <link>https://rafaeldourado.tech/blog/bruxelas-classifica-aws-e-azure-como-gatekeepers-de-nuvem</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/bruxelas-classifica-aws-e-azure-como-gatekeepers-de-nuvem</guid>
+      <pubDate>Tue, 08 Dec 2026 21:08:02 GMT</pubDate>
+      <description>Comissão Europeia dá seis meses para que Amazon e Microsoft cumpram regras do Digital Markets Act visando reduzir dependência de fornecedores.</description>
+      <source url="https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268">The Register</source>
+      <category>Digital Markets Act</category>
+      <category>nuvem</category>
+      <category>regulação</category>
+    </item>
+    <item>
+      <title>IA no navegador sem servidor: guia prático da Prompt API</title>
+      <link>https://rafaeldourado.tech/blog/ia-no-navegador-sem-servidor-guia-pratico-da-prompt-api</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/ia-no-navegador-sem-servidor-guia-pratico-da-prompt-api</guid>
+      <pubDate>Tue, 08 Dec 2026 21:06:58 GMT</pubDate>
+      <description>Chrome e Edge passam a rodar modelos de linguagem locais via JavaScript, dispensando servidores e chaves de API.</description>
+      <source url="https://www.tabnews.com.br/arijesus/ia-rodando-no-navegador-sem-servidor-e-sem-chave-de-api-um-guia-pratico-da-prompt-api">TabNews</source>
+      <category>Prompt API</category>
+      <category>IA local</category>
+      <category>navegador</category>
+    </item>
+    <item>
+      <title>UE tenta aprovar vigilância em massa Chat Control pela porta dos fundos</title>
+      <link>https://rafaeldourado.tech/blog/ue-tenta-aprovar-vigilancia-em-massa-chat-control-pela-porta-dos-fundo</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/ue-tenta-aprovar-vigilancia-em-massa-chat-control-pela-porta-dos-fundo</guid>
+      <pubDate>Tue, 08 Dec 2026 21:06:44 GMT</pubDate>
+      <description>Artigo denuncia que União Europeia avança com legislação de monitoramento de comunicações privadas sob pretexto de combater abuso infantil.</description>
+      <source url="https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance">Hacker News</source>
+      <category>vigilância</category>
+      <category>criptografia</category>
+      <category>privacidade</category>
+    </item>
+    <item>
+      <title>Amazon lança Ergo, modelo agente de pesos abertos com 1,1 trilhão de parâmetros</title>
+      <link>https://rafaeldourado.tech/blog/amazon-lanca-ergo-modelo-agente-de-pesos-abertos-com-1-1-trilhao-de-pa</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/amazon-lanca-ergo-modelo-agente-de-pesos-abertos-com-1-1-trilhao-de-pa</guid>
+      <pubDate>Tue, 08 Dec 2026 21:06:28 GMT</pubDate>
+      <description>Amazon anuncia Ergo, modelo de mistura de especialistas com 1,1 trilhão de parâmetros que supera concorrentes abertos em benchmarks de programação.</description>
+      <source url="https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>modelo aberto</category>
+      <category>Amazon</category>
+      <category>benchmarks de código</category>
+    </item>
+    <item>
+      <title>Alpöge afirma ter provas para conjecturas ABC, Vojta e outros problemas maiores da teoria dos números</title>
+      <link>https://rafaeldourado.tech/blog/alpoge-afirma-ter-provas-para-conjecturas-abc-vojta-e-outros-problemas</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/alpoge-afirma-ter-provas-para-conjecturas-abc-vojta-e-outros-problemas</guid>
+      <pubDate>Tue, 08 Dec 2026 21:05:56 GMT</pubDate>
+      <description>Matemático anuncia em rede social ter demonstrado conjecturas centrais da teoria dos números, incluindo ABC e Vojta, aguardando revisão da comunidade.</description>
+      <source url="https://twitter.com/__alpoge__/status/2130080183470411888">Hacker News</source>
+      <category>matemática</category>
+      <category>teoria dos números</category>
+      <category>conjectura ABC</category>
+    </item>
+    <item>
+      <title>Sobre a palestra de Donald Knuth: &quot;Claude e A Arte da Programação de Computadores&quot;</title>
+      <link>https://rafaeldourado.tech/blog/sobre-a-palestra-de-donald-knuth-claude-e-a-arte-da-programacao-de-com</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/sobre-a-palestra-de-donald-knuth-claude-e-a-arte-da-programacao-de-com</guid>
+      <pubDate>Tue, 08 Dec 2026 21:05:11 GMT</pubDate>
+      <description>Artigo no LessWrong discute a palestra de Donald Knuth sobre Claude Shannon e sua obra seminal A Arte da Programação de Computadores.</description>
+      <source url="https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end">Hacker News</source>
+      <category>Donald Knuth</category>
+      <category>Claude Shannon</category>
+      <category>história da computação</category>
+    </item>
+    <item>
+      <title>Amazon API Gateway ganha portal para descobrir APIs e endpoints de IA</title>
+      <link>https://rafaeldourado.tech/blog/amazon-api-gateway-ganha-portal-para-descobrir-apis-e-endpoints-de-ia</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/amazon-api-gateway-ganha-portal-para-descobrir-apis-e-endpoints-de-ia</guid>
+      <pubDate>Tue, 08 Dec 2026 21:03:45 GMT</pubDate>
+      <description>AWS lança API Portal no Amazon API Gateway para inventariar APIs da organização e identificar endpoints de IA como MCP, A2A e LLM.</description>
+      <source url="https://www.infoq.com/news/2026/12/aws-api-gateway-api-portal/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>api gateway</category>
+      <category>aws</category>
+      <category>descoberta de api</category>
+    </item>
+    <item>
+      <title>Google DeepMind libera CellGemma como código aberto para prever respostas celulares</title>
+      <link>https://rafaeldourado.tech/blog/google-deepmind-libera-cellgemma-como-codigo-aberto-para-prever-respos</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/google-deepmind-libera-cellgemma-como-codigo-aberto-para-prever-respos</guid>
+      <pubDate>Tue, 08 Dec 2026 21:03:27 GMT</pubDate>
+      <description>Google DeepMind disponibiliza o modelo CellGemma sob licença Apache 2.0, capaz de prever alterações na expressão gênica de células após tratamentos, rodando em uma única GPU.</description>
+      <source url="https://www.infoq.com/news/2026/12/cellgemma-google-deepmind/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>inteligência artificial</category>
+      <category>biologia computacional</category>
+      <category>código aberto</category>
+    </item>
+    <item>
+      <title>Google anuncia Nano Banana 3, nova versão de modelo Gemini</title>
+      <link>https://rafaeldourado.tech/blog/google-anuncia-nano-banana-3-nova-versao-de-modelo-gemini</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/google-anuncia-nano-banana-3-nova-versao-de-modelo-gemini</guid>
+      <pubDate>Tue, 08 Dec 2026 21:02:53 GMT</pubDate>
+      <description>Google lança terceira iteração do modelo Nano Banana, parte da família Gemini, com foco em eficiência e desempenho.</description>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/">Hacker News</source>
+      <category>Gemini</category>
+      <category>modelos leves</category>
+      <category>IA no dispositivo</category>
+    </item>
+    <item>
+      <title>Atualização de segurança sobre sistemas de CI da HashiCorp</title>
+      <link>https://rafaeldourado.tech/blog/atualizacao-de-seguranca-sobre-sistemas-de-ci-da-hashicorp</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/atualizacao-de-seguranca-sobre-sistemas-de-ci-da-hashicorp</guid>
+      <pubDate>Tue, 08 Dec 2026 21:02:19 GMT</pubDate>
+      <description>HashiCorp divulga atualização de segurança referente aos seus sistemas de integração contínua.</description>
+      <source url="https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844">Hacker News</source>
+      <category>hashicorp</category>
+      <category>ci</category>
+      <category>segurança</category>
+    </item>
+    <item>
+      <title>Desenvolvedor lança Vektryn: radar de vagas tech que filtra duplicatas e avalia currículos</title>
+      <link>https://rafaeldourado.tech/blog/desenvolvedor-lanca-vektryn-radar-de-vagas-tech-que-filtra-duplicatas-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/desenvolvedor-lanca-vektryn-radar-de-vagas-tech-que-filtra-duplicatas-</guid>
+      <pubDate>Mon, 07 Dec 2026 22:25:49 GMT</pubDate>
+      <description>Backend developer Rafael Bastiani criou o Vektryn, ferramenta que agrega vagas tech do Brasil e exterior, remove duplicatas e usa embeddings para avaliar aderência de currículos.</description>
+      <source url="https://www.tabnews.com.br/rjdebastiani/pitch-criei-o-vektryn-radar-de-vagas-tech-para-brasil-e-exterior">TabNews</source>
+      <category>vagas tech</category>
+      <category>busca vetorial</category>
+      <category>carreira dev</category>
+    </item>
+    <item>
+      <title>Então todo software agora é grátis no sentido de custo zero?</title>
+      <link>https://rafaeldourado.tech/blog/entao-todo-software-agora-e-gratis-no-sentido-de-custo-zero</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/entao-todo-software-agora-e-gratis-no-sentido-de-custo-zero</guid>
+      <pubDate>Mon, 07 Dec 2026 22:25:35 GMT</pubDate>
+      <description>Artigo de Mat Duggan questiona se todo software tornou-se gratuito em custo monetário, gerando debate com 430 pontos e 352 comentários no Hacker News.</description>
+      <source url="https://matduggan.com/so-all-software-is-free-as-in-money-now/">Hacker News</source>
+      <category>precificação</category>
+      <category>open source</category>
+      <category>modelo de negócio</category>
+    </item>
+    <item>
+      <title>Eles estão vibecoding no campo</title>
+      <link>https://rafaeldourado.tech/blog/eles-estao-vibecoding-no-campo</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/eles-estao-vibecoding-no-campo</guid>
+      <pubDate>Mon, 07 Dec 2026 22:24:35 GMT</pubDate>
+      <description>Post no fig.blue explora o uso de vibecoding, codificar com IA sem revisão rigorosa, em produção, com 336 pontos no Hacker News.</description>
+      <source url="https://fig.blue/posts/they-are-vibecoding-in-the-field/">Hacker News</source>
+      <category>vibecoding</category>
+      <category>ia generativa</category>
+      <category>desenvolvimento</category>
+    </item>
+    <item>
+      <title>Sem internet, sem problema: LoRa para um refúgio alpino off-grid</title>
+      <link>https://rafaeldourado.tech/blog/sem-internet-sem-problema-lora-para-um-refugio-alpino-off-grid</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/sem-internet-sem-problema-lora-para-um-refugio-alpino-off-grid</guid>
+      <pubDate>Mon, 07 Dec 2026 22:23:57 GMT</pubDate>
+      <description>Artigo detalha como usar rede LoRa de longo alcance para comunicação em refúgio alpino sem conexão à internet.</description>
+      <source url="https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/">Hacker News</source>
+      <category>LoRa</category>
+      <category>off-grid</category>
+      <category>IoT</category>
+    </item>
+    <item>
+      <title>Google lança A2UI 1.0 com chamadas bidirecionais para interfaces de agentes</title>
+      <link>https://rafaeldourado.tech/blog/google-lanca-a2ui-1-0-com-chamadas-bidirecionais-para-interfaces-de-ag</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/google-lanca-a2ui-1-0-com-chamadas-bidirecionais-para-interfaces-de-ag</guid>
+      <pubDate>Mon, 07 Dec 2026 22:23:36 GMT</pubDate>
+      <description>Google lança A2UI 1.0, protocolo aberto para agentes de IA retornarem interfaces interativas com chamadas bidirecionais e acessibilidade nativa.</description>
+      <source url="https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>A2UI</category>
+      <category>agentes de IA</category>
+      <category>protocolo aberto</category>
+    </item>
+    <item>
+      <title>AWS relança Amplify como plataforma full-stack com Postgres e deploys guiados por agentes</title>
+      <link>https://rafaeldourado.tech/blog/aws-relanca-amplify-como-plataforma-full-stack-com-postgres-e-deploys-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/aws-relanca-amplify-como-plataforma-full-stack-com-postgres-e-deploys-</guid>
+      <pubDate>Mon, 07 Dec 2026 22:23:07 GMT</pubDate>
+      <description>AWS unifica hospedagem, PostgreSQL gerenciado, autenticação e API compatível com PostgREST no Amplify com planos mensais fixos, voltado a desenvolvedores e agentes de código.</description>
+      <source url="https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>AWS Amplify</category>
+      <category>PostgreSQL</category>
+      <category>full-stack</category>
+    </item>
+    <item>
+      <title>Materia-UI: biblioteca de componentes de interface inspirada em Final Fantasy VII</title>
+      <link>https://rafaeldourado.tech/blog/materia-ui-biblioteca-de-componentes-de-interface-inspirada-em-final-f</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/materia-ui-biblioteca-de-componentes-de-interface-inspirada-em-final-f</guid>
+      <pubDate>Mon, 07 Dec 2026 22:22:18 GMT</pubDate>
+      <description>Biblioteca de componentes de interface traz visual de Final Fantasy VII para aplicações web.</description>
+      <source url="https://www.materia-ui.com/">Hacker News</source>
+      <category>biblioteca de componentes</category>
+      <category>Final Fantasy VII</category>
+      <category>React</category>
+    </item>
+    <item>
+      <title>Obrigado, HN: Seis Anos de Matemática</title>
+      <link>https://rafaeldourado.tech/blog/obrigado-hn-seis-anos-de-matematica</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/obrigado-hn-seis-anos-de-matematica</guid>
+      <pubDate>Mon, 07 Dec 2026 22:21:54 GMT</pubDate>
+      <description>Um comentário no Hacker News inspirou um profissional a estudar matemática por seis anos até concluir mestrado na Open University.</description>
+      <source url="https://news.ycombinator.com/item?id=50798828">Hacker News</source>
+      <category>estudo contínuo</category>
+      <category>carreira</category>
+      <category>matemática</category>
+    </item>
+    <item>
+      <title>Android 17 roda em aba do navegador no Linux via WebAssembly (unkernel)</title>
+      <link>https://rafaeldourado.tech/blog/android-17-roda-em-aba-do-navegador-no-linux-via-webassembly-unkernel</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/android-17-roda-em-aba-do-navegador-no-linux-via-webassembly-unkernel</guid>
+      <pubDate>Mon, 07 Dec 2026 22:21:33 GMT</pubDate>
+      <description>Projeto unkernel compila Android 17 para WebAssembly e permite executá-lo dentro de uma aba do navegador no Linux.</description>
+      <source url="https://wasmdroid.dev/">Hacker News</source>
+      <category>webassembly</category>
+      <category>android</category>
+      <category>linux</category>
+    </item>
+    <item>
+      <title>Cadeia de vulnerabilidades críticas nos clientes do TeamViewer</title>
+      <link>https://rafaeldourado.tech/blog/cadeia-de-vulnerabilidades-criticas-nos-clientes-do-teamviewer</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/cadeia-de-vulnerabilidades-criticas-nos-clientes-do-teamviewer</guid>
+      <pubDate>Mon, 07 Dec 2026 22:21:13 GMT</pubDate>
+      <description>TeamViewer publica boletim TV-2026-1017 sobre cadeia de vulnerabilidades críticas nos seus clientes; falha tem gravidade máxima.</description>
+      <source url="https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/">Hacker News</source>
+      <category>teamviewer</category>
+      <category>vulnerabilidade crítica</category>
+      <category>acesso remoto</category>
+    </item>
+  </channel>
+</rss>
