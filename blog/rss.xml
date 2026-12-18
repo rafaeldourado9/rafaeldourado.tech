@@ -1,0 +1,548 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rafael Dourado · Notícias de tecnologia</title>
+    <link>https://rafaeldourado.tech/blog</link>
+    <description>Notícias de engenharia de software traduzidas e resumidas em português, com link para a fonte original.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Fri, 18 Dec 2026 15:32:48 GMT</lastBuildDate>
+    <atom:link href="https://rafaeldourado.tech/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>NoModem: LTE no ESP32-S3 de US$ 5 sem chip de modem nem SIM card</title>
+      <link>https://rafaeldourado.tech/blog/nomodem-lte-no-esp32-s3-de-us-5-sem-chip-de-modem-nem-sim-card</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/nomodem-lte-no-esp32-s3-de-us-5-sem-chip-de-modem-nem-sim-card</guid>
+      <pubDate>Fri, 18 Dec 2026 15:32:48 GMT</pubDate>
+      <description>Projeto open source permite conectividade LTE em microcontrolador barato usando apenas o rádio Wi-Fi/Bluetooth integrado.</description>
+      <source url="https://github.com/jonathanmuller/NoModem">Hacker News</source>
+      <category>ESP32</category>
+      <category>LTE</category>
+      <category>embarcados</category>
+    </item>
+    <item>
+      <title>Anthropic publica conjecturas de pesquisa sobre o modelo Claude</title>
+      <link>https://rafaeldourado.tech/blog/anthropic-publica-conjecturas-de-pesquisa-sobre-o-modelo-claude</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/anthropic-publica-conjecturas-de-pesquisa-sobre-o-modelo-claude</guid>
+      <pubDate>Fri, 18 Dec 2026 15:32:41 GMT</pubDate>
+      <description>A Anthropic divulgou uma lista de hipóteses abertas sobre o comportamento e a segurança do seu modelo de linguagem Claude, convidando a comunidade a debater e testar essas ideias.</description>
+      <source url="https://www.anthropic.com/conjectures">Hacker News</source>
+      <category>Anthropic</category>
+      <category>Claude</category>
+      <category>pesquisa em IA</category>
+    </item>
+    <item>
+      <title>Observabilidade de agentes do Grafana Cloud atinge disponibilidade geral</title>
+      <link>https://rafaeldourado.tech/blog/observabilidade-de-agentes-do-grafana-cloud-atinge-disponibilidade-ger</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/observabilidade-de-agentes-do-grafana-cloud-atinge-disponibilidade-ger</guid>
+      <pubDate>Fri, 18 Dec 2026 15:32:27 GMT</pubDate>
+      <description>Grafana Labs libera a observabilidade de agentes de IA no Grafana Cloud, permitindo monitorar e avaliar agentes sem SDK proprietário.</description>
+      <source url="https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>observabilidade</category>
+      <category>agentes de ia</category>
+      <category>grafana cloud</category>
+    </item>
+    <item>
+      <title>Adeus Electron: Desktop nativo e web no Rune</title>
+      <link>https://rafaeldourado.tech/blog/adeus-electron-desktop-nativo-e-web-no-rune</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/adeus-electron-desktop-nativo-e-web-no-rune</guid>
+      <pubDate>Fri, 18 Dec 2026 15:32:14 GMT</pubDate>
+      <description>Opencode.ai anuncia versão 2.6.0 abandonando Electron em favor de desktop nativo e web via Rune.</description>
+      <source url="https://opencode.ai/changelog/v2.6.0">Hacker News</source>
+      <category>electron</category>
+      <category>desktop nativo</category>
+      <category>rune</category>
+    </item>
+    <item>
+      <title>A comunidade do Hacker News na sua cidade</title>
+      <link>https://rafaeldourado.tech/blog/a-comunidade-do-hacker-news-na-sua-cidade</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-comunidade-do-hacker-news-na-sua-cidade</guid>
+      <pubDate>Fri, 18 Dec 2026 15:32:04 GMT</pubDate>
+      <description>Plataforma Meet.hn permite que membros do Hacker News marquem encontros presenciais em suas cidades.</description>
+      <source url="https://meet.hn">Hacker News</source>
+      <category>comunidade</category>
+      <category>networking</category>
+      <category>encontros</category>
+    </item>
+    <item>
+      <title>Tudo virou lixo agora</title>
+      <link>https://rafaeldourado.tech/blog/tudo-virou-lixo-agora</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/tudo-virou-lixo-agora</guid>
+      <pubDate>Fri, 18 Dec 2026 15:31:56 GMT</pubDate>
+      <description>Artigo sobre enshittificação de plataformas digitais gera debate intenso no Hacker News com 655 pontos e 350 comentários.</description>
+      <source url="https://enshittification.peng.ly/">Hacker News</source>
+      <category>enshittificação</category>
+      <category>plataformas</category>
+      <category>modelo de negócio</category>
+    </item>
+    <item>
+      <title>Mentiras, mentiras deslavadas e benchmarks de IA</title>
+      <link>https://rafaeldourado.tech/blog/mentiras-mentiras-deslavadas-e-benchmarks-de-ia</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/mentiras-mentiras-deslavadas-e-benchmarks-de-ia</guid>
+      <pubDate>Fri, 18 Dec 2026 15:31:39 GMT</pubDate>
+      <description>Post no blog de Hamel Husain critica a confiabilidade dos benchmarks atuais de inteligência artificial e gera debate no Hacker News.</description>
+      <source url="https://hamel.dev/blog/posts/benchmarks/">Hacker News</source>
+      <category>benchmarks</category>
+      <category>avaliação de modelos</category>
+      <category>liderança técnica</category>
+    </item>
+    <item>
+      <title>Vulnerabilidade no Keycloak permite burlar autenticação e assumir contas</title>
+      <link>https://rafaeldourado.tech/blog/vulnerabilidade-no-keycloak-permite-burlar-autenticacao-e-assumir-cont</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/vulnerabilidade-no-keycloak-permite-burlar-autenticacao-e-assumir-cont</guid>
+      <pubDate>Fri, 18 Dec 2026 15:31:32 GMT</pubDate>
+      <description>Falha de segurança no Keycloak permite contornar autenticação e tomar controle de contas de usuários.</description>
+      <source url="https://nvd.nist.gov/vuln/detail/cve-2026-127227">Hacker News</source>
+      <category>Keycloak</category>
+      <category>vulnerabilidade</category>
+      <category>autenticação</category>
+    </item>
+    <item>
+      <title>Mistral 5 Nano e Flash</title>
+      <link>https://rafaeldourado.tech/blog/mistral-5-nano-e-flash</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/mistral-5-nano-e-flash</guid>
+      <pubDate>Fri, 18 Dec 2026 15:31:08 GMT</pubDate>
+      <description>Mistral anuncia os modelos Mistral 5 Nano e Flash; post no Hacker News tem 1.527 pontos e 366 comentários.</description>
+      <source url="https://mistral.ai/news/mistral-5/">Hacker News</source>
+      <category>Mistral</category>
+      <category>IA generativa</category>
+      <category>lançamento</category>
+    </item>
+    <item>
+      <title>Aprovação do projeto de lei C-22 no Canadá é erro histórico, diz entidade</title>
+      <link>https://rafaeldourado.tech/blog/aprovacao-do-projeto-de-lei-c-22-no-canada-e-erro-historico-diz-entida</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/aprovacao-do-projeto-de-lei-c-22-no-canada-e-erro-historico-diz-entida</guid>
+      <pubDate>Fri, 18 Dec 2026 15:30:57 GMT</pubDate>
+      <description>Organização OpenMedia critica lei que enfraquece privacidade digital e já faz empresas de tecnologia deixarem o país.</description>
+      <source url="https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake">Hacker News</source>
+      <category>privacidade</category>
+      <category>legislação</category>
+      <category>Canadá</category>
+    </item>
+    <item>
+      <title>O Windscribe está saindo do Canadá</title>
+      <link>https://rafaeldourado.tech/blog/o-windscribe-esta-saindo-do-canada</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/o-windscribe-esta-saindo-do-canada</guid>
+      <pubDate>Thu, 17 Dec 2026 15:51:17 GMT</pubDate>
+      <description>URL do artigo: URL dos comentários:</description>
+      <source url="https://windscribe.com/blog/windscribe-is-leaving-canada/">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Cisco e OpenAI lançam o Shirudo para proteção contra vulnerabilidades em tempo de execução</title>
+      <link>https://rafaeldourado.tech/blog/cisco-e-openai-lancam-o-shirudo-para-protecao-contra-vulnerabilidades-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/cisco-e-openai-lancam-o-shirudo-para-protecao-contra-vulnerabilidades-</guid>
+      <pubDate>Thu, 17 Dec 2026 15:48:45 GMT</pubDate>
+      <description>A Cisco e a OpenAI lançaram o Shirudo, uma plataforma de segurança de código aberto que oferece proteções em tempo de execução para sistemas Linux. O projeto visa a soluc</description>
+      <source url="https://www.infoq.com/news/2026/12/cisco-openai-shirudo/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>O PgBouncer 1.26.2 corrige 10 CVEs, incluindo o login com a senha &quot;MD5&quot;</title>
+      <link>https://rafaeldourado.tech/blog/o-pgbouncer-1-26-2-corrige-10-cves-incluindo-o-login-com-a-senha-md5</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/o-pgbouncer-1-26-2-corrige-10-cves-incluindo-o-login-com-a-senha-md5</guid>
+      <pubDate>Thu, 17 Dec 2026 15:46:09 GMT</pubDate>
+      <description>URL do artigo: URL dos comentários:</description>
+      <source url="https://www.pgbouncer.org/changelog.html#pgbouncer-126x">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>O TanStack Start 1.0 é lançado como versão estável, apresentando APIs explícitas e ganhos de 5,5x na taxa de t</title>
+      <link>https://rafaeldourado.tech/blog/o-tanstack-start-1-0-e-lancado-como-versao-estavel-apresentando-apis-e</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/o-tanstack-start-1-0-e-lancado-como-versao-estavel-apresentando-apis-e</guid>
+      <pubDate>Thu, 17 Dec 2026 15:43:37 GMT</pubDate>
+      <description>O TanStack Start, um framework full-stack para React e Solid, alcançou uma versão 1.0 estável em 13 de outubro de 2026. Ele requer o Vite 8 e inclui alterações incompatív</description>
+      <source url="https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Próxima versão de segurança crítica do PHP</title>
+      <link>https://rafaeldourado.tech/blog/proxima-versao-de-seguranca-critica-do-php</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/proxima-versao-de-seguranca-critica-do-php</guid>
+      <pubDate>Thu, 17 Dec 2026 15:41:05 GMT</pubDate>
+      <description>URL do artigo: URL dos comentários:</description>
+      <source url="https://www.php.net/archive/2026.php">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Redis confirma violação: 8,4 MB de backups de 26 bancos de dados de clientes foram roubados</title>
+      <link>https://rafaeldourado.tech/blog/redis-confirma-violacao-8-4-mb-de-backups-de-26-bancos-de-dados-de-cli</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/redis-confirma-violacao-8-4-mb-de-backups-de-26-bancos-de-dados-de-cli</guid>
+      <pubDate>Thu, 17 Dec 2026 15:38:33 GMT</pubDate>
+      <description>URL do artigo: URL dos comentários:</description>
+      <source url="https://redis.io/blog/security-incident-redis-development-systems-122026/">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Elevação de privilégios do Linux em todos os kernels a partir da versão 4.20</title>
+      <link>https://rafaeldourado.tech/blog/elevacao-de-privilegios-do-linux-em-todos-os-kernels-a-partir-da-versa</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/elevacao-de-privilegios-do-linux-em-todos-os-kernels-a-partir-da-versa</guid>
+      <pubDate>Thu, 17 Dec 2026 15:36:01 GMT</pubDate>
+      <description>URL dos comentários</description>
+      <source url="https://seclists.org/oss-sec/2026/q4/1214">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Site 'Own Your Phone' reúne guias para assumir controle total do celular</title>
+      <link>https://rafaeldourado.tech/blog/site-own-your-phone-reune-guias-para-assumir-controle-total-do-celular</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/site-own-your-phone-reune-guias-para-assumir-controle-total-do-celular</guid>
+      <pubDate>Thu, 17 Dec 2026 15:33:28 GMT</pubDate>
+      <description>Projeto ownyourphone.org ganhou destaque no Hacker News ao centralizar instruções para instalar sistemas alternativos, remover rastreamento e desbloquear bootloaders.</description>
+      <source url="https://www.ownyourphone.org/">Hacker News</source>
+      <category>privacidade</category>
+      <category>android</category>
+      <category>roms personalizadas</category>
+    </item>
+    <item>
+      <title>Opus 5.5 bloqueia pergunta sobre GPU Huawei para modelos locais</title>
+      <link>https://rafaeldourado.tech/blog/opus-5-5-bloqueia-pergunta-sobre-gpu-huawei-para-modelos-locais</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/opus-5-5-bloqueia-pergunta-sobre-gpu-huawei-para-modelos-locais</guid>
+      <pubDate>Thu, 17 Dec 2026 15:32:34 GMT</pubDate>
+      <description>Filtro de segurança do modelo Opus 5.5 impediu usuário de obter informações técnicas sobre GPUs Huawei Atlas 300I para rodar modelos de IA localmente.</description>
+      <source url="https://news.ycombinator.com/item?id=50933107">Hacker News</source>
+      <category>Opus 5.5</category>
+      <category>Huawei Atlas</category>
+      <category>filtros de segurança</category>
+    </item>
+    <item>
+      <title>O fim do Anna's Archive</title>
+      <link>https://rafaeldourado.tech/blog/o-fim-do-anna-s-archive</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/o-fim-do-anna-s-archive</guid>
+      <pubDate>Thu, 17 Dec 2026 15:32:02 GMT</pubDate>
+      <description>Postagem no Hacker News anuncia o encerramento do Anna's Archive, site de busca de livros e artigos acadêmicos, gerando grande discussão na comunidade.</description>
+      <source url="https://annas-archive.gl/">Hacker News</source>
+      <category>biblioteca digital</category>
+      <category>direitos autorais</category>
+      <category>acesso aberto</category>
+    </item>
+    <item>
+      <title>Como construí um detector de malware para dependências npm</title>
+      <link>https://rafaeldourado.tech/blog/como-construi-um-detector-de-malware-para-dependencias-npm</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/como-construi-um-detector-de-malware-para-dependencias-npm</guid>
+      <pubDate>Wed, 16 Dec 2026 19:22:24 GMT</pubDate>
+      <description>Autor lança detector de malware open source para dependências npm, gratuito e sem necessidade de conta, com código e dados de teste no GitHub.</description>
+      <source url="https://www.tabnews.com.br/lucas95/como-construi-um-detector-de-malware-para-dependencias-npm">TabNews</source>
+      <category>npm</category>
+      <category>cadeia de suprimentos</category>
+      <category>open source</category>
+    </item>
+    <item>
+      <title>Como a Cloudflare Escalou o Git para Agentes: Arquitetura de 40 Milhões de Repositórios</title>
+      <link>https://rafaeldourado.tech/blog/como-a-cloudflare-escalou-o-git-para-agentes-arquitetura-de-40-milhoes</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/como-a-cloudflare-escalou-o-git-para-agentes-arquitetura-de-40-milhoes</guid>
+      <pubDate>Wed, 16 Dec 2026 19:21:37 GMT</pubDate>
+      <description>A Cloudflare detalhou como seu serviço Artifacts chegou a 40 milhões de repositórios Git e 1,5 bilhão de operações mensais, impulsionado por plataformas que criam repositórios efêmeros sob demanda.</description>
+      <source url="https://www.infoq.com/news/2026/12/cloudflare-git/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Cloudflare</category>
+      <category>Git</category>
+      <category>escalabilidade</category>
+    </item>
+    <item>
+      <title>Desenvolvedor lança plataforma gratuita para aprender programação pelo celular</title>
+      <link>https://rafaeldourado.tech/blog/desenvolvedor-lanca-plataforma-gratuita-para-aprender-programacao-pelo</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/desenvolvedor-lanca-plataforma-gratuita-para-aprender-programacao-pelo</guid>
+      <pubDate>Wed, 16 Dec 2026 19:19:28 GMT</pubDate>
+      <description>Anderson Pereira, ex-segurança pública, criou a Anderson Dev Academy com 12 trilhas, 45 lições e 450 exercícios com editor de JavaScript no navegador do celular.</description>
+      <source url="https://www.tabnews.com.br/andersonpereira/pitch-criei-plataforma-gratuita-aprender-programacao-celular">TabNews</source>
+      <category>ensino programação</category>
+      <category>mobile first</category>
+      <category>gratuito</category>
+    </item>
+    <item>
+      <title>Google lança Gemini Decision 2, modelo focado em raciocínio e tomada de decisão</title>
+      <link>https://rafaeldourado.tech/blog/google-lanca-gemini-decision-2-modelo-focado-em-raciocinio-e-tomada-de</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/google-lanca-gemini-decision-2-modelo-focado-em-raciocinio-e-tomada-de</guid>
+      <pubDate>Wed, 16 Dec 2026 19:18:44 GMT</pubDate>
+      <description>Google anuncia nova versão do modelo Gemini especializada em tarefas de raciocínio complexo e decisão, com avaliações públicas de desempenho.</description>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/">Hacker News</source>
+      <category>Google</category>
+      <category>Gemini</category>
+      <category>modelos de linguagem</category>
+    </item>
+    <item>
+      <title>Jaeger prévia solução de problemas com IA para rastreamentos OpenTelemetry</title>
+      <link>https://rafaeldourado.tech/blog/jaeger-previa-solucao-de-problemas-com-ia-para-rastreamentos-opentelem</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/jaeger-previa-solucao-de-problemas-com-ia-para-rastreamentos-opentelem</guid>
+      <pubDate>Wed, 16 Dec 2026 19:18:19 GMT</pubDate>
+      <description>Projeto de rastreamento distribuído da CNCF lança recursos experimentais de IA na versão 2.22 para auxiliar na depuração de traces.</description>
+      <source url="https://www.infoq.com/news/2026/12/jaeger-ai-troubleshooting-otel/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>observabilidade</category>
+      <category>rastreamento distribuído</category>
+      <category>IA generativa</category>
+    </item>
+    <item>
+      <title>Cadence: ferramenta open source em Rust cria legendas animadas com CLI e servidor MCP</title>
+      <link>https://rafaeldourado.tech/blog/cadence-ferramenta-open-source-em-rust-cria-legendas-animadas-com-cli-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/cadence-ferramenta-open-source-em-rust-cria-legendas-animadas-com-cli-</guid>
+      <pubDate>Wed, 16 Dec 2026 19:17:49 GMT</pubDate>
+      <description>Desenvolvedor lança Cadence, ferramenta open source em Rust para legendas e títulos animados em vídeos no Linux, com interface de linha de comando e servidor MCP.</description>
+      <source url="https://www.tabnews.com.br/marqzdt/fiz-uma-ferramenta-open-source-em-rust-para-legendas-e-titulos-animados-com-cli-e-servidor-mcp">TabNews</source>
+      <category>open source</category>
+      <category>rust</category>
+      <category>legendas</category>
+    </item>
+    <item>
+      <title>Gemini Titanium</title>
+      <link>https://rafaeldourado.tech/blog/gemini-titanium</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/gemini-titanium</guid>
+      <pubDate>Wed, 16 Dec 2026 19:17:34 GMT</pubDate>
+      <description>Google anuncia o modelo Gemini Titanium voltado para defesa cibernética de fronteira.</description>
+      <source url="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/">Hacker News</source>
+      <category>Google</category>
+      <category>Gemini</category>
+      <category>Cibersegurança</category>
+    </item>
+    <item>
+      <title>GitHub apresenta protocolo Agent Host para sessões de agentes de IA entre dispositivos</title>
+      <link>https://rafaeldourado.tech/blog/github-apresenta-protocolo-agent-host-para-sessoes-de-agentes-de-ia-en</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/github-apresenta-protocolo-agent-host-para-sessoes-de-agentes-de-ia-en</guid>
+      <pubDate>Wed, 16 Dec 2026 19:16:20 GMT</pubDate>
+      <description>GitHub lançou o protocolo aberto Agent Host Protocol para permitir que sessões de agentes de IA continuem entre editores, apps móveis e nuvem.</description>
+      <source url="https://www.infoq.com/news/2026/12/github-agent-host-protocol/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>agentes de IA</category>
+      <category>protocolo aberto</category>
+      <category>desenvolvimento</category>
+    </item>
+    <item>
+      <title>Pixel: kit React para apps gráficos perfeitos no terminal</title>
+      <link>https://rafaeldourado.tech/blog/pixel-kit-react-para-apps-graficos-perfeitos-no-terminal</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pixel-kit-react-para-apps-graficos-perfeitos-no-terminal</guid>
+      <pubDate>Wed, 16 Dec 2026 19:15:08 GMT</pubDate>
+      <description>Zenbu-labs lança Pixel, kit open-source com API React em TypeScript e motor Rust para criar apps gráficos no terminal.</description>
+      <source url="https://www.infoq.com/news/2026/12/pixel-react-terminal/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>react</category>
+      <category>terminal</category>
+      <category>rust</category>
+    </item>
+    <item>
+      <title>Nuvens volumétricas em WebGL 2 renderizadas em tempo real no navegador</title>
+      <link>https://rafaeldourado.tech/blog/nuvens-volumetricas-em-webgl-2-renderizadas-em-tempo-real-no-navegador</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/nuvens-volumetricas-em-webgl-2-renderizadas-em-tempo-real-no-navegador</guid>
+      <pubDate>Wed, 16 Dec 2026 19:14:28 GMT</pubDate>
+      <description>Demo mostra nuvens 3D realistas rodando direto no browser usando WebGL 2 sem plugins.</description>
+      <source url="https://cloud-lab-lovis.vercel.app">Hacker News</source>
+      <category>WebGL</category>
+      <category>gráficos 3D</category>
+      <category>navegador</category>
+    </item>
+    <item>
+      <title>IA privada no laptop: o tamanho do modelo importa mais que a promessa</title>
+      <link>https://rafaeldourado.tech/blog/ia-privada-no-laptop-o-tamanho-do-modelo-importa-mais-que-a-promessa</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/ia-privada-no-laptop-o-tamanho-do-modelo-importa-mais-que-a-promessa</guid>
+      <pubDate>Wed, 16 Dec 2026 04:08:48 GMT</pubDate>
+      <description>Artigo discute como rodar modelos de IA localmente evita assinaturas mensais e mantém dados sensíveis fora da nuvem, mas alerta que modelos menores perdem capacidade de raciocínio.</description>
+      <source url="https://www.tabnews.com.br/xiits/ia-privada-no-laptop-o-tamanho-do-modelo-importa-mais-que-a-promessa">TabNews</source>
+      <category>IA local</category>
+      <category>LLM</category>
+      <category>privacidade</category>
+    </item>
+    <item>
+      <title>Integração com Azure DevOps chega ao aplicativo GitHub Copilot</title>
+      <link>https://rafaeldourado.tech/blog/integracao-com-azure-devops-chega-ao-aplicativo-github-copilot</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/integracao-com-azure-devops-chega-ao-aplicativo-github-copilot</guid>
+      <pubDate>Wed, 16 Dec 2026 04:08:21 GMT</pubDate>
+      <description>Microsoft libera prévia pública da integração do Azure DevOps no app GitHub Copilot, permitindo que agentes de código operem diretamente em repositórios do Azure Repos.</description>
+      <source url="https://www.infoq.com/news/2026/12/azure-devops-copilot/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>GitHub Copilot</category>
+      <category>Azure DevOps</category>
+      <category>assistentes de IA</category>
+    </item>
+    <item>
+      <title>Rtings descobre firmware de TV que cita seu nome para burlar testes [vídeo]</title>
+      <link>https://rafaeldourado.tech/blog/rtings-descobre-firmware-de-tv-que-cita-seu-nome-para-burlar-testes-vi</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/rtings-descobre-firmware-de-tv-que-cita-seu-nome-para-burlar-testes-vi</guid>
+      <pubDate>Wed, 16 Dec 2026 04:07:19 GMT</pubDate>
+      <description>Site de avaliações encontra código em TVs que detecta testes da Rtings e altera desempenho para obter notas melhores.</description>
+      <source url="https://www.youtube.com/watch?v=1Lka-hNXP74">Hacker News</source>
+      <category>tv</category>
+      <category>benchmark</category>
+      <category>fraude</category>
+    </item>
+    <item>
+      <title>Pergunte ao HN: O Hacker News está ficando mais lento?</title>
+      <link>https://rafaeldourado.tech/blog/pergunte-ao-hn-o-hacker-news-esta-ficando-mais-lento</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pergunte-ao-hn-o-hacker-news-esta-ficando-mais-lento</guid>
+      <pubDate>Wed, 16 Dec 2026 04:06:55 GMT</pubDate>
+      <description>Usuário relata lentidão na navegação do Hacker News nos últimos dias e questiona se a causa é a rede, o perfil ou bots de IA.</description>
+      <source url="https://news.ycombinator.com/item?id=50910683">Hacker News</source>
+      <category>Hacker News</category>
+      <category>performance</category>
+      <category>comunidade</category>
+    </item>
+    <item>
+      <title>Ask HN: Você usa as ferramentas vibecoded dos colegas?</title>
+      <link>https://rafaeldourado.tech/blog/ask-hn-voce-usa-as-ferramentas-vibecoded-dos-colegas</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/ask-hn-voce-usa-as-ferramentas-vibecoded-dos-colegas</guid>
+      <pubDate>Wed, 16 Dec 2026 04:05:46 GMT</pubDate>
+      <description>Autor do Ask HN relata que times criam muitas ferramentas internas com IA, mas ninguém adota as dos outros, gerando duplicação de esforço.</description>
+      <source url="https://news.ycombinator.com/item?id=50908326">Hacker News</source>
+      <category>ferramentas internas</category>
+      <category>ia no desenvolvimento</category>
+      <category>produtividade de equipe</category>
+    </item>
+    <item>
+      <title>OpenPilot 1.0</title>
+      <link>https://rafaeldourado.tech/blog/openpilot-1-0</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/openpilot-1-0</guid>
+      <pubDate>Wed, 16 Dec 2026 04:04:49 GMT</pubDate>
+      <description>Comma.ai lança a versão 1.0 do OpenPilot, seu sistema de assistência ao condutor de código aberto, consolidando anos de desenvolvimento.</description>
+      <source url="https://blog.comma.ai/openpilot1.0/">Hacker News</source>
+      <category>direção assistida</category>
+      <category>código aberto</category>
+      <category>comma.ai</category>
+    </item>
+    <item>
+      <title>Contribuições ao Go na era dos LLMs</title>
+      <link>https://rafaeldourado.tech/blog/contribuicoes-ao-go-na-era-dos-llms</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/contribuicoes-ao-go-na-era-dos-llms</guid>
+      <pubDate>Wed, 16 Dec 2026 04:04:08 GMT</pubDate>
+      <description>Equipe do Go publica artigo sobre impacto de modelos de linguagem nas contribuições ao projeto; postagem repercute no Hacker News.</description>
+      <source url="https://go.dev/blog/llm-era">Hacker News</source>
+      <category>Go</category>
+      <category>LLM</category>
+      <category>código aberto</category>
+    </item>
+    <item>
+      <title>Health100: Aviso de Privacidade e Segurança para Registros Pessoais de Saúde</title>
+      <link>https://rafaeldourado.tech/blog/health100-aviso-de-privacidade-e-seguranca-para-registros-pessoais-de-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/health100-aviso-de-privacidade-e-seguranca-para-registros-pessoais-de-</guid>
+      <pubDate>Wed, 16 Dec 2026 04:02:47 GMT</pubDate>
+      <description>Discussão no Hacker News destaca a política de privacidade do Health100 para registros pessoais de saúde, com 347 pontos e 100 comentários.</description>
+      <source url="https://www.health100.com/phr_privacy_policy">Hacker News</source>
+      <category>privacidade</category>
+      <category>dados de saúde</category>
+      <category>política de privacidade</category>
+    </item>
+    <item>
+      <title>Conclamamos o Congresso a proteger código aberto e IA de pesos abertos</title>
+      <link>https://rafaeldourado.tech/blog/conclamamos-o-congresso-a-proteger-codigo-aberto-e-ia-de-pesos-abertos</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/conclamamos-o-congresso-a-proteger-codigo-aberto-e-ia-de-pesos-abertos</guid>
+      <pubDate>Wed, 16 Dec 2026 04:02:09 GMT</pubDate>
+      <description>A Fundação Open Intelligence publicou carta aberta pedindo ao Congresso dos EUA que proteja modelos de IA de código aberto e pesos abertos.</description>
+      <source url="https://openintelligence.foundation/protect-open-models/">Hacker News</source>
+      <category>IA aberta</category>
+      <category>regulação EUA</category>
+      <category>política tecnológica</category>
+    </item>
+    <item>
+      <title>Pesquisador divulga falha zero-day no iOS após ausência de resposta da Apple</title>
+      <link>https://rafaeldourado.tech/blog/pesquisador-divulga-falha-zero-day-no-ios-apos-ausencia-de-resposta-da</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pesquisador-divulga-falha-zero-day-no-ios-apos-ausencia-de-resposta-da</guid>
+      <pubDate>Wed, 16 Dec 2026 04:01:27 GMT</pubDate>
+      <description>Pesquisador publicou exploit para iOS no GitHub depois que Apple não respondeu ao relato da vulnerabilidade.</description>
+      <source url="https://github.com/lostfnm/hotd0g">Hacker News</source>
+      <category>iOS</category>
+      <category>zero-day</category>
+      <category>divulgação responsável</category>
+    </item>
+    <item>
+      <title>8 servidores, 255 containers e nenhuma AWS: a conta que dobrou para o cliente</title>
+      <link>https://rafaeldourado.tech/blog/8-servidores-255-containers-e-nenhuma-aws-a-conta-que-dobrou-para-o-cl</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/8-servidores-255-containers-e-nenhuma-aws-a-conta-que-dobrou-para-o-cl</guid>
+      <pubDate>Tue, 15 Dec 2026 06:01:44 GMT</pubDate>
+      <description>Autor relata migração de cliente da nuvem pública para infraestrutura própria com 8 servidores e 255 containers, resultando em custo dobrado.</description>
+      <source url="https://www.tabnews.com.br/diogocostadev/8-servidores-255-containers-e-nenhuma-aws-a-conta-que-dobrou-para-o-meu-cliente">TabNews</source>
+      <category>nuvem</category>
+      <category>custos</category>
+      <category>autogerenciamento</category>
+    </item>
+    <item>
+      <title>Kinference traz controle de inferência orientado a políticas para o Kubernetes</title>
+      <link>https://rafaeldourado.tech/blog/kinference-traz-controle-de-inferencia-orientado-a-politicas-para-o-ku</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/kinference-traz-controle-de-inferencia-orientado-a-politicas-para-o-ku</guid>
+      <pubDate>Tue, 15 Dec 2026 06:01:13 GMT</pubDate>
+      <description>Buoyant, empresa por trás do Linkerd, anuncia disponibilidade geral do Kinference, plano de controle open source que adiciona roteamento, balanceamento e políticas à inferência auto-hospedada no Kubernetes.</description>
+      <source url="https://www.infoq.com/news/2026/12/kinference-kubernetes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>kubernetes</category>
+      <category>inferência</category>
+      <category>open source</category>
+    </item>
+    <item>
+      <title>Google lança Gemini Agent</title>
+      <link>https://rafaeldourado.tech/blog/google-lanca-gemini-agent</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/google-lanca-gemini-agent</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:21 GMT</pubDate>
+      <description>Google anuncia o Gemini Agent, nova funcionalidade da família Gemini, com discussão ativa no Hacker News.</description>
+      <source url="https://gemini.google/overview/agent/">Hacker News</source>
+      <category>Google</category>
+      <category>Gemini</category>
+      <category>agentes de IA</category>
+    </item>
+    <item>
+      <title>HashiCorp HCP Terraform continua fora do ar após o fim de semana</title>
+      <link>https://rafaeldourado.tech/blog/hashicorp-hcp-terraform-continua-fora-do-ar-apos-o-fim-de-semana</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/hashicorp-hcp-terraform-continua-fora-do-ar-apos-o-fim-de-semana</guid>
+      <pubDate>Tue, 15 Dec 2026 06:00:00 GMT</pubDate>
+      <description>O serviço HCP Terraform da HashiCorp permanece indisponível desde o fim de semana, segundo a página de status da empresa.</description>
+      <source url="https://status.hashicorp.com">Hacker News</source>
+      <category>HashiCorp</category>
+      <category>Terraform</category>
+      <category>interrupção</category>
+    </item>
+    <item>
+      <title>Empresa americana Kryptos Logic forneceu código usado no spyware Predator</title>
+      <link>https://rafaeldourado.tech/blog/empresa-americana-kryptos-logic-forneceu-codigo-usado-no-spyware-preda</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/empresa-americana-kryptos-logic-forneceu-codigo-usado-no-spyware-preda</guid>
+      <pubDate>Tue, 15 Dec 2026 05:59:45 GMT</pubDate>
+      <description>Investigação revela que a firma de cibersegurança Kryptos Logic cedeu código que acabou por alimentar o spyware Predator.</description>
+      <source url="https://www.lighthousereports.com/investigation/hidden-exploits/">Hacker News</source>
+      <category>spyware</category>
+      <category>cibersegurança</category>
+      <category>vigilância</category>
+    </item>
+    <item>
+      <title>Fui hackeado e agora levo a segurança local mais a sério</title>
+      <link>https://rafaeldourado.tech/blog/fui-hackeado-e-agora-levo-a-seguranca-local-mais-a-serio</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/fui-hackeado-e-agora-levo-a-seguranca-local-mais-a-serio</guid>
+      <pubDate>Tue, 15 Dec 2026 05:59:03 GMT</pubDate>
+      <description>Desenvolvedor relata invasão em seu ambiente local e descreve as mudanças adotadas para proteger a máquina de trabalho.</description>
+      <source url="https://mrlokans.work/posts/towards-a-more-secure-local-environment/">Hacker News</source>
+      <category>segurança local</category>
+      <category>ambiente de desenvolvimento</category>
+      <category>vazamento de chaves</category>
+    </item>
+    <item>
+      <title>Permissão recebida da Arm para continuar rodando este site</title>
+      <link>https://rafaeldourado.tech/blog/permissao-recebida-da-arm-para-continuar-rodando-este-site</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/permissao-recebida-da-arm-para-continuar-rodando-este-site</guid>
+      <pubDate>Tue, 15 Dec 2026 05:58:49 GMT</pubDate>
+      <description>O operador do site arm.jonpalmisc.com obteve autorização da Arm para manter o site no ar.</description>
+      <source url="https://arm.jonpalmisc.com/?date=20261214">Hacker News</source>
+      <category>Arm</category>
+      <category>permissão de marca</category>
+      <category>Hacker News</category>
+    </item>
+    <item>
+      <title>GPT-6.3 Astra se destaca na criação de vídeo e modelagem 3D</title>
+      <link>https://rafaeldourado.tech/blog/gpt-6-3-astra-se-destaca-na-criacao-de-video-e-modelagem-3d</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/gpt-6-3-astra-se-destaca-na-criacao-de-video-e-modelagem-3d</guid>
+      <pubDate>Tue, 15 Dec 2026 05:58:21 GMT</pubDate>
+      <description>Postagem no blog de Simon Willison afirma que o modelo GPT-6.3 Astra apresenta desempenho forte em geração de vídeo e modelagem tridimensional.</description>
+      <source url="https://simonwillison.net/2026/Dec/13/astra-is-a-beast/">Hacker News</source>
+      <category>ia generativa</category>
+      <category>vídeo</category>
+      <category>modelagem 3d</category>
+    </item>
+    <item>
+      <title>Skydive</title>
+      <link>https://rafaeldourado.tech/blog/skydive</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/skydive</guid>
+      <pubDate>Tue, 15 Dec 2026 05:58:07 GMT</pubDate>
+      <description>OpenAI divulga anúncio do Skydive em seu blog, gerando grande engajamento no Hacker News com mais de 1.200 pontos.</description>
+      <source url="https://openai.com/index/meet-skydive/">Hacker News</source>
+      <category>OpenAI</category>
+      <category>Lançamento</category>
+      <category>IA</category>
+    </item>
+    <item>
+      <title>DeepSeek-v4.1-Flash-1214</title>
+      <link>https://rafaeldourado.tech/blog/deepseek-v4-1-flash-1214</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/deepseek-v4-1-flash-1214</guid>
+      <pubDate>Tue, 15 Dec 2026 05:57:25 GMT</pubDate>
+      <description>DeepSeek anuncia novo modelo v4.1-Flash-1214 na documentação da API.</description>
+      <source url="https://api-docs.deepseek.com/zh-cn/updates/">Hacker News</source>
+      <category>DeepSeek</category>
+      <category>modelo de IA</category>
+      <category>API</category>
+    </item>
+  </channel>
+</rss>
