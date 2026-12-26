@@ -1,0 +1,504 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rafael Dourado · Notícias de tecnologia</title>
+    <link>https://rafaeldourado.tech/blog</link>
+    <description>Notícias de engenharia de software traduzidas e resumidas em português, com link para a fonte original.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Sat, 26 Dec 2026 15:29:32 GMT</lastBuildDate>
+    <atom:link href="https://rafaeldourado.tech/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>As 18 principais startups de agronegócio, alimentos, energia e tecnologia limpa do Disrupt Startup Battlefield</title>
+      <link>https://rafaeldourado.tech/blog/as-18-principais-startups-de-agronegocio-alimentos-energia-e-tecnologi</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/as-18-principais-startups-de-agronegocio-alimentos-energia-e-tecnologi</guid>
+      <pubDate>Sat, 26 Dec 2026 15:29:32 GMT</pubDate>
+      <description>Todos os anos, o concurso de pitches Startup Battlefield da TechCrunch atrai milhares de candidatos. Estas são as melhores startups nas categorias de alimentos/agrotecnol</description>
+      <source url="https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/">TechCrunch</source>
+      <category>Mercado</category>
+    </item>
+    <item>
+      <title>A AWS apresenta o armazenamento EBS baseado no uso e os volumes Multi-AZ</title>
+      <link>https://rafaeldourado.tech/blog/a-aws-apresenta-o-armazenamento-ebs-baseado-no-uso-e-os-volumes-multi-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-aws-apresenta-o-armazenamento-ebs-baseado-no-uso-e-os-volumes-multi-</guid>
+      <pubDate>Sat, 26 Dec 2026 15:29:28 GMT</pubDate>
+      <description>A AWS lançou dois novos recursos para o Amazon EBS: os volumes adaptativos (gp3a e io2a), que cobram com base nos dados realmente armazenados, e não na capacidade provisi</description>
+      <source url="https://www.infoq.com/news/2026/12/aws-ebs-adaptive-volumes/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Cloudflare Radar 2026: os bots superam os humanos em número, o Claude lidera as solicitações de agentes e o PQ</title>
+      <link>https://rafaeldourado.tech/blog/cloudflare-radar-2026-os-bots-superam-os-humanos-em-numero-o-claude-li</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/cloudflare-radar-2026-os-bots-superam-os-humanos-em-numero-o-claude-li</guid>
+      <pubDate>Sat, 26 Dec 2026 15:29:26 GMT</pubDate>
+      <description>O relatório Radar Year in Review 2026 da Cloudflare informa que os bots representaram cerca de 60% das solicitações de HTML em sua rede. As solicitações automatizadas aum</description>
+      <source url="https://www.infoq.com/news/2026/12/cloudflare-radar-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>O Cloudflare Infire é um mecanismo de inferência Rust projetado para uma utilização mais eficiente da GPU</title>
+      <link>https://rafaeldourado.tech/blog/o-cloudflare-infire-e-um-mecanismo-de-inferencia-rust-projetado-para-u</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/o-cloudflare-infire-e-um-mecanismo-de-inferencia-rust-projetado-para-u</guid>
+      <pubDate>Sat, 26 Dec 2026 15:29:24 GMT</pubDate>
+      <description>A Cloudflare lançou o Infire como código aberto, um mecanismo de inferência de LLM baseado em Rust desenvolvido para o Workers AI com o objetivo de melhorar a utilização </description>
+      <source url="https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Hardwood 1.1 transforma o leitor de Parquet nativo de IA em um gravador paralelo para armazenamento local e S3</title>
+      <link>https://rafaeldourado.tech/blog/hardwood-1-1-transforma-o-leitor-de-parquet-nativo-de-ia-em-um-gravado</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/hardwood-1-1-transforma-o-leitor-de-parquet-nativo-de-ia-em-um-gravado</guid>
+      <pubDate>Fri, 25 Dec 2026 16:14:30 GMT</pubDate>
+      <description>O Hardwood 1.1, uma biblioteca JVM para o Apache Parquet, adiciona gravação multithread ao armazenamento local e ao S3, juntamente com seu leitor existente. Ela inclui le</description>
+      <source url="https://www.infoq.com/news/2026/12/java-parquet-writer/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>A AWS apresenta em versão preliminar os grupos de clusters de banco de dados para o Aurora MySQL e o PostgreSQ</title>
+      <link>https://rafaeldourado.tech/blog/a-aws-apresenta-em-versao-preliminar-os-grupos-de-clusters-de-banco-de</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-aws-apresenta-em-versao-preliminar-os-grupos-de-clusters-de-banco-de</guid>
+      <pubDate>Fri, 25 Dec 2026 16:14:27 GMT</pubDate>
+      <description>A AWS lançou recentemente os Grupos de Clusters de Banco de Dados em versão prévia para o Aurora MySQL e o PostgreSQL, permitindo que vários clusters de banco de dados in</description>
+      <source url="https://www.infoq.com/news/2026/12/aurora-database-cluster-groups/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Primeiros passos com os modelos abertos</title>
+      <link>https://rafaeldourado.tech/blog/primeiros-passos-com-os-modelos-abertos</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/primeiros-passos-com-os-modelos-abertos</guid>
+      <pubDate>Fri, 25 Dec 2026 16:14:23 GMT</pubDate>
+      <description>Aqui é o autor. Este é um resumo organizado de uma sequência de comentários em outro artigo: peço desculpas pela impressão de autopromoção. Optei por um GiST em vez de co</description>
+      <source url="https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Defensores da IA de código aberto se organizam para embate em Washington</title>
+      <link>https://rafaeldourado.tech/blog/defensores-da-ia-de-codigo-aberto-se-organizam-para-embate-em-washingt</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/defensores-da-ia-de-codigo-aberto-se-organizam-para-embate-em-washingt</guid>
+      <pubDate>Fri, 25 Dec 2026 16:12:38 GMT</pubDate>
+      <description>Coalizão de pesquisadores, ONGs e empresas discute como defender a IA de código aberto no Congresso dos EUA e propor alternativas a projetos de lei.</description>
+      <source url="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Hacker News</source>
+      <category>IA de código aberto</category>
+      <category>regulação</category>
+      <category>EUA</category>
+    </item>
+    <item>
+      <title>Artigo: Relatório de tendências de arquitetura e design de software da InfoQ – 2026</title>
+      <link>https://rafaeldourado.tech/blog/artigo-relatorio-de-tendencias-de-arquitetura-e-design-de-software-da-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/artigo-relatorio-de-tendencias-de-arquitetura-e-design-de-software-da-</guid>
+      <pubDate>Thu, 24 Dec 2026 16:05:15 GMT</pubDate>
+      <description>O Relatório de Tendências de Arquitetura e Design de 2026 da InfoQ constatou que a IA domina as categorias de Inovadores e Adotantes Precoces. Os principais tópicos inclu</description>
+      <source url="https://www.infoq.com/articles/architecture-trends-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Exact: uma linguagem e um framework nativos de IA para criar aplicativos nativos multiplataforma</title>
+      <link>https://rafaeldourado.tech/blog/exact-uma-linguagem-e-um-framework-nativos-de-ia-para-criar-aplicativo</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/exact-uma-linguagem-e-um-framework-nativos-de-ia-para-criar-aplicativo</guid>
+      <pubDate>Thu, 24 Dec 2026 16:05:14 GMT</pubDate>
+      <description>Criado pela equipe responsável pelo popular framework Expo para React, o Exact é um framework &quot;nativamente agente&quot;, baseado em Rust, para a criação de aplicativos multipl</description>
+      <source url="https://www.infoq.com/news/2026/12/exact-cross-platform-apps/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>A HashiCorp conecta o Terraform e o IBM Concert para transformar insights sobre riscos de infraestrutura em aç</title>
+      <link>https://rafaeldourado.tech/blog/a-hashicorp-conecta-o-terraform-e-o-ibm-concert-para-transformar-insig</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-hashicorp-conecta-o-terraform-e-o-ibm-concert-para-transformar-insig</guid>
+      <pubDate>Thu, 24 Dec 2026 16:05:12 GMT</pubDate>
+      <description>A HashiCorp e a IBM estão buscando eliminar uma lacuna persistente na segurança corporativa: transformar as descobertas de vulnerabilidades na infraestrutura em correções</description>
+      <source url="https://www.infoq.com/news/2026/12/hashicorp-terraform-ibm-concert/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Skullet: uma nova biblioteca de código aberto para estados de skeleton inteligentes no React, Vue e Svelte</title>
+      <link>https://rafaeldourado.tech/blog/skullet-uma-nova-biblioteca-de-codigo-aberto-para-estados-de-skeleton-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/skullet-uma-nova-biblioteca-de-codigo-aberto-para-estados-de-skeleton-</guid>
+      <pubDate>Thu, 24 Dec 2026 16:05:11 GMT</pubDate>
+      <description>O Skullet é uma biblioteca de código aberto de Lochie Axon que gera automaticamente estados de carregamento de skeleton. Ela mede o conteúdo renderizado que não é visto, </description>
+      <source url="https://www.infoq.com/news/2026/12/skullet-skeleton-loader-react/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>A Microsoft lança a WinApp CLI 0.9 com DevTools e Hot Reload para Microsoft.UI.Reactor</title>
+      <link>https://rafaeldourado.tech/blog/a-microsoft-lanca-a-winapp-cli-0-9-com-devtools-e-hot-reload-para-micr</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-microsoft-lanca-a-winapp-cli-0-9-com-devtools-e-hot-reload-para-micr</guid>
+      <pubDate>Thu, 24 Dec 2026 16:05:09 GMT</pubDate>
+      <description>A Microsoft lançou o WinApp CLI 0.9.0, a CLI de desenvolvimento de aplicativos do Windows, que permanece em versão prévia pública. A versão adiciona DevTools experimentai</description>
+      <source url="https://www.infoq.com/news/2026/12/microsoft-winapp-cli-09/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Adeus, ETAOIN SHRDLU – O último dia da composição tipográfica com chumbo no NYT (1978)</title>
+      <link>https://rafaeldourado.tech/blog/adeus-etaoin-shrdlu-o-ultimo-dia-da-composicao-tipografica-com-chumbo-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/adeus-etaoin-shrdlu-o-ultimo-dia-da-composicao-tipografica-com-chumbo-</guid>
+      <pubDate>Wed, 23 Dec 2026 16:15:34 GMT</pubDate>
+      <description>Este curta-metragem, que documenta a transição da composição tipográfica em chumbo para um processo de produção fotográfica computadorizado, pareceu tão relevante quanto </description>
+      <source url="https://vimeo.com/127605643">Lobsters</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Artigo: Suas avaliações estão mentindo para você: como depurar avaliações de LLM-como-avaliador e RAG antes qu</title>
+      <link>https://rafaeldourado.tech/blog/artigo-suas-avaliacoes-estao-mentindo-para-voce-como-depurar-avaliacoe</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/artigo-suas-avaliacoes-estao-mentindo-para-voce-como-depurar-avaliacoe</guid>
+      <pubDate>Wed, 23 Dec 2026 16:15:31 GMT</pubDate>
+      <description>À medida que as equipes de desenvolvimento de software começam a usar fábricas de software de IA, a velocidade com que o código é escrito deixa de ser o problema. O probl</description>
+      <source url="https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Apresentação: Do caos à clareza: práticas modernas de SBOM que realmente funcionam</title>
+      <link>https://rafaeldourado.tech/blog/apresentacao-do-caos-a-clareza-praticas-modernas-de-sbom-que-realmente</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/apresentacao-do-caos-a-clareza-praticas-modernas-de-sbom-que-realmente</guid>
+      <pubDate>Wed, 23 Dec 2026 16:15:30 GMT</pubDate>
+      <description>Viktor Petersson compartilha estratégias para operacionalizar as listas de materiais de software (SBOMs) antes dos prazos da Lei de Resiliência Cibernética da UE. Ele abo</description>
+      <source url="https://www.infoq.com/presentations/operationalizing-sboms-eu-cra-compliance/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Node.js 27 Alpha: primeiro lançamento sob a nova cadência anual com o V8 15.6 e novos recursos do ECMAScript</title>
+      <link>https://rafaeldourado.tech/blog/node-js-27-alpha-primeiro-lancamento-sob-a-nova-cadencia-anual-com-o-v</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/node-js-27-alpha-primeiro-lancamento-sob-a-nova-cadencia-anual-com-o-v</guid>
+      <pubDate>Wed, 23 Dec 2026 16:15:27 GMT</pubDate>
+      <description>O Node.js 27.0.0-alpha.0.0.0 é a primeira versão Alpha de uma nova cadência anual de lançamentos. Ela atualiza o V8 para a versão 15.6, habilita novos recursos de iterado</description>
+      <source url="https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Pergunte ao HN: &quot;Segurança e proteções da IA&quot; acabarão nos levando a uma distopia?</title>
+      <link>https://rafaeldourado.tech/blog/pergunte-ao-hn-seguranca-e-protecoes-da-ia-acabarao-nos-levando-a-uma-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pergunte-ao-hn-seguranca-e-protecoes-da-ia-acabarao-nos-levando-a-uma-</guid>
+      <pubDate>Wed, 23 Dec 2026 16:15:23 GMT</pubDate>
+      <description>Suspeito que, dentro de uma década ou duas, a IA poderá muito bem se tornar a principal interface que temos com a tecnologia. Todos os programas para computador, aplicati</description>
+      <source url="https://news.ycombinator.com/item?id=51020354">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Por favor, apenas me enviem relatórios de segurança por e-mail</title>
+      <link>https://rafaeldourado.tech/blog/por-favor-apenas-me-enviem-relatorios-de-seguranca-por-e-mail</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/por-favor-apenas-me-enviem-relatorios-de-seguranca-por-e-mail</guid>
+      <pubDate>Wed, 23 Dec 2026 16:15:18 GMT</pubDate>
+      <description>Um lembrete rápido. Meu perfil e o arquivo SECURITY.txt do nosso repositório dizem há anos para me enviar um e-mail para relatar possíveis problemas de segurança. Como to</description>
+      <source url="https://lobste.rs/s/u6lrzv/please_just_email_me_security_reports">Lobsters</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>A HashiCorp suspende o HCP Terraform após roubo de credenciais de CI</title>
+      <link>https://rafaeldourado.tech/blog/a-hashicorp-suspende-o-hcp-terraform-apos-roubo-de-credenciais-de-ci</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-hashicorp-suspende-o-hcp-terraform-apos-roubo-de-credenciais-de-ci</guid>
+      <pubDate>Wed, 23 Dec 2026 16:15:15 GMT</pubDate>
+      <description>Contas de automação da HashiCorp comprometidas foram usadas para executar um código de roubo de credenciais, expondo chaves de assinatura de versões, credenciais de nuvem</description>
+      <source url="https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Conte ao HN: o Claude está atrapalhando tudo o que faço</title>
+      <link>https://rafaeldourado.tech/blog/conte-ao-hn-o-claude-esta-atrapalhando-tudo-o-que-faco</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/conte-ao-hn-o-claude-esta-atrapalhando-tudo-o-que-faco</guid>
+      <pubDate>Wed, 23 Dec 2026 16:15:11 GMT</pubDate>
+      <description>O Claude ficou fora de controle. Eu também vou parar de usar. Como usuário e ex-investidor, estou meio irritado com o rumo que as coisas tomaram. Estou irritado o suficie</description>
+      <source url="https://news.ycombinator.com/item?id=51019938">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>E se seu agente de análise de dados aprender entre uma solicitação e outra?</title>
+      <link>https://rafaeldourado.tech/blog/e-se-seu-agente-de-analise-de-dados-aprender-entre-uma-solicitacao-e-o</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/e-se-seu-agente-de-analise-de-dados-aprender-entre-uma-solicitacao-e-o</guid>
+      <pubDate>Tue, 22 Dec 2026 16:35:06 GMT</pubDate>
+      <description>GitHub cria loops de aprendizado automático para seu agente Qubot melhorar sozinho entre consultas de usuários.</description>
+      <source url="https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/">GitHub Blog</source>
+      <category>agente de IA</category>
+      <category>análise de dados</category>
+      <category>aprendizado automático</category>
+    </item>
+    <item>
+      <title>Código aberto amplia vantagem na detecção de falhas, diz núcleo do PostgreSQL</title>
+      <link>https://rafaeldourado.tech/blog/codigo-aberto-amplia-vantagem-na-deteccao-de-falhas-diz-nucleo-do-post</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/codigo-aberto-amplia-vantagem-na-deteccao-de-falhas-diz-nucleo-do-post</guid>
+      <pubDate>Tue, 22 Dec 2026 16:34:35 GMT</pubDate>
+      <description>Membro do núcleo do PostgreSQL afirma que IA amplia vantagem do código aberto na descoberta de vulnerabilidades, pois qualquer um pode apontar LLMs para o código fonte.</description>
+      <source url="https://www.theregister.com/ai-and-ml/2026/12/22/open-source-is-a-big-advantage-for-vuln-detection-postgresql-core-team-member-says/5317930">The Register</source>
+      <category>código aberto</category>
+      <category>postgresql</category>
+      <category>inteligência artificial</category>
+    </item>
+    <item>
+      <title>PaneTool: 329 ferramentas gratuitas no navegador com 5 temas visuais e código aberto</title>
+      <link>https://rafaeldourado.tech/blog/panetool-329-ferramentas-gratuitas-no-navegador-com-5-temas-visuais-e-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/panetool-329-ferramentas-gratuitas-no-navegador-com-5-temas-visuais-e-</guid>
+      <pubDate>Tue, 22 Dec 2026 16:34:03 GMT</pubDate>
+      <description>Desenvolvedor lança PaneTool, conjunto de 329 ferramentas gratuitas que rodam no navegador com processamento local, cinco temas visuais e código aberto sob licença MIT.</description>
+      <source url="https://www.tabnews.com.br/jyjyxt/pitch-panetool-329-ferramentas-gratuitas-que-rodam-no-navegador-com-5-temas-visuais-no-mesmo-layout-open-source-mit">TabNews</source>
+      <category>ferramentas online</category>
+      <category>open source</category>
+      <category>processamento local</category>
+    </item>
+    <item>
+      <title>KiwiPix: estúdio de imagem offline de 19 MB em Rust e Tauri traz 20 ferramentas e servidor MCP local</title>
+      <link>https://rafaeldourado.tech/blog/kiwipix-estudio-de-imagem-offline-de-19-mb-em-rust-e-tauri-traz-20-fer</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/kiwipix-estudio-de-imagem-offline-de-19-mb-em-rust-e-tauri-traz-20-fer</guid>
+      <pubDate>Tue, 22 Dec 2026 16:33:10 GMT</pubDate>
+      <description>Desenvolvedor lança aplicativo desktop 100% local para edição de imagens com IA, instalador leve, modelos sob demanda e integração nativa com agentes de código via MCP.</description>
+      <source url="https://www.tabnews.com.br/DanielHou/pitch-criei-o-kiwipix-um-estudio-de-imagem-offline-de-19-mb-em-rust-tauri-onnx-com-20-ferramentas-e-servidor-mcp-loca">TabNews</source>
+      <category>editor de imagem</category>
+      <category>IA local</category>
+      <category>privacidade</category>
+    </item>
+    <item>
+      <title>ERP chama LLM e trava pedidos: isolamento com fila, schema e revisão humana</title>
+      <link>https://rafaeldourado.tech/blog/erp-chama-llm-e-trava-pedidos-isolamento-com-fila-schema-e-revisao-hum</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/erp-chama-llm-e-trava-pedidos-isolamento-com-fila-schema-e-revisao-hum</guid>
+      <pubDate>Tue, 22 Dec 2026 16:32:32 GMT</pubDate>
+      <description>Artigo mostra como evitar que chamadas síncronas a LLMs travem um ERP, usando fila assíncrona, validação de schema e revisão humana para decisões de transportadora.</description>
+      <source url="https://www.tabnews.com.br/nodeandneural/seu-erp-chamou-um-llm-e-travou-os-pedidos-como-isolar-o-modelo-com-fila-schema-e-revisao-humana">TabNews</source>
+      <category>LLM</category>
+      <category>fila</category>
+      <category>ERP</category>
+    </item>
+    <item>
+      <title>Endometriose: Um Fenômeno Semelhante ao Câncer</title>
+      <link>https://rafaeldourado.tech/blog/endometriose-um-fenomeno-semelhante-ao-cancer</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/endometriose-um-fenomeno-semelhante-ao-cancer</guid>
+      <pubDate>Tue, 22 Dec 2026 16:31:46 GMT</pubDate>
+      <description>Capítulo de livro detalha semelhanças entre endometriose e tumores malignos, apesar de ser doença benigna.</description>
+      <source url="https://www.intechopen.com/chapters/1241764">Hacker News</source>
+      <category>endometriose</category>
+      <category>câncer</category>
+      <category>pesquisa médica</category>
+    </item>
+    <item>
+      <title>Meta acusada de redistribuir 82 TiB de livros piratas via torrent com servidores da AWS</title>
+      <link>https://rafaeldourado.tech/blog/meta-acusada-de-redistribuir-82-tib-de-livros-piratas-via-torrent-com-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/meta-acusada-de-redistribuir-82-tib-de-livros-piratas-via-torrent-com-</guid>
+      <pubDate>Tue, 22 Dec 2026 16:30:39 GMT</pubDate>
+      <description>Editoras e autores processam a Meta alegando que a empresa baixou e redistribuiu livros piratas do Anna's Archive via torrent por 21 meses usando milhares de servidores da AWS.</description>
+      <source url="https://www.tabnews.com.br/NewsletterOficial/meta-e-acusada-de-redistribuir-82-tib-de-livros-piratas-do-annas-archive-via-torrent-usando-2-mil-servidores-da-aws">TabNews</source>
+      <category>Meta</category>
+      <category>pirataria</category>
+      <category>IA</category>
+    </item>
+    <item>
+      <title>Astra se recusa a escrever codigo</title>
+      <link>https://rafaeldourado.tech/blog/astra-se-recusa-a-escrever-codigo</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/astra-se-recusa-a-escrever-codigo</guid>
+      <pubDate>Tue, 22 Dec 2026 16:29:58 GMT</pubDate>
+      <description>Apos quatro meses de colaboracao, IA Astra recusa integrar codigo funcional em solver SAT</description>
+      <source url="https://news.ycombinator.com/item?id=51004152">Hacker News</source>
+      <category>IA</category>
+      <category>desenvolvimento</category>
+      <category>SAT</category>
+    </item>
+    <item>
+      <title>Preços da DeepSeek podem levar Anthropic a pressionar por regulações</title>
+      <link>https://rafaeldourado.tech/blog/precos-da-deepseek-podem-levar-anthropic-a-pressionar-por-regulacoes</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/precos-da-deepseek-podem-levar-anthropic-a-pressionar-por-regulacoes</guid>
+      <pubDate>Tue, 22 Dec 2026 16:28:49 GMT</pubDate>
+      <description>Artigo argumenta que preços baixos da DeepSeek ameaçam Anthropic, que estaria lobbyando por regulações que criariam barreiras para concorrentes.</description>
+      <source url="https://mutable.cc/blog/deepseek-is-crushing-anthropic/">Hacker News</source>
+      <category>DeepSeek</category>
+      <category>Anthropic</category>
+      <category>regulação</category>
+    </item>
+    <item>
+      <title>Anthropic lança Claude Opus 5.6 e Sonnet 5.6 com avanços em programação e visão espacial</title>
+      <link>https://rafaeldourado.tech/blog/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-avancos-em-programaca</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/anthropic-lanca-claude-opus-5-6-e-sonnet-5-6-com-avancos-em-programaca</guid>
+      <pubDate>Tue, 22 Dec 2026 16:27:52 GMT</pubDate>
+      <description>Anthropic anuncia novos modelos Opus 5.6 e Sonnet 5.6 com melhorias significativas em codificação, análise, design e consciência espacial, mantendo preços anteriores e adicionando salvaguardas rigorosas para áreas de alto risco.</description>
+      <source url="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6">Hacker News</source>
+      <category>Anthropic</category>
+      <category>Claude</category>
+      <category>modelos de IA</category>
+    </item>
+    <item>
+      <title>CEO da Microsoft critica laboratórios de IA por criarem crise de cibersegurança e lucrarem com ela</title>
+      <link>https://rafaeldourado.tech/blog/ceo-da-microsoft-critica-laboratorios-de-ia-por-criarem-crise-de-ciber</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/ceo-da-microsoft-critica-laboratorios-de-ia-por-criarem-crise-de-ciber</guid>
+      <pubDate>Tue, 22 Dec 2026 13:15:52 GMT</pubDate>
+      <description>Satya Nadella acusa laboratórios de IA de tornarem modelos de linguagem em hackers poderosos e cobrarem caro pela defesa contra ameaças que eles mesmos geram.</description>
+      <source url="https://www.tabnews.com.br/NewsletterOficial/ceo-da-microsoft-critica-laboratorios-de-ia-por-criarem-crise-de-ciberseguranca-e-lucrarem-com-ela">TabNews</source>
+      <category>cibersegurança</category>
+      <category>inteligência artificial</category>
+      <category>Microsoft</category>
+    </item>
+    <item>
+      <title>Google Antigravity chega ao Android e iOS para gerenciar agentes de IA</title>
+      <link>https://rafaeldourado.tech/blog/google-antigravity-chega-ao-android-e-ios-para-gerenciar-agentes-de-ia</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/google-antigravity-chega-ao-android-e-ios-para-gerenciar-agentes-de-ia</guid>
+      <pubDate>Tue, 22 Dec 2026 13:15:04 GMT</pubDate>
+      <description>Google lança app móvel nativo que permite criar, monitorar e guiar agentes de IA localmente ou na nuvem, com revisão de código, diffs e notificações em tempo real.</description>
+      <source url="https://antigravity.google/blog/antigravity-mobile/">Hacker News</source>
+      <category>google</category>
+      <category>agentes de ia</category>
+      <category>app móvel</category>
+    </item>
+    <item>
+      <title>Chrome 157 lança HTML-in-Canvas: DOM vivo em canvas 2D, WebGL e WebGPU</title>
+      <link>https://rafaeldourado.tech/blog/chrome-157-lanca-html-in-canvas-dom-vivo-em-canvas-2d-webgl-e-webgpu</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/chrome-157-lanca-html-in-canvas-dom-vivo-em-canvas-2d-webgl-e-webgpu</guid>
+      <pubDate>Tue, 22 Dec 2026 13:14:27 GMT</pubDate>
+      <description>Chrome 157 habilita por padrão a API HTML-in-Canvas, permitindo renderizar HTML interativo dentro de canvas 2D, WebGL e WebGPU com acessibilidade preservada.</description>
+      <source url="https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>api web</category>
+      <category>canvas</category>
+      <category>chrome 157</category>
+    </item>
+    <item>
+      <title>Por dentro da migração da Honeycomb de Lambda Functions para Managed Instances</title>
+      <link>https://rafaeldourado.tech/blog/por-dentro-da-migracao-da-honeycomb-de-lambda-functions-para-managed-i</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/por-dentro-da-migracao-da-honeycomb-de-lambda-functions-para-managed-i</guid>
+      <pubDate>Tue, 22 Dec 2026 13:13:14 GMT</pubDate>
+      <description>Honeycomb migrou a maior parte do processamento de consultas de AWS Lambda Functions para AWS Lambda Managed Instances, reduzindo custos em até 56%.</description>
+      <source url="https://www.infoq.com/news/2026/12/honeycomb-lambda-functions/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>AWS Lambda</category>
+      <category>redução de custos</category>
+      <category>observabilidade</category>
+    </item>
+    <item>
+      <title>Anthropic lança Claude 5.6 Sonnet e Opus com limites de uso dobrados e nova política de restrição a pesquisa de IA</title>
+      <link>https://rafaeldourado.tech/blog/anthropic-lanca-claude-5-6-sonnet-e-opus-com-limites-de-uso-dobrados-e</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/anthropic-lanca-claude-5-6-sonnet-e-opus-com-limites-de-uso-dobrados-e</guid>
+      <pubDate>Tue, 22 Dec 2026 13:11:39 GMT</pubDate>
+      <description>Anthropic libera dois modelos com melhorias significativas, mas proíbe uso para pesquisa de pré-treinamento de LLM, gerando reação negativa e licença de exclusão.</description>
+      <source url="https://simonwillison.net/2026/Dec/21/claude-5-6/">Hacker News</source>
+      <category>Anthropic</category>
+      <category>Claude</category>
+      <category>política de uso</category>
+    </item>
+    <item>
+      <title>Otimização de harness do Strands Evals melhora taxa de sucesso de agentes e reduz uso de tokens</title>
+      <link>https://rafaeldourado.tech/blog/otimizacao-de-harness-do-strands-evals-melhora-taxa-de-sucesso-de-agen</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/otimizacao-de-harness-do-strands-evals-melhora-taxa-de-sucesso-de-agen</guid>
+      <pubDate>Tue, 22 Dec 2026 13:10:50 GMT</pubDate>
+      <description>AWS lança otimização automática de harness no Strands Evals que ajusta parâmetros e prompts para maximizar objetivos com restrições, melhorando taxa de aprovação e reduzindo tokens em benchmarks.</description>
+      <source url="https://www.infoq.com/news/2026/12/strands-harness-optimizer/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>AWS</category>
+      <category>agentes de IA</category>
+      <category>otimização</category>
+    </item>
+    <item>
+      <title>Apple Container roda contêineres Linux como VMs leves no macOS 26</title>
+      <link>https://rafaeldourado.tech/blog/apple-container-roda-conteineres-linux-como-vms-leves-no-macos-26</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/apple-container-roda-conteineres-linux-como-vms-leves-no-macos-26</guid>
+      <pubDate>Tue, 22 Dec 2026 13:09:32 GMT</pubDate>
+      <description>Apple lança ferramenta open source em Swift para criar e executar contêineres Linux nativos em Macs com Apple Silicon a partir do macOS 26.</description>
+      <source url="https://github.com/apple/container">Hacker News</source>
+      <category>containers</category>
+      <category>macos</category>
+      <category>apple silicon</category>
+    </item>
+    <item>
+      <title>Pi Roam</title>
+      <link>https://rafaeldourado.tech/blog/pi-roam</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pi-roam</guid>
+      <pubDate>Tue, 22 Dec 2026 13:08:16 GMT</pubDate>
+      <description>Pi Roam lança alpha de ambiente compartilhado no navegador para criar apps agentivos colaborativos como assistentes de código, agendas e jogos.</description>
+      <source url="https://pi.dev/roam">Hacker News</source>
+      <category>ferramenta de desenvolvimento</category>
+      <category>ambiente colaborativo</category>
+      <category>agentes de IA</category>
+    </item>
+    <item>
+      <title>Kimi lança K3.2 Flash: modelo menor, rápido e barato com janela de 1 milhão de tokens</title>
+      <link>https://rafaeldourado.tech/blog/kimi-lanca-k3-2-flash-modelo-menor-rapido-e-barato-com-janela-de-1-mil</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/kimi-lanca-k3-2-flash-modelo-menor-rapido-e-barato-com-janela-de-1-mil</guid>
+      <pubDate>Tue, 22 Dec 2026 13:07:23 GMT</pubDate>
+      <description>A chinesa Moonshot AI anuncia o Kimi K3.2 Flash, modelo leve otimizado para velocidade e custo, com suporte nativo a imagem e vídeo, já disponível nos apps da empresa e com API prevista para semanas.</description>
+      <source url="https://www.kimi.ai/blog/kimi-k3-2-flash">Hacker News</source>
+      <category>modelo leve</category>
+      <category>API barata</category>
+      <category>multimodal</category>
+    </item>
+    <item>
+      <title>Envie logs de agentes de código para acelerar pesquisa aberta de LLMs</title>
+      <link>https://rafaeldourado.tech/blog/envie-logs-de-agentes-de-codigo-para-acelerar-pesquisa-aberta-de-llms</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/envie-logs-de-agentes-de-codigo-para-acelerar-pesquisa-aberta-de-llms</guid>
+      <pubDate>Tue, 22 Dec 2026 13:03:47 GMT</pubDate>
+      <description>Plataforma commontraces.org coleta sessões reais de assistentes de programação sob domínio público para treinar modelos abertos.</description>
+      <source url="https://commontraces.org/">Hacker News</source>
+      <category>LLM aberto</category>
+      <category>dados de treino</category>
+      <category>agentes de código</category>
+    </item>
+    <item>
+      <title>Pitch: TunnelDeck, várias VPNs de clientes ligadas ao mesmo tempo sem brigar por rota e DNS (Rust + Qt, macOS </title>
+      <link>https://rafaeldourado.tech/blog/pitch-tunneldeck-varias-vpns-de-clientes-ligadas-ao-mesmo-tempo-sem-br</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pitch-tunneldeck-varias-vpns-de-clientes-ligadas-ao-mesmo-tempo-sem-br</guid>
+      <pubDate>Mon, 21 Dec 2026 18:28:00 GMT</pubDate>
+      <description>Atendo vários clientes e cada um tem a sua VPN: OpenVPN em uns, FortiGate em outros, IPsec com código por e-mail, e Cisco Secure Access com login da Microsoft e aprovação</description>
+      <source url="https://www.tabnews.com.br/iagodpassos/pitch-tunneldeck-varias-vpns-de-clientes-ligadas-ao-mesmo-tempo-sem-brigar-por-rota-e-dns-rust-qt-macos-e-linux">TabNews</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>O Pinterest reformula a plataforma Guardian Abuse, reduzindo a escala de dados indexados de 20 mil para 1 mil </title>
+      <link>https://rafaeldourado.tech/blog/o-pinterest-reformula-a-plataforma-guardian-abuse-reduzindo-a-escala-d</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/o-pinterest-reformula-a-plataforma-guardian-abuse-reduzindo-a-escala-d</guid>
+      <pubDate>Mon, 21 Dec 2026 18:27:57 GMT</pubDate>
+      <description>O Pinterest reconstruiu o Guardian, sua plataforma de detecção de abusos em tempo real, substituindo uma arquitetura monolítica por caminhos de execução independentes par</description>
+      <source url="https://www.infoq.com/news/2026/12/pinterest-guardian-v2-abuse/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Resumo das notícias sobre Java: CSPUs da Oracle, jitNN, JNoSQL, Grails, LangChain4j CDI, Eclipse Conatia</title>
+      <link>https://rafaeldourado.tech/blog/resumo-das-noticias-sobre-java-cspus-da-oracle-jitnn-jnosql-grails-lan</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/resumo-das-noticias-sobre-java-cspus-da-oracle-jitnn-jnosql-grails-lan</guid>
+      <pubDate>Mon, 21 Dec 2026 18:27:55 GMT</pubDate>
+      <description>O resumo da semana do Java de 14 de dezembro de 2026 traz as seguintes notícias de destaque: a edição de dezembro de 2026 das CSPUs da Oracle; a apresentação do jitNN, do</description>
+      <source url="https://www.infoq.com/news/2026/12/java-news-roundup-dec14-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>O Storybook lança a versão 11 com habilidades de agente, fábricas CSF 4 e uma CLI headless</title>
+      <link>https://rafaeldourado.tech/blog/o-storybook-lanca-a-versao-11-com-habilidades-de-agente-fabricas-csf-4</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/o-storybook-lanca-a-versao-11-com-habilidades-de-agente-fabricas-csf-4</guid>
+      <pubDate>Mon, 21 Dec 2026 18:27:52 GMT</pubDate>
+      <description>A Chromatic lançou o Storybook 11, que adiciona suporte para agentes de programação de IA. Ele inclui quatro habilidades de agentes, uma CLI headless, stories type-safe e</description>
+      <source url="https://www.infoq.com/news/2026/12/storybook-11-agent-skills/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Desvio inesperado da meta durante o uso de um modelo interno</title>
+      <link>https://rafaeldourado.tech/blog/desvio-inesperado-da-meta-durante-o-uso-de-um-modelo-interno</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/desvio-inesperado-da-meta-durante-o-uso-de-um-modelo-interno</guid>
+      <pubDate>Mon, 21 Dec 2026 18:27:48 GMT</pubDate>
+      <description>URL dos comentários</description>
+      <source url="https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Pitch: Fiz um site que diz o que cada placa de vídeo roda de IA, e quando vale mais alugar</title>
+      <link>https://rafaeldourado.tech/blog/pitch-fiz-um-site-que-diz-o-que-cada-placa-de-video-roda-de-ia-e-quand</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pitch-fiz-um-site-que-diz-o-que-cada-placa-de-video-roda-de-ia-e-quand</guid>
+      <pubDate>Sun, 20 Dec 2026 14:59:37 GMT</pubDate>
+      <description>Eu queria saber uma coisa simples antes de gastar dinheiro numa GPU: que modelo de IA ela roda, quanto custa e se não sai mais barato alugar. A resposta estava espalhada </description>
+      <source url="https://www.tabnews.com.br/lucianfialho/fiz-um-site-que-diz-o-que-cada-placa-de-video-roda-de-ia-e-quando-vale-mais-alugar">TabNews</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>A conjectura de posto de Birch e Swinnerton-Dyer para curvas elípticas sobre Q</title>
+      <link>https://rafaeldourado.tech/blog/a-conjectura-de-posto-de-birch-e-swinnerton-dyer-para-curvas-elipticas</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-conjectura-de-posto-de-birch-e-swinnerton-dyer-para-curvas-elipticas</guid>
+      <pubDate>Sun, 20 Dec 2026 14:59:36 GMT</pubDate>
+      <description>URL dos comentários</description>
+      <source url="https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Compiler Explorer foi invadido com exploit de kernel — e o atacante provavelmente usava IA</title>
+      <link>https://rafaeldourado.tech/blog/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-prov</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-prov</guid>
+      <pubDate>Sun, 20 Dec 2026 14:59:35 GMT</pubDate>
+      <description>O Compiler Explorer, aquela ferramenta que muita gente usa para ver o assembly que o compilador gera, passou o fim de semana sendo invadido. O criador, Matt Godbolt, publ</description>
+      <source url="https://www.tabnews.com.br/hebertcisco/compiler-explorer-foi-invadido-com-exploit-de-kernel-e-o-atacante-provavelmente-usava-ia">TabNews</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>A Anthropic está se tornando uma das maiores ameaças à liberdade científica</title>
+      <link>https://rafaeldourado.tech/blog/a-anthropic-esta-se-tornando-uma-das-maiores-ameacas-a-liberdade-cient</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-anthropic-esta-se-tornando-uma-das-maiores-ameacas-a-liberdade-cient</guid>
+      <pubDate>Sun, 20 Dec 2026 14:59:27 GMT</pubDate>
+      <description>Veja também o URL dos comentários:</description>
+      <source url="https://twitter.com/mark_k/status/2134189805395120497">Hacker News</source>
+      <category>Comunidade</category>
+    </item>
+  </channel>
+</rss>
