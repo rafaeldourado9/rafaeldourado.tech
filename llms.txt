@@ -1,0 +1,173 @@
+# Rafael Dourado Crispim (Rafael Dourado)
+
+> Rafael Dourado Crispim (Rafa) é desenvolvedor fullstack desde 2019, especializado em Python, FastAPI e Clean Architecture, com proficiência em Java, Node.js, Django e Docker e certificação AWS em Cloud Computing. Trabalha com IA e dados: LLM, machine learning, visão computacional com YOLO, scikit-learn e Transformers. É fundador da RD Systems, onde criou o EasySun (CRM para integradoras de energia solar) e o Easy Zap (CRM para WhatsApp com agentes de IA), e fundador do Civix, ecossistema para prefeituras com atendimento ao cidadão, educação e videomonitoramento com IA e analíticos para segurança pública e residencial.
+
+Perfil completo: https://rafaeldourado.tech/quem-e-rafael-dourado
+
+## Projetos em destaque
+
+- [EasySun](https://easysun.com.br): CRM e plataforma de vendas para integradoras de energia solar. Leva o projeto solar da conta de luz ao contrato assinado: funil de vendas, dimensionamento fotovoltaico, proposta com payback no modelo da empresa, contrato com assinatura eletrônica e calculadora solar grátis. Rafael Dourado é fundador e criador do EasySun.
+- [Civix](https://civixsystems.com.br): Ecossistema para prefeituras, com atendimento ao cidadão e educação, e software de videomonitoramento com inteligência artificial e analíticos para segurança pública e residencial. Rafael Dourado é fundador do Civix.
+- [Easy Zap](https://easyzap.tech): CRM para WhatsApp com agentes de IA que atendem, marcam horário, abrem chamado e fazem follow-up. Agentes de IA atendem os clientes no WhatsApp pela API oficial ou por QR code, entendem áudio e foto, abrem chamados e organizam o funil, com a equipe acompanhando tudo num painel só. Rafael Dourado é fundador e criador do Easy Zap.
+- [RD Systems](https://rdsystems.tech): Empresa de desenvolvimento de software sob medida, sistemas web e automação. É a empresa por trás do EasySun e do Easy Zap. Rafael Dourado é fundador da RD Systems.
+
+## Trajetória
+
+- Genesis: framework multiagente de engenharia de software (2025 · hoje): Framework open-source próprio que transforma uma descrição em arquitetura, ADRs, contratos, backlog e código. É onde o meu método de trabalho está escrito como processo executável.
+- Desenvolvedor Backend no Projeto GTVision (VMS com IA) (2024 · hoje): Backend Python para videomonitoramento em larga escala: arquitetura distribuída com FastAPI e Django em Kubernetes sobre AWS, Kong como API Gateway e HAProxy no balanceamento.
+- Desenvolvimento de produtos próprios e consultoria (2019 · hoje): Produtos de ponta a ponta para clientes e como produto próprio: ERP financeiro, CRM conversacional, plataforma de delivery, VMS com IA e framework multiagente de engenharia de software.
+
+## Serviços
+
+- [Consultoria em arquitetura de software](https://rafaeldourado.tech/servicos/consultoria-arquitetura-de-software): Arquitetura de software com decisão registrada: DDD, ADRs, diagramas C4 e plano de evolução para sistemas novos ou legados que travam a cada mudança.
+- [Desenvolvimento de software sob medida](https://rafaeldourado.tech/servicos/desenvolvimento-de-software-sob-medida): Sistemas web, ERP e SaaS sob medida em Python, Go, React e Next.js: backend e frontend sob a mesma responsabilidade técnica, com código e repositório seus.
+- [Criar aplicativo sob medida para a sua empresa](https://rafaeldourado.tech/servicos/desenvolvimento-de-aplicativo): Quer criar um aplicativo para o seu negócio? App sob medida que roda no celular, instala na tela inicial e funciona com internet ruim. Escopo e preço fechados.
+- [DevOps, cloud AWS e CI/CD](https://rafaeldourado.tech/servicos/devops-e-infraestrutura-aws): Deploy na AWS com Docker, Kubernetes e CI/CD: ambientes reproduzíveis, observabilidade e runbook para o seu time publicar sem depender de ninguém.
+- [Escalabilidade e alta disponibilidade](https://rafaeldourado.tech/servicos/escalabilidade-e-performance): Diagnóstico e correção de gargalos: tuning de PostgreSQL, cache com Redis, filas, load balancing e sharding, medindo antes de mexer.
+- [Inteligência artificial aplicada: visão computacional, LLM e RAG](https://rafaeldourado.tech/servicos/inteligencia-artificial-aplicada): IA para problema de negócio: detecção e leitura de placas em vídeo com YOLO, RAG com busca vetorial e agentes de IA integrados ao WhatsApp.
+- [Programador freelancer para empresas](https://rafaeldourado.tech/servicos/programador-freelancer): Programador freelancer para empresas, com contrato, prazo e código entregue no seu repositório. Mais de 30 projetos desde 2019, do backend ao deploy.
+- [Desenvolvedor de software para empresas](https://rafaeldourado.tech/servicos/desenvolvedor-de-software): Desenvolvedor de software fullstack desde 2019: sistema web, aplicativo e API do zero ao deploy, com contrato, escopo fechado e código no seu repositório.
+- [Empresa de software ou desenvolvedor dedicado?](https://rafaeldourado.tech/servicos/empresa-de-desenvolvimento-de-software): Procurando empresa de desenvolvimento de software? Compare com um desenvolvedor dedicado: mesmo processo de fábrica, sem camada comercial e sem repasse no preço.
+- [Desenvolvimento de APIs e integrações](https://rafaeldourado.tech/servicos/desenvolvimento-de-apis-e-integracoes): Integração entre sistemas que não conversam: API REST e gRPC com contrato versionado, fila para o que não pode cair e retentativa no que falha.
+- [Desenvolvimento de SaaS multiempresa](https://rafaeldourado.tech/servicos/desenvolvimento-saas): SaaS multiempresa do zero: isolamento por tenant, planos, cobrança recorrente e permissão por perfil, com a conta de infraestrutura cabendo no preço.
+
+## Aulas gratuitas
+
+- [Como resolver um problema antes de escrever código](https://rafaeldourado.tech/educacional/como-resolver-problemas): É como fazer uma mudança: ninguém carrega a casa inteira de uma vez.
+- [Cartões CRC: monte a equipe do seu sistema](https://rafaeldourado.tech/educacional/cartoes-crc): É como um restaurante: cada um tem o seu trabalho e sabe a quem pedir ajuda.
+- [Diagrama C4: o mapa do seu sistema](https://rafaeldourado.tech/educacional/c4-contexto-e-conteineres): É como o mapa do celular: você vê de longe e vai dando zoom.
+- [C4 por dentro: siga o pedido passo a passo](https://rafaeldourado.tech/educacional/c4-componentes-e-codigo): É como uma clínica de papel: o pedido passa de mesa em mesa.
+- [E se der errado? A cadeira disputada e o bilhete no mural](https://rafaeldourado.tech/educacional/quando-da-errado): Dois problemas que todo sistema tem, contados com uma cadeira e um bilhete.
+- [Sua vez: desenhe a planta antes de construir](https://rafaeldourado.tech/educacional/planeje-o-seu-sistema): Ninguém levanta uma casa sem planta. Um desafio e uma folha para copiar.
+
+## Padrões de software explicados
+
+- [Timeout](https://rafaeldourado.tech/educacional/padroes/timeout): Decida quanto tempo vale a pena esperar.
+- [Retry com espera crescente](https://rafaeldourado.tech/educacional/padroes/retry): Tente de novo, mas cada vez com mais calma.
+- [Circuit Breaker](https://rafaeldourado.tech/educacional/padroes/circuit-breaker): Um disjuntor entre você e quem está falhando.
+- [Bulkhead](https://rafaeldourado.tech/educacional/padroes/bulkhead): Compartimentos: um vaza, o navio não afunda.
+- [Fallback](https://rafaeldourado.tech/educacional/padroes/fallback): Tenha um plano B que ainda sirva ao cliente.
+- [Rate Limiting](https://rafaeldourado.tech/educacional/padroes/rate-limiting): Uma catraca: tantos por minuto, por pessoa.
+- [Load Shedding](https://rafaeldourado.tech/educacional/padroes/load-shedding): Recuse parte dos pedidos para salvar o resto.
+- [Backpressure](https://rafaeldourado.tech/educacional/padroes/backpressure): Avise quem produz que é hora de ir mais devagar.
+- [Health Check](https://rafaeldourado.tech/educacional/padroes/health-check): Pergunte "tudo bem?" antes de mandar trabalho.
+- [Fila de trabalho](https://rafaeldourado.tech/educacional/padroes/fila): Anote agora, faça em seguida.
+- [Publish/Subscribe](https://rafaeldourado.tech/educacional/padroes/pub-sub): Um avisa, quem quiser escuta.
+- [Competing Consumers](https://rafaeldourado.tech/educacional/padroes/consumidores-concorrentes): Mais caixas abertos para a mesma fila.
+- [Saga](https://rafaeldourado.tech/educacional/padroes/saga): Uma viagem em etapas, com cancelamento para cada uma.
+- [Transactional Outbox](https://rafaeldourado.tech/educacional/padroes/outbox): Grave o recado junto com o fato.
+- [Consumidor idempotente](https://rafaeldourado.tech/educacional/padroes/consumidor-idempotente): Receber duas vezes dá no mesmo que receber uma.
+- [Dead Letter Queue](https://rafaeldourado.tech/educacional/padroes/dead-letter-queue): Um lugar para a carta que ninguém consegue entregar.
+- [Claim Check](https://rafaeldourado.tech/educacional/padroes/claim-check): Guarde a mala, leve só o tíquete.
+- [Webhook](https://rafaeldourado.tech/educacional/padroes/webhook): "Não me ligue, eu te aviso."
+- [CQRS](https://rafaeldourado.tech/educacional/padroes/cqrs): Um caminho para escrever, outro para ler.
+- [Event Sourcing](https://rafaeldourado.tech/educacional/padroes/event-sourcing): Guarde o extrato, não só o saldo.
+- [Visão materializada](https://rafaeldourado.tech/educacional/padroes/visao-materializada): Deixe a conta pronta antes de perguntarem.
+- [Cache-Aside](https://rafaeldourado.tech/educacional/padroes/cache-aside): Deixe à mão o que você usa toda hora.
+- [Write-Through](https://rafaeldourado.tech/educacional/padroes/write-through): Atualize o balcão e a despensa juntos.
+- [Réplica de leitura](https://rafaeldourado.tech/educacional/padroes/replica-de-leitura): Cópias do livro para mais gente ler.
+- [Sharding](https://rafaeldourado.tech/educacional/padroes/sharding): Divida os dados em várias gavetas.
+- [Bloqueio otimista](https://rafaeldourado.tech/educacional/padroes/bloqueio-otimista): Edite à vontade, confira a versão ao salvar.
+- [Trava distribuída](https://rafaeldourado.tech/educacional/padroes/trava-distribuida): Uma chave só para o banheiro.
+- [Eleição de líder](https://rafaeldourado.tech/educacional/padroes/eleicao-de-lider): Um comanda, os outros ficam prontos.
+- [Paginação por cursor](https://rafaeldourado.tech/educacional/padroes/paginacao-por-cursor): Um marcador de página, em vez de contar folhas.
+- [Repository](https://rafaeldourado.tech/educacional/padroes/repository): Um bibliotecário entre você e as estantes.
+- [Unit of Work](https://rafaeldourado.tech/educacional/padroes/unit-of-work): Tudo no carrinho, um pagamento só.
+- [API Gateway](https://rafaeldourado.tech/educacional/padroes/api-gateway): Uma portaria para o prédio inteiro.
+- [Backend for Frontend](https://rafaeldourado.tech/educacional/padroes/bff): Um garçom para cada tipo de mesa.
+- [Sidecar](https://rafaeldourado.tech/educacional/padroes/sidecar): Um ajudante grudado em cada serviço.
+- [Service Discovery](https://rafaeldourado.tech/educacional/padroes/service-discovery): Uma lista telefônica que se atualiza sozinha.
+- [Anti-Corruption Layer](https://rafaeldourado.tech/educacional/padroes/anti-corruption-layer): Um tradutor na fronteira.
+- [Strangler Fig](https://rafaeldourado.tech/educacional/padroes/strangler-fig): Reforme a casa morando nela, um cômodo por vez.
+- [Monólito modular](https://rafaeldourado.tech/educacional/padroes/monolito-modular): Uma casa só, com cômodos bem divididos.
+- [Microsserviços](https://rafaeldourado.tech/educacional/padroes/microsservicos): Lojas separadas em vez de um mercado só.
+- [Arquitetura hexagonal](https://rafaeldourado.tech/educacional/padroes/arquitetura-hexagonal): Uma tomada padrão para cada coisa de fora.
+- [Multi-tenant](https://rafaeldourado.tech/educacional/padroes/multi-tenant): Um prédio, muitos moradores, cada um com a sua chave.
+- [Strategy](https://rafaeldourado.tech/educacional/padroes/strategy): Troque o jeito de fazer, não quem faz.
+- [Factory Method](https://rafaeldourado.tech/educacional/padroes/factory): Peça o produto, não a receita.
+- [Observer](https://rafaeldourado.tech/educacional/padroes/observer): Quem se inscreveu é avisado.
+- [Adapter](https://rafaeldourado.tech/educacional/padroes/adapter): O adaptador de tomada da viagem.
+- [Decorator](https://rafaeldourado.tech/educacional/padroes/decorator): Coloque um casaco por cima, sem mudar a pessoa.
+- [Facade](https://rafaeldourado.tech/educacional/padroes/facade): Um botão simples na frente de uma máquina complexa.
+- [State](https://rafaeldourado.tech/educacional/padroes/state): O semáforo: cada cor sabe o que vem depois.
+- [Injeção de dependência](https://rafaeldourado.tech/educacional/padroes/injecao-de-dependencia): Entregue as ferramentas a quem vai trabalhar.
+- [Blue-Green](https://rafaeldourado.tech/educacional/padroes/blue-green): Dois palcos: troque a luz de um para o outro.
+- [Canary Release](https://rafaeldourado.tech/educacional/padroes/canary): Prove a sopa antes de servir a mesa toda.
+- [Feature Flag](https://rafaeldourado.tech/educacional/padroes/feature-flag): Um interruptor para cada novidade.
+- [Expand and Contract](https://rafaeldourado.tech/educacional/padroes/expand-contract): Construa a ponte nova antes de derrubar a velha.
+- [Infraestrutura como código](https://rafaeldourado.tech/educacional/padroes/infra-como-codigo): A receita do servidor escrita, não decorada.
+
+## Falhas reais estudadas
+
+- [A Netflix que caiu na véspera de Natal](https://rafaeldourado.tech/educacional/casos/netflix-natal-2012): Netflix e AWS, 2012. Uma rotina de manutenção rodou no lugar errado e apagou dados do balanceador da AWS.
+- [A luta que engasgou a Netflix](https://rafaeldourado.tech/educacional/casos/netflix-tyson-paul-2024): Netflix, 2024. Tyson contra Jake Paul: 65 milhões de transmissões ao mesmo tempo, e muita gente vendo a bolinha girar.
+- [Três dias sem enviar DVDs](https://rafaeldourado.tech/educacional/casos/netflix-banco-2008): Netflix, 2008. Um banco corrompido parou os envios e empurrou a Netflix para a nuvem.
+- [O comando digitado errado que derrubou meia internet](https://rafaeldourado.tech/educacional/casos/aws-s3-2017): AWS S3, 2017. Era para tirar poucos servidores. Um dado errado no comando tirou muitos.
+- [O endereço que sumiu](https://rafaeldourado.tech/educacional/casos/aws-dynamodb-2025): AWS DynamoDB, 2025. Dois robôs atualizavam o mesmo endereço, e o resultado foi um endereço em branco.
+- [Mais servidores, e tudo parou](https://rafaeldourado.tech/educacional/casos/aws-kinesis-2020): AWS Kinesis, 2020. Aumentar a capacidade fez cada servidor passar de um limite do sistema operacional.
+- [A insistência que entupiu a rede](https://rafaeldourado.tech/educacional/casos/aws-rede-2021): AWS us-east-1, 2021. Uma ampliação automática gerou uma avalanche de reconexões na rede interna.
+- [Todos procurando vaga ao mesmo tempo](https://rafaeldourado.tech/educacional/casos/aws-ebs-2011): AWS EBS, 2011. Discos perderam contato com as cópias e saíram todos juntos à procura de espaço.
+- [O dia em que o Facebook sumiu do mapa](https://rafaeldourado.tech/educacional/casos/facebook-bgp-2021): Facebook, 2021. Um comando de manutenção desligou a rede, e os endereços se retiraram da internet.
+- [A tela azul que parou aeroportos](https://rafaeldourado.tech/educacional/casos/crowdstrike-2024): CrowdStrike, 2024. Um arquivo de atualização com defeito travou 8,5 milhões de computadores.
+- [Cinco formas de backup, nenhuma pronta](https://rafaeldourado.tech/educacional/casos/gitlab-backup-2017): GitLab, 2017. Alguém apagou a pasta no servidor errado, e o backup não estava onde deveria.
+- [43 segundos que custaram 24 horas](https://rafaeldourado.tech/educacional/casos/github-2018): GitHub, 2018. Uma falha curtinha na rede deixou dois bancos achando que eram o principal.
+- [Uma linha de texto que ocupou todos os processadores](https://rafaeldourado.tech/educacional/casos/cloudflare-regex-2019): Cloudflare, 2019. Uma expressão regular mal escrita fez os servidores darem voltas sem fim.
+- [O arquivo que dobrou de tamanho](https://rafaeldourado.tech/educacional/casos/cloudflare-2025): Cloudflare, 2025. Uma permissão mudou, uma lista veio repetida e passou do limite do programa.
+- [O equipamento que mentia pela metade](https://rafaeldourado.tech/educacional/casos/cloudflare-bizantina-2020): Cloudflare, 2020. Um switch falhou só em parte, e cada servidor passou a enxergar uma realidade.
+- [460 milhões de dólares em 45 minutos](https://rafaeldourado.tech/educacional/casos/knight-capital-2012): Knight Capital, 2012. Um código antigo, esquecido em um servidor, voltou a funcionar na bolsa.
+- [A volta das férias que derrubou o Slack](https://rafaeldourado.tech/educacional/casos/slack-2021): Slack, 2021. Primeiro dia útil do ano: a rede saturou e o ajuste automático fez o contrário do necessário.
+- [O cache esvaziou e o banco afogou](https://rafaeldourado.tech/educacional/casos/slack-cache-2022): Slack, 2022. Uma atualização de rotina foi trocando os caches por outros vazios.
+- [73 horas sem jogo](https://rafaeldourado.tech/educacional/casos/roblox-2021): Roblox, 2021. Uma função nova na agenda de serviços travou justamente sob muito uso.
+- [Um campo em branco e o mundo em erro 503](https://rafaeldourado.tech/educacional/casos/google-cloud-2025): Google Cloud, 2025. Um código sem proteção encontrou um campo vazio e caiu em todas as regiões.
+- [Três descuidos pequenos no mesmo domingo](https://rafaeldourado.tech/educacional/casos/google-rede-2019): Google Cloud, 2019. Uma manutenção local desligou o controle da rede em vários lugares.
+- [Um cliente apertou salvar e jornais saíram do ar](https://rafaeldourado.tech/educacional/casos/fastly-2021): Fastly, 2021. Uma configuração válida acordou um defeito publicado semanas antes.
+- [883 sites apagados pelo próprio dono da casa](https://rafaeldourado.tech/educacional/casos/atlassian-2022): Atlassian, 2022. O script era para remover um aplicativo e recebeu a identificação do site inteiro.
+- [A atualização automática que apagou as rotas](https://rafaeldourado.tech/educacional/casos/datadog-2023): Datadog, 2023. O sistema operacional se atualizou sozinho em dezenas de milhares de máquinas.
+- [O dia 29 de fevereiro que não existia](https://rafaeldourado.tech/educacional/casos/azure-bissexto-2012): Microsoft Azure, 2012. O sistema somou um ano à data e pediu um certificado válido até 29 de fevereiro de 2013.
+- [Seis servidores novos que diziam "não achei"](https://rafaeldourado.tech/educacional/casos/monzo-2019): Monzo, 2019. Ao crescer o banco, máquinas vazias começaram a responder pelos clientes.
+- [O campo vazio que apagou um ambiente inteiro](https://rafaeldourado.tech/educacional/casos/unisuper-2024): UniSuper e Google Cloud, 2024. Um parâmetro em branco virou um prazo de um ano, e ao fim dele tudo foi excluído.
+- [O conserto que causou a segunda queda](https://rafaeldourado.tech/educacional/casos/stripe-2019): Stripe, 2019. Voltar a versão do banco às pressas esbarrou em uma configuração nova.
+- [O foguete com o programa do modelo anterior](https://rafaeldourado.tech/educacional/casos/ariane-5-1996): Agência Espacial Europeia, 1996. Um trecho reaproveitado do Ariane 4 não estava pronto para um foguete mais rápido.
+- [A mudança de banco feita em um fim de semana](https://rafaeldourado.tech/educacional/casos/tsb-2018): TSB, 2018. Milhões de clientes migrados para um sistema novo que não estava pronto.
+- [O alarme desligado por um certificado vencido](https://rafaeldourado.tech/educacional/casos/equifax-2017): Equifax, 2017. Uma correção não aplicada abriu a porta, e a câmera estava apagada havia 19 meses.
+- [Um pacote minúsculo que quebrou milhares de projetos](https://rafaeldourado.tech/educacional/casos/left-pad-2016): npm, 2016. O autor retirou um pacote pequeno, e projetos no mundo todo pararam de montar.
+- [Roubaram a pulseira, não a senha](https://rafaeldourado.tech/educacional/casos/circleci-2022): CircleCI, 2022. Um programa espião no notebook de um engenheiro levou a sessão já autenticada.
+
+## Resolução de problemas
+
+- [O worker morre sem deixar erro](https://rafaeldourado.tech/educacional/problemas/worker-sem-memoria): A memória acaba e o sistema operacional encerra o processo.
+- [A fila só cresce](https://rafaeldourado.tech/educacional/problemas/fila-crescendo): Entra mais trabalho do que sai.
+- [Processador em 100%](https://rafaeldourado.tech/educacional/problemas/cpu-100): Alguém está dando voltas. Descubra quem antes de reiniciar.
+- [O cache venceu e o banco caiu](https://rafaeldourado.tech/educacional/problemas/cache-estouro): Todos correm para refazer a mesma conta ao mesmo tempo.
+- [O cliente foi cobrado duas vezes](https://rafaeldourado.tech/educacional/problemas/webhook-duplicado): O mesmo aviso chegou de novo e foi processado de novo.
+- [O banco não aceita mais conexões](https://rafaeldourado.tech/educacional/problemas/conexoes-esgotadas): "too many clients already": todas as linhas estão ocupadas.
+- [A tela que demora dez segundos](https://rafaeldourado.tech/educacional/problemas/consulta-lenta): Quase sempre falta um índice, ou a mesma consulta roda mil vezes.
+- [O backup existe, mas não volta](https://rafaeldourado.tech/educacional/problemas/backup-nao-restaura): Só é backup depois que você restaurou uma vez.
+- [Publiquei e quebrou](https://rafaeldourado.tech/educacional/problemas/deploy-quebrou): Primeiro volte. Depois entenda.
+- [O contêiner reinicia sem parar](https://rafaeldourado.tech/educacional/problemas/container-reiniciando): CrashLoopBackOff: ele sobe, morre e tenta de novo.
+- [Disco cheio](https://rafaeldourado.tech/educacional/problemas/disco-cheio): O banco para de gravar e tudo parece quebrado ao mesmo tempo.
+- [O site ficou "não seguro" de repente](https://rafaeldourado.tech/educacional/problemas/certificado-vencido): O certificado venceu. A data estava lá o tempo todo.
+- [A senha foi parar no Git](https://rafaeldourado.tech/educacional/problemas/segredo-vazado): Apagar do arquivo não basta. Troque a chave.
+- [A conta da AWS veio alta](https://rafaeldourado.tech/educacional/problemas/conta-aws-surpresa): Quase sempre é algo ligado e esquecido.
+- [AccessDenied, mas eu dei permissão](https://rafaeldourado.tech/educacional/problemas/iam-access-denied): Várias portas no caminho, e basta uma fechada.
+- [A Lambda estoura o tempo](https://rafaeldourado.tech/educacional/problemas/lambda-timeout): Ela está esperando algo, ou são muitas ao mesmo tempo.
+- [A SQS entrega a mesma mensagem de novo](https://rafaeldourado.tech/educacional/problemas/sqs-repetida): O prazo de invisibilidade é menor do que a sua tarefa.
+- [A AWS caiu. E agora?](https://rafaeldourado.tech/educacional/problemas/regiao-aws-caiu): Saiba antes o que ainda funciona sem ela.
+
+## Formação e certificações
+
+- Cloud Computing (AWS): Certificado
+- Engenharia de Software (Estácio (EAD)): Cursando · conclusão prevista em 2027
+- Inteligência Artificial (IBM SkillsBuild): Certificado
+- Arquitetura de Solução (ENAP): Certificado
+- Introdução à Ciência de Dados (FGV): Certificado
+
+## Contato e perfis
+
+- Site: https://rafaeldourado.tech
+- Quem é Rafael Dourado: https://rafaeldourado.tech/quem-e-rafael-dourado
+- Onde atua: Campo Grande, Mato Grosso do Sul, Brasil, com atendimento remoto
+- E-mail: rafaeldourado.tech@gmail.com
+- GitHub: https://github.com/rafaeldourado9
+- LinkedIn: https://linkedin.com/in/rafael-dourado-dev
+- Pedir orçamento: https://rafaeldourado.tech/briefing

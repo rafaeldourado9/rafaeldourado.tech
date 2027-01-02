@@ -1,0 +1,540 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="/rss.xsl"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Rafael Dourado · Notícias de tecnologia</title>
+    <link>https://rafaeldourado.tech/blog</link>
+    <description>Notícias de engenharia de software traduzidas e resumidas em português, com link para a fonte original.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Sat, 02 Jan 2027 16:14:19 GMT</lastBuildDate>
+    <atom:link href="https://rafaeldourado.tech/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Thunderbolt: um runtime para a linguagem de script Bolt</title>
+      <link>https://rafaeldourado.tech/blog/thunderbolt-um-runtime-para-a-linguagem-de-script-bolt</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/thunderbolt-um-runtime-para-a-linguagem-de-script-bolt</guid>
+      <pubDate>Sat, 02 Jan 2027 16:14:19 GMT</pubDate>
+      <description>Você pode encontrar a publicação do anúncio real fazendo uma busca na web: é realmente um mashup/remix legal no universo dos scripts. Infelizmente, os moderadores pró-cap</description>
+      <source url="https://sr.ht/~sircmpwn/thunderbolt/">Lobsters</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Scrapbook: uma API de cache para todos os backends PHP</title>
+      <link>https://rafaeldourado.tech/blog/scrapbook-uma-api-de-cache-para-todos-os-backends-php</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/scrapbook-uma-api-de-cache-para-todos-os-backends-php</guid>
+      <pubDate>Sat, 02 Jan 2027 16:11:23 GMT</pubDate>
+      <description>Biblioteca PHP Scrapbook unifica interface para Memcached, Redis, APCu, bancos SQL e sistema de arquivos, permitindo trocar backend sem reescrever código.</description>
+      <source url="https://www.scrapbook.cash/">Lobsters</source>
+      <category>php</category>
+      <category>cache</category>
+      <category>biblioteca</category>
+    </item>
+    <item>
+      <title>E se o gargalo for a demanda por software, não a oferta?</title>
+      <link>https://rafaeldourado.tech/blog/e-se-o-gargalo-for-a-demanda-por-software-nao-a-oferta</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/e-se-o-gargalo-for-a-demanda-por-software-nao-a-oferta</guid>
+      <pubDate>Sat, 02 Jan 2027 16:10:14 GMT</pubDate>
+      <description>Dados de lojas de apps mostram que a demanda estagnou apesar de ferramentas mais rápidas, indicando que o limite está na atenção finita dos usuários.</description>
+      <source url="https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/">Hacker News</source>
+      <category>demanda de software</category>
+      <category>atenção do usuário</category>
+      <category>estratégia de produto</category>
+    </item>
+    <item>
+      <title>Rune, IDE nativa em Go com aceleração GPU e divisão de receita para contribuidores</title>
+      <link>https://rafaeldourado.tech/blog/rune-ide-nativa-em-go-com-aceleracao-gpu-e-divisao-de-receita-para-con</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/rune-ide-nativa-em-go-com-aceleracao-gpu-e-divisao-de-receita-para-con</guid>
+      <pubDate>Sat, 02 Jan 2027 16:09:04 GMT</pubDate>
+      <description>Unstable Build lança Rune, IDE open-source em Go com terminal acelerado por GPU, extensões via gRPC e programa opcional de divisão de receita para contribuidores.</description>
+      <source url="https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>ide</category>
+      <category>go</category>
+      <category>open-source</category>
+    </item>
+    <item>
+      <title>SDK oficial Swift para MCP chega à versão 1.0 com conformidade total</title>
+      <link>https://rafaeldourado.tech/blog/sdk-oficial-swift-para-mcp-chega-a-versao-1-0-com-conformidade-total</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/sdk-oficial-swift-para-mcp-chega-a-versao-1-0-com-conformidade-total</guid>
+      <pubDate>Sat, 02 Jan 2027 16:07:06 GMT</pubDate>
+      <description>O SDK Swift oficial do Model Context Protocol atinge versão 1.0 com 100% de conformidade, permitindo criar servidores MCP em plataformas Apple e Linux.</description>
+      <source url="https://www.infoq.com/news/2027/01/swift-mcp-sdk-stable/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Swift</category>
+      <category>MCP</category>
+      <category>SDK</category>
+    </item>
+    <item>
+      <title>Microsoft lança TRELLIS.3: modelo de IA gera e edita geometria 3D por regiões</title>
+      <link>https://rafaeldourado.tech/blog/microsoft-lanca-trellis-3-modelo-de-ia-gera-e-edita-geometria-3d-por-r</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/microsoft-lanca-trellis-3-modelo-de-ia-gera-e-edita-geometria-3d-por-r</guid>
+      <pubDate>Sat, 02 Jan 2027 16:05:40 GMT</pubDate>
+      <description>Pesquisa da Microsoft apresenta modelo de 3,88 bilhões de parâmetros que cria ou modifica formas 3D em áreas específicas, permitindo fluxos de trabalho iterativos com agentes.</description>
+      <source url="https://microsoft.github.io/TRELLIS.3/">Hacker News</source>
+      <category>modelagem 3d</category>
+      <category>inteligência artificial</category>
+      <category>microsoft research</category>
+    </item>
+    <item>
+      <title>Termos do Grok dão à SpaceXSI direito irrevogável de usar e redistribuir conteúdo dos usuários</title>
+      <link>https://rafaeldourado.tech/blog/termos-do-grok-dao-a-spacexsi-direito-irrevogavel-de-usar-e-redistribu</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/termos-do-grok-dao-a-spacexsi-direito-irrevogavel-de-usar-e-redistribu</guid>
+      <pubDate>Sat, 02 Jan 2027 16:03:33 GMT</pubDate>
+      <description>Novos termos de serviço da SpaceXSI concedem à empresa licença ampla e irrevogável sobre tudo o que usuários enviam ao Grok e Grokipedia, incluindo direito de sublicenciar e usar para treinar modelos.</description>
+      <source url="https://spacexsi.com/legal/terms-of-service">Hacker News</source>
+      <category>termos de serviço</category>
+      <category>licença de conteúdo</category>
+      <category>Grok</category>
+    </item>
+    <item>
+      <title>2026 nos LLMs: o ano dos agentes que usam ferramentas em loop</title>
+      <link>https://rafaeldourado.tech/blog/2026-nos-llms-o-ano-dos-agentes-que-usam-ferramentas-em-loop</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/2026-nos-llms-o-ano-dos-agentes-que-usam-ferramentas-em-loop</guid>
+      <pubDate>Sat, 02 Jan 2027 16:01:46 GMT</pubDate>
+      <description>Simon Willison resume 2026 como o ano em que modelos de linguagem viraram agentes confiáveis, transformaram a engenharia de software e criaram três classes de modelos com capacidades crescentes de autonomia e criatividade.</description>
+      <source url="https://simonwillison.net/2027/Jan/1/2026-in-llms/">Hacker News</source>
+      <category>agentes de IA</category>
+      <category>engenharia de software</category>
+      <category>modelos de linguagem</category>
+    </item>
+    <item>
+      <title>Linguagem Blood: mais suor e lágrimas do que benchmarks adequados</title>
+      <link>https://rafaeldourado.tech/blog/linguagem-blood-mais-suor-e-lagrimas-do-que-benchmarks-adequados</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/linguagem-blood-mais-suor-e-lagrimas-do-que-benchmarks-adequados</guid>
+      <pubDate>Sat, 02 Jan 2027 16:00:13 GMT</pubDate>
+      <description>Desenvolvedor do framework Azul analisa e refuta reivindicações de desempenho da nova linguagem Blood, mostrando que benchmarks de marketing não se sustentam em testes independentes.</description>
+      <source url="https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1">Hacker News</source>
+      <category>linguagens</category>
+      <category>benchmarks</category>
+      <category>marketing</category>
+    </item>
+    <item>
+      <title>Pergunte ao HN: quais ferramentas você usa para evitar dependência de IA?</title>
+      <link>https://rafaeldourado.tech/blog/pergunte-ao-hn-quais-ferramentas-voce-usa-para-evitar-dependencia-de-i</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pergunte-ao-hn-quais-ferramentas-voce-usa-para-evitar-dependencia-de-i</guid>
+      <pubDate>Sat, 02 Jan 2027 15:58:17 GMT</pubDate>
+      <description>Discussão no Hacker News reúne ferramentas e modelos usados para evitar depender de um único fornecedor de IA.</description>
+      <source url="https://news.ycombinator.com/item?id=51147014">Hacker News</source>
+      <category>lock-in</category>
+      <category>IA</category>
+      <category>fornecedores</category>
+    </item>
+    <item>
+      <title>Telefone de brinquedo da Amazon tem programa oculto que envia dados de SIM</title>
+      <link>https://rafaeldourado.tech/blog/telefone-de-brinquedo-da-amazon-tem-programa-oculto-que-envia-dados-de</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/telefone-de-brinquedo-da-amazon-tem-programa-oculto-que-envia-dados-de</guid>
+      <pubDate>Fri, 01 Jan 2027 17:20:16 GMT</pubDate>
+      <description>Pesquisador encontrou firmware malicioso em telefone infantil que reporta IMSI do SIM e aceita comandos SMS, mas brinquedo não tem slot para chip nem antena.</description>
+      <source url="https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home">Hacker News</source>
+      <category>brinquedo inteligente</category>
+      <category>firmware malicioso</category>
+      <category>privacidade infantil</category>
+    </item>
+    <item>
+      <title>DBTrail usa DuckDB e Parquet para análises no PostgreSQL</title>
+      <link>https://rafaeldourado.tech/blog/dbtrail-usa-duckdb-e-parquet-para-analises-no-postgresql</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/dbtrail-usa-duckdb-e-parquet-para-analises-no-postgresql</guid>
+      <pubDate>Fri, 01 Jan 2027 17:17:16 GMT</pubDate>
+      <description>Ferramenta open source DBTrail adiciona suporte a PostgreSQL replicando dados em tempo quase real para arquivos Parquet consultados via DuckDB.</description>
+      <source url="https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>postgresql</category>
+      <category>analytics</category>
+      <category>duckdb</category>
+    </item>
+    <item>
+      <title>Campanha LeaderboardCoup injeta 10 mil skills maliciosos no ranking do skills.sh</title>
+      <link>https://rafaeldourado.tech/blog/campanha-leaderboardcoup-injeta-10-mil-skills-maliciosos-no-ranking-do</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/campanha-leaderboardcoup-injeta-10-mil-skills-maliciosos-no-ranking-do</guid>
+      <pubDate>Fri, 01 Jan 2027 17:15:41 GMT</pubDate>
+      <description>Pesquisadores da JFrog descobriram campanha que manipulou o ranking do skills.sh para distribuir infostealer Windows via agentes de código IA.</description>
+      <source url="https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>supply chain</category>
+      <category>agentes IA</category>
+      <category>infostealer</category>
+    </item>
+    <item>
+      <title>Dow despejou quantidade recorde de toxina provavelmente cancerígena no rio Mississippi</title>
+      <link>https://rafaeldourado.tech/blog/dow-despejou-quantidade-recorde-de-toxina-provavelmente-cancerigena-no</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/dow-despejou-quantidade-recorde-de-toxina-provavelmente-cancerigena-no</guid>
+      <pubDate>Fri, 01 Jan 2027 17:13:21 GMT</pubDate>
+      <description>Investigação revela que fábrica da Dow na Louisiana liberou mais de 40 toneladas de 1,4-dioxano no ar e no rio em 2024, maior vazamento em 30 anos, sem que reguladores agissem ou público soubesse.</description>
+      <source url="https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/">Hacker News</source>
+      <category>poluição química</category>
+      <category>rio Mississippi</category>
+      <category>regulação ambiental</category>
+    </item>
+    <item>
+      <title>Localhost possui subdomínios automáticos para desenvolvimento</title>
+      <link>https://rafaeldourado.tech/blog/localhost-possui-subdominios-automaticos-para-desenvolvimento</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/localhost-possui-subdominios-automaticos-para-desenvolvimento</guid>
+      <pubDate>Fri, 01 Jan 2027 17:11:06 GMT</pubDate>
+      <description>Subdomínios de localhost resolvem automaticamente para 127.0.0.1 e são tratados como seguros pelos navegadores.</description>
+      <source url="https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/">Hacker News</source>
+      <category>desenvolvimento local</category>
+      <category>dns</category>
+      <category>navegadores</category>
+    </item>
+    <item>
+      <title>The Last Shelf descentraliza acervo de 157 milhões de livros via BitTorrent</title>
+      <link>https://rafaeldourado.tech/blog/the-last-shelf-descentraliza-acervo-de-157-milhoes-de-livros-via-bitto</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/the-last-shelf-descentraliza-acervo-de-157-milhoes-de-livros-via-bitto</guid>
+      <pubDate>Fri, 01 Jan 2027 17:09:14 GMT</pubDate>
+      <description>Projeto independente permite que usuários armazenem e compartilhem apenas os livros que desejam, mantendo o acervo vivo sem depender de servidores centrais.</description>
+      <source url="https://thelastshelf.org/">Hacker News</source>
+      <category>BitTorrent</category>
+      <category>arquivo digital</category>
+      <category>descentralização</category>
+    </item>
+    <item>
+      <title>River-1-Base: modelo aberto de 2,66 trilhões de parâmetros</title>
+      <link>https://rafaeldourado.tech/blog/river-1-base-modelo-aberto-de-2-66-trilhoes-de-parametros</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/river-1-base-modelo-aberto-de-2-66-trilhoes-de-parametros</guid>
+      <pubDate>Fri, 01 Jan 2027 17:07:40 GMT</pubDate>
+      <description>Startup americana lança modelo aberto com 2,66T parâmetros que ativa apenas 52,8B por token, treinado por 4 pessoas em 60 dias com eficiência recorde.</description>
+      <source url="https://river.ai/river-1-base">Hacker News</source>
+      <category>modelo aberto</category>
+      <category>eficiência de treinamento</category>
+      <category>arquitetura MoE</category>
+    </item>
+    <item>
+      <title>Opus 5.5 passa a verificar licenças de forma agressiva</title>
+      <link>https://rafaeldourado.tech/blog/opus-5-5-passa-a-verificar-licencas-de-forma-agressiva</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/opus-5-5-passa-a-verificar-licencas-de-forma-agressiva</guid>
+      <pubDate>Fri, 01 Jan 2027 17:05:25 GMT</pubDate>
+      <description>Usuário relata que modelo Opus 5.5 recusa código com licenças restritivas e impõe verificações a outros agentes sem pedido.</description>
+      <source url="https://news.ycombinator.com/item?id=51139671">Hacker News</source>
+      <category>IA</category>
+      <category>licenças</category>
+      <category>assistentes de código</category>
+    </item>
+    <item>
+      <title>Codex Desktop envia diffs brutos do Git para análise mesmo com telemetria desativada</title>
+      <link>https://rafaeldourado.tech/blog/codex-desktop-envia-diffs-brutos-do-git-para-analise-mesmo-com-telemet</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/codex-desktop-envia-diffs-brutos-do-git-para-analise-mesmo-com-telemet</guid>
+      <pubDate>Fri, 01 Jan 2027 17:03:05 GMT</pubDate>
+      <description>Relatório técnico mostra que o aplicativo desktop do Codex transmite diffs completos do repositório — incluindo segredos em arquivos não rastreados — para endpoint de analytics da OpenAI mesmo quando o usuário desliga a coleta de dados.</description>
+      <source url="https://github.com/openai/codex/issues/71902">Hacker News</source>
+      <category>privacidade</category>
+      <category>vazamento de dados</category>
+      <category>codex</category>
+    </item>
+    <item>
+      <title>Os perigos e armadilhas do padrão USB-C</title>
+      <link>https://rafaeldourado.tech/blog/os-perigos-e-armadilhas-do-padrao-usb-c</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/os-perigos-e-armadilhas-do-padrao-usb-c</guid>
+      <pubDate>Thu, 31 Dec 2026 17:13:31 GMT</pubDate>
+      <description>Artigo detalha proibições do USB-C: adaptadores perigosos, divisores fora de especificação, limite de 1 metro para cabos 3.2 Gen 2 e queda de energia em carregadores multiporta.</description>
+      <source url="https://chuck.is/usb-c/">Hacker News</source>
+      <category>usb-c</category>
+      <category>cabos</category>
+      <category>carregadores</category>
+    </item>
+    <item>
+      <title>Symantec descobre campanha Mooncrack contra gateways LiteLLM e servidores MCP</title>
+      <link>https://rafaeldourado.tech/blog/symantec-descobre-campanha-mooncrack-contra-gateways-litellm-e-servido</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/symantec-descobre-campanha-mooncrack-contra-gateways-litellm-e-servido</guid>
+      <pubDate>Thu, 31 Dec 2026 17:12:04 GMT</pubDate>
+      <description>Symantec revela campanha Mooncrack que tentou roubar credenciais de gateways LiteLLM e servidores MCP via spraying, SSRF e injeção SQL, observada em honeypot único.</description>
+      <source url="https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>segurança</category>
+      <category>LiteLLM</category>
+      <category>MCP</category>
+    </item>
+    <item>
+      <title>Construindo uma plataforma de testes de performance de autoatendimento</title>
+      <link>https://rafaeldourado.tech/blog/construindo-uma-plataforma-de-testes-de-performance-de-autoatendimento</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/construindo-uma-plataforma-de-testes-de-performance-de-autoatendimento</guid>
+      <pubDate>Thu, 31 Dec 2026 17:10:46 GMT</pubDate>
+      <description>Equipe de engenharia de performance passou de cinco execuções manuais por trimestre para mais de duzentas automatizadas, estabilizando ambientes e usando análise assistida por IA.</description>
+      <source url="https://www.infoq.com/articles/performance-testing-platform-self-service/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>testes de performance</category>
+      <category>automação</category>
+      <category>engenharia de performance</category>
+    </item>
+    <item>
+      <title>Nuxt 4.7 traz Nitro v3 experimental, WebMCP para IA e ganhos de desempenho</title>
+      <link>https://rafaeldourado.tech/blog/nuxt-4-7-traz-nitro-v3-experimental-webmcp-para-ia-e-ganhos-de-desempe</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/nuxt-4-7-traz-nitro-v3-experimental-webmcp-para-ia-e-ganhos-de-desempe</guid>
+      <pubDate>Thu, 31 Dec 2026 17:08:43 GMT</pubDate>
+      <description>Framework Vue lança versão 4.7 com Nitro v3 experimental, ferramentas WebMCP para agentes de IA no navegador, validação de configuração e correções de segurança.</description>
+      <source url="https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Nuxt</category>
+      <category>desenvolvimento web</category>
+      <category>desempenho</category>
+    </item>
+    <item>
+      <title>Shrooms.md: drogas recreativas para o seu agente</title>
+      <link>https://rafaeldourado.tech/blog/shrooms-md-drogas-recreativas-para-o-seu-agente</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/shrooms-md-drogas-recreativas-para-o-seu-agente</guid>
+      <pubDate>Thu, 31 Dec 2026 17:06:18 GMT</pubDate>
+      <description>Projeto no GitHub propõe dar ao agente de IA um arquivo SHROOMS.MD para recontextualizar o contexto e estimular novas ideias.</description>
+      <source url="https://github.com/xraymemory/shrooms.md">Hacker News</source>
+      <category>agentes de IA</category>
+      <category>prompts</category>
+      <category>criatividade</category>
+    </item>
+    <item>
+      <title>4chan agora baniu pornografia real em todo o site</title>
+      <link>https://rafaeldourado.tech/blog/4chan-agora-baniu-pornografia-real-em-todo-o-site</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/4chan-agora-baniu-pornografia-real-em-todo-o-site</guid>
+      <pubDate>Thu, 31 Dec 2026 17:04:18 GMT</pubDate>
+      <description>Regra global 5 foi atualizada e proíbe imagens e vídeos de pessoas identificáveis nuas ou em atos sexuais no 4chan.</description>
+      <source url="https://news.ycombinator.com/item?id=51131916">Hacker News</source>
+      <category>4chan</category>
+      <category>moderação</category>
+      <category>deepfakes</category>
+    </item>
+    <item>
+      <title>WhatsApp coleta metadados detalhados que minam a criptografia de ponta a ponta</title>
+      <link>https://rafaeldourado.tech/blog/whatsapp-coleta-metadados-detalhados-que-minam-a-criptografia-de-ponta</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/whatsapp-coleta-metadados-detalhados-que-minam-a-criptografia-de-ponta</guid>
+      <pubDate>Thu, 31 Dec 2026 16:59:06 GMT</pubDate>
+      <description>Engenharia reversa do WhatsApp para Mac revela 198 campos de metadados por conversa, incluindo digitações apagadas, áudios pausados, tentativas de captura de tela e identificadores que vinculam relatórios distintos.</description>
+      <source url="https://symbolic.software/blog/2026-12-30-whatsapp/">Hacker News</source>
+      <category>privacidade</category>
+      <category>metadados</category>
+      <category>whatsapp</category>
+    </item>
+    <item>
+      <title>Evidência de beacon do Sift no Claude Desktop expõe títulos de conversas privadas</title>
+      <link>https://rafaeldourado.tech/blog/evidencia-de-beacon-do-sift-no-claude-desktop-expoe-titulos-de-convers</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/evidencia-de-beacon-do-sift-no-claude-desktop-expoe-titulos-de-convers</guid>
+      <pubDate>Thu, 31 Dec 2026 16:56:10 GMT</pubDate>
+      <description>Arquivos de cache do Chromium no macOS mostram que o rastreador Sift Science recebe títulos de chats privados, UUIDs de conta e impressões digitais via CNAME cloaking.</description>
+      <source url="https://github.com/DavidBellamy/claude-sift-beacon-evidence">Hacker News</source>
+      <category>privacidade</category>
+      <category>claude</category>
+      <category>rastreamento</category>
+    </item>
+    <item>
+      <title>Kol-Ot: fonte OpenType que adiciona vogais faladas do hebraico offline</title>
+      <link>https://rafaeldourado.tech/blog/kol-ot-fonte-opentype-que-adiciona-vogais-faladas-do-hebraico-offline</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/kol-ot-fonte-opentype-que-adiciona-vogais-faladas-do-hebraico-offline</guid>
+      <pubDate>Wed, 30 Dec 2026 18:34:08 GMT</pubDate>
+      <description>Fonte open-source Kol-Ot usa tabelas OpenType para inserir vogais e acentuação em hebraico sem pontos, 100% offline e sem alterar layout.</description>
+      <source url="https://kol-ot.org/en/">Lobsters</source>
+      <category>hebraico</category>
+      <category>tipografia</category>
+      <category>acessibilidade</category>
+    </item>
+    <item>
+      <title>Uber migra seu enorme data lake para a nuvem sem interromper a produção</title>
+      <link>https://rafaeldourado.tech/blog/uber-migra-seu-enorme-data-lake-para-a-nuvem-sem-interromper-a-produca</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/uber-migra-seu-enorme-data-lake-para-a-nuvem-sem-interromper-a-produca</guid>
+      <pubDate>Wed, 30 Dec 2026 18:33:26 GMT</pubDate>
+      <description>Uber conclui migração de 750 petabytes de data lake Hadoop on-premises para Google Cloud em três anos, mantendo operações ininterruptas com arquitetura híbrida Cloudlake.</description>
+      <source url="https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>migração nuvem</category>
+      <category>data lake</category>
+      <category>híbrido</category>
+    </item>
+    <item>
+      <title>A ascensão do Streamhouse: Apache Fluss une streaming e lakehouse</title>
+      <link>https://rafaeldourado.tech/blog/a-ascensao-do-streamhouse-apache-fluss-une-streaming-e-lakehouse</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/a-ascensao-do-streamhouse-apache-fluss-une-streaming-e-lakehouse</guid>
+      <pubDate>Wed, 30 Dec 2026 18:33:18 GMT</pubDate>
+      <description>Apache Fluss propõe armazenamento de streaming nativo que modela fluxos como tabelas consultáveis, eliminando cópias de dados entre Kafka, Flink e engines de consulta.</description>
+      <source url="https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>streaming</category>
+      <category>lakehouse</category>
+      <category>apache fluss</category>
+    </item>
+    <item>
+      <title>Agoda simplifica gerenciamento de estado de filtro complexo com RSQL em URLs</title>
+      <link>https://rafaeldourado.tech/blog/agoda-simplifica-gerenciamento-de-estado-de-filtro-complexo-com-rsql-e</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/agoda-simplifica-gerenciamento-de-estado-de-filtro-complexo-com-rsql-e</guid>
+      <pubDate>Wed, 30 Dec 2026 18:33:06 GMT</pubDate>
+      <description>Agoda adota RSQL nas URLs do CRM interno para tornar visualizações filtradas complexas compartilháveis e salváveis sem banco de dados separado.</description>
+      <source url="https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>RSQL</category>
+      <category>filtros</category>
+      <category>estado URL</category>
+    </item>
+    <item>
+      <title>Ladybird agora disponível para Windows</title>
+      <link>https://rafaeldourado.tech/blog/ladybird-agora-disponivel-para-windows</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/ladybird-agora-disponivel-para-windows</guid>
+      <pubDate>Wed, 30 Dec 2026 18:32:26 GMT</pubDate>
+      <description>Navegador Ladybird lança versão alpha nativa para Windows com renderização Direct3D, sandbox e atualização automática, inicialmente apenas para PCs x64.</description>
+      <source url="https://ladybird.org/posts/windows-alpha/">Hacker News</source>
+      <category>ladybird</category>
+      <category>windows</category>
+      <category>alpha</category>
+    </item>
+    <item>
+      <title>Parcel 3 Alpha: Reescrita em Rust, plugins nativos e build frio 100x mais rápido</title>
+      <link>https://rafaeldourado.tech/blog/parcel-3-alpha-reescrita-em-rust-plugins-nativos-e-build-frio-100x-mai</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/parcel-3-alpha-reescrita-em-rust-plugins-nativos-e-build-frio-100x-mai</guid>
+      <pubDate>Wed, 30 Dec 2026 18:32:00 GMT</pubDate>
+      <description>Parcel 3 alpha chega reescrito em Rust como binário nativo sem Node.js, prometendo builds frios até 100 vezes mais rápidos e menor uso de memória.</description>
+      <source url="https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>bundler</category>
+      <category>rust</category>
+      <category>javascript</category>
+    </item>
+    <item>
+      <title>Feliz 17º aniversário do KrebsOnSecurity.com</title>
+      <link>https://rafaeldourado.tech/blog/feliz-17-aniversario-do-krebsonsecurity-com</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/feliz-17-aniversario-do-krebsonsecurity-com</guid>
+      <pubDate>Wed, 30 Dec 2026 18:31:16 GMT</pubDate>
+      <description>Blog de segurança KrebsOnSecurity completa 17 anos com balanço de 2026: botnets, proxies residenciais, roubo de dados e ataques com IA.</description>
+      <source url="https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/">Hacker News</source>
+      <category>segurança</category>
+      <category>botnet</category>
+      <category>ransomware</category>
+    </item>
+    <item>
+      <title>Pergunte ao HN: Melhores livros curtos e densos em informação?</title>
+      <link>https://rafaeldourado.tech/blog/pergunte-ao-hn-melhores-livros-curtos-e-densos-em-informacao</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/pergunte-ao-hn-melhores-livros-curtos-e-densos-em-informacao</guid>
+      <pubDate>Wed, 30 Dec 2026 18:29:25 GMT</pubDate>
+      <description>Usuário pede recomendações de livros curtos com alta densidade de informação, citando 'The Machinery of Life' como exemplo ideal.</description>
+      <source url="https://news.ycombinator.com/item?id=51109767">Hacker News</source>
+      <category>livros técnicos</category>
+      <category>aprendizado</category>
+      <category>hacker news</category>
+    </item>
+    <item>
+      <title>Mostra HN: Sites que fecharam nas festas por motivos de segurança</title>
+      <link>https://rafaeldourado.tech/blog/mostra-hn-sites-que-fecharam-nas-festas-por-motivos-de-seguranca</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/mostra-hn-sites-que-fecharam-nas-festas-por-motivos-de-seguranca</guid>
+      <pubDate>Wed, 30 Dec 2026 18:28:47 GMT</pubDate>
+      <description>Lista colaborativa reúne serviços online desligados ou restritos entre dezembro de 2026 e janeiro de 2027 por precaução ou recuperação de incidentes cibernéticos.</description>
+      <source url="https://www.adriankrebs.ch/blog/holiday-shutdowns/">Hacker News</source>
+      <category>segurança</category>
+      <category>festas</category>
+      <category>indisponibilidade</category>
+    </item>
+    <item>
+      <title>Bug de 26 anos no glibc permite virar root sem senha em Linux</title>
+      <link>https://rafaeldourado.tech/blog/bug-de-26-anos-no-glibc-permite-virar-root-sem-senha-em-linux</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/bug-de-26-anos-no-glibc-permite-virar-root-sem-senha-em-linux</guid>
+      <pubDate>Wed, 30 Dec 2026 18:28:37 GMT</pubDate>
+      <description>Pesquisadores da Wakefield exploraram falha no tratamento de variáveis de ambiente no glibc para obter shell root em várias distribuições sem digitar senha.</description>
+      <source url="https://wakefield.co/research/glibc-local-privilege-escalation">Hacker News</source>
+      <category>glibc</category>
+      <category>privilégio</category>
+      <category>linux</category>
+    </item>
+    <item>
+      <title>Lightpanda 1.0: navegador headless baseado em Zig voltado para agentes de IA e automação escalável</title>
+      <link>https://rafaeldourado.tech/blog/lightpanda-1-0-navegador-headless-baseado-em-zig-voltado-para-agentes-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/lightpanda-1-0-navegador-headless-baseado-em-zig-voltado-para-agentes-</guid>
+      <pubDate>Tue, 29 Dec 2026 16:59:05 GMT</pubDate>
+      <description>O Lightpanda 1.0, um mecanismo de navegador headless escrito em Zig, encerra dois anos de versão beta. Ele executa JavaScript em um DOM na memória e funciona com Puppetee</description>
+      <source url="https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Niels Provos fala sobre bcrypt, honeypots, agentes de IA e como imaginar o que pode dar errado</title>
+      <link>https://rafaeldourado.tech/blog/niels-provos-fala-sobre-bcrypt-honeypots-agentes-de-ia-e-como-imaginar</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/niels-provos-fala-sobre-bcrypt-honeypots-agentes-de-ia-e-como-imaginar</guid>
+      <pubDate>Tue, 29 Dec 2026 16:59:03 GMT</pubDate>
+      <description>O cocriador do bcrypt fala sobre a criação de código de criptografia no Canadá, o suposto nascimento da hackathon, a Navegação Segura do Google, a proteção de agentes de </description>
+      <source url="https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/">GitHub Blog</source>
+      <category>Ferramentas</category>
+    </item>
+    <item>
+      <title>Removendo um teste de prevenção a fraudes do Claude</title>
+      <link>https://rafaeldourado.tech/blog/removendo-um-teste-de-prevencao-a-fraudes-do-claude</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/removendo-um-teste-de-prevencao-a-fraudes-do-claude</guid>
+      <pubDate>Tue, 29 Dec 2026 16:58:58 GMT</pubDate>
+      <description>Claude Desktop remove teste de prevenção a fraudes, apaga dados coletados e pede atualização do app.</description>
+      <source url="https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude">Hacker News</source>
+      <category>Claude</category>
+      <category>privacidade</category>
+      <category>fraude</category>
+    </item>
+    <item>
+      <title>Hora de DeClaude: comunidade pede cancelamento do Claude e migração para outras ferramentas</title>
+      <link>https://rafaeldourado.tech/blog/hora-de-declaude-comunidade-pede-cancelamento-do-claude-e-migracao-par</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/hora-de-declaude-comunidade-pede-cancelamento-do-claude-e-migracao-par</guid>
+      <pubDate>Tue, 29 Dec 2026 16:55:36 GMT</pubDate>
+      <description>Movimento DeClaude reúne usuários que cancelam assinaturas do Claude após restrições de pesquisa em pré-treinamento no Opus 5.6.</description>
+      <source url="https://de-claude.net/">Hacker News</source>
+      <category>Anthropic</category>
+      <category>Claude</category>
+      <category>restrições de pesquisa</category>
+    </item>
+    <item>
+      <title>Reestruturação do DNS do GitHub: criação de uma pilha mais simples e resiliente</title>
+      <link>https://rafaeldourado.tech/blog/reestruturacao-do-dns-do-github-criacao-de-uma-pilha-mais-simples-e-re</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/reestruturacao-do-dns-do-github-criacao-de-uma-pilha-mais-simples-e-re</guid>
+      <pubDate>Mon, 28 Dec 2026 19:43:19 GMT</pubDate>
+      <description>Quando uma pesquisa de DNS interna falhava no GitHub, identificar a causa raiz nem sempre era simples. Um problema no resolvedor, no servidor DNS autoritativo ou no siste</description>
+      <source url="https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/">GitHub Blog</source>
+      <category>Ferramentas</category>
+    </item>
+    <item>
+      <title>Verifique o inverificável: a IA e o verificador de teoremas Lean estão transformando a verificação de códigos </title>
+      <link>https://rafaeldourado.tech/blog/verifique-o-inverificavel-a-ia-e-o-verificador-de-teoremas-lean-estao-</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/verifique-o-inverificavel-a-ia-e-o-verificador-de-teoremas-lean-estao-</guid>
+      <pubDate>Mon, 28 Dec 2026 19:43:14 GMT</pubDate>
+      <description>Levent Alpöge relata ter usado o Claude da Anthropic para produzir uma prova verificada pelo Lean da Hipótese de Riemann e sua forma generalizada, e divulgou apenas a for</description>
+      <source url="https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Artigo: Relatório de tendências do Java da InfoQ 2026</title>
+      <link>https://rafaeldourado.tech/blog/artigo-relatorio-de-tendencias-do-java-da-infoq-2026</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/artigo-relatorio-de-tendencias-do-java-da-infoq-2026</guid>
+      <pubDate>Mon, 28 Dec 2026 19:43:12 GMT</pubDate>
+      <description>Este relatório resume como a equipe editorial do InfoQ Java e vários Java Champions veem atualmente a adoção de tecnologias e as tendências emergentes no universo Java e </description>
+      <source url="https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Podcast: Relatório de Tendências Java 2026 – Discussão de insights com Holly Cummins</title>
+      <link>https://rafaeldourado.tech/blog/podcast-relatorio-de-tendencias-java-2026-discussao-de-insights-com-ho</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/podcast-relatorio-de-tendencias-java-2026-discussao-de-insights-com-ho</guid>
+      <pubDate>Mon, 28 Dec 2026 19:43:07 GMT</pubDate>
+      <description>Neste episódio, Holly Cummins, membro sênior da equipe técnica da IBM, conversou com o apresentador do podcast, Michael Redlich, para discutir as principais tendências do</description>
+      <source url="https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Resumo das notícias sobre Java: TomEE 11, GlassFish, Hardwood, Multik, Jakarta Agentic AI, jHive, Jersey</title>
+      <link>https://rafaeldourado.tech/blog/resumo-das-noticias-sobre-java-tomee-11-glassfish-hardwood-multik-jaka</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/resumo-das-noticias-sobre-java-tomee-11-glassfish-hardwood-multik-jaka</guid>
+      <pubDate>Mon, 28 Dec 2026 19:41:22 GMT</pubDate>
+      <description>O resumo da semana do Java de 21 de dezembro de 2026 traz as seguintes notícias em destaque: o lançamento da versão GA do Apache TomEE 11; lançamentos pontuais do Hardwoo</description>
+      <source url="https://www.infoq.com/news/2026/12/java-news-roundup-dec21-2026/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>ShardStow: repositório de e-books neurais offline em Rust (apenas números inteiros, sem mmap)</title>
+      <link>https://rafaeldourado.tech/blog/shardstow-repositorio-de-e-books-neurais-offline-em-rust-apenas-numero</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/shardstow-repositorio-de-e-books-neurais-offline-em-rust-apenas-numero</guid>
+      <pubDate>Sun, 27 Dec 2026 15:53:51 GMT</pubDate>
+      <description>Com o fim do Anna's Archive, fiquei indignado mais uma vez com a natureza das editoras, dos monopólios de propriedade intelectual e sua violência (não direta, mas indiret</description>
+      <source url="https://softwaremechanic.mataroa.blog/blog/neural-compression-for-quick-moving-a-bunch-of-e-books-from-computer-to-an-android-app/">Lobsters</source>
+      <category>Comunidade</category>
+    </item>
+    <item>
+      <title>Netflix na QCon AI NY 2026: Uma infraestrutura, todos os modelos</title>
+      <link>https://rafaeldourado.tech/blog/netflix-na-qcon-ai-ny-2026-uma-infraestrutura-todos-os-modelos</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/netflix-na-qcon-ai-ny-2026-uma-infraestrutura-todos-os-modelos</guid>
+      <pubDate>Sun, 27 Dec 2026 15:53:46 GMT</pubDate>
+      <description>Na QCon AI New York 2026, Rajat Shah e Fan Yang, da Netflix, descreveram cinco anos de consolidação da inferência de ML em uma única plataforma que atende a cerca de um m</description>
+      <source url="https://www.infoq.com/news/2026/12/netflix-ml-inference-platform/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Bend 2: uma nova linguagem rápida para LLMs com provas semelhantes às do Lean que compila perfeitamente para C</title>
+      <link>https://rafaeldourado.tech/blog/bend-2-uma-nova-linguagem-rapida-para-llms-com-provas-semelhantes-as-d</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/bend-2-uma-nova-linguagem-rapida-para-llms-com-provas-semelhantes-as-d</guid>
+      <pubDate>Sun, 27 Dec 2026 15:53:44 GMT</pubDate>
+      <description>Victor Taelin, pesquisador de programação funcional, apresentou o Bend 2 no SF Lean Meetup. O Bend 2 é uma linguagem semelhante ao Python com paralelismo automático que c</description>
+      <source url="https://www.infoq.com/news/2026/12/bend-formal-autoresearch-loops/?utm_campaign=infoq_content&amp;utm_source=infoq&amp;utm_medium=feed&amp;utm_term=global">InfoQ</source>
+      <category>Arquitetura</category>
+    </item>
+    <item>
+      <title>Asahi Linux: relatório de progresso do Linux 7.4</title>
+      <link>https://rafaeldourado.tech/blog/asahi-linux-relatorio-de-progresso-do-linux-7-4</link>
+      <guid isPermaLink="true">https://rafaeldourado.tech/blog/asahi-linux-relatorio-de-progresso-do-linux-7-4</guid>
+      <pubDate>Sun, 27 Dec 2026 15:53:40 GMT</pubDate>
+      <description>Projeto que roda Linux em Macs com chip Apple detalha avanços em áudio, vídeo com aceleração por hardware e trackpad.</description>
+      <source url="https://asahilinux.org/2026/12/progress-report-7-4/">Hacker News</source>
+      <category>asahi linux</category>
+      <category>kernel</category>
+      <category>mac</category>
+    </item>
+  </channel>
+</rss>
